@@ -7,6 +7,7 @@
         <img
           :src="tram.imageUrl"
           :alt="tram.name"
+          :loading="lazyImage ? 'lazy' : undefined"
           @error="handleImageError"
           class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
         />
@@ -48,6 +49,7 @@ import { buildLocalizedRoute } from '@/utils/localeRouting'
 
 interface Props {
   tram: Tram
+  lazyImage?: boolean
 }
 
 const props = defineProps<Props>()

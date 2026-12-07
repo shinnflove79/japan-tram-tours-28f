@@ -138,7 +138,7 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <TramCard v-for="tram in visibleFeaturedTrams" :key="tram.id" :tram="tram" />
+          <TramCard v-for="tram in visibleFeaturedTrams" :key="tram.id" :tram="tram" lazy-image />
         </div>
       </div>
     </section>
@@ -229,7 +229,7 @@
           <div v-for="(list, region) in tramsByLocation" :key="region" class="mb-12">
             <h3 class="font-heading text-2xl font-semibold text-primary mb-6">{{ $t(`regions.${region}`) }}</h3>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <TramCard v-for="tram in list" :key="tram.id" :tram="tram" />
+              <TramCard v-for="tram in list" :key="tram.id" :tram="tram" lazy-image />
             </div>
           </div>
         </div>
@@ -238,7 +238,7 @@
             {{ $t('home.filters.noResults') }}
           </p>
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <TramCard v-for="tram in popularTrams" :key="tram.id" :tram="tram" />
+            <TramCard v-for="tram in popularTrams" :key="tram.id" :tram="tram" lazy-image />
           </div>
         </div>
       </div>

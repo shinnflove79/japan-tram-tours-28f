@@ -128,8 +128,15 @@ const writePage = (path, locale, content) => {
     ? templatePath
     : resolve(distDir, `${localizedPath.slice(1)}.html`)
 
+  let html = renderPage(metadata.language, buildHeadMarkup(metadata))
+  if (path === '/') {
+    const imagePath = new URL(metadata.image).pathname
+    const preload = `<link rel="preload" as="image" href="${escapeHtml(imagePath)}" fetchpriority="high" />`
+    html = html.replace('<head>', `<head>\n    ${preload}`)
+  }
+
   mkdirSync(dirname(outputPath), { recursive: true })
-  writeFileSync(outputPath, renderPage(metadata.language, buildHeadMarkup(metadata)), 'utf8')
+  writeFileSync(outputPath, html, 'utf8')
 }
 
 const staticPaths = ['/', '/about', '/gallery', '/insights', '/disclaimer']
