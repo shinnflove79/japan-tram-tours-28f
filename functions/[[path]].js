@@ -45,8 +45,9 @@ export async function onRequest(context) {
   const url = new URL(request.url)
   const normalizedPath = normalizePath(url.pathname)
   const queryLocale = normalizeLocaleQuery(url.searchParams.get('lang'))
+  const hasExtension = hasFileExtension(normalizedPath)
 
-  if (queryLocale) {
+  if (queryLocale && (!hasExtension || normalizedPath.endsWith('.html'))) {
     url.pathname = buildLocalizedPath(normalizedPath, queryLocale)
     url.searchParams.delete('lang')
     return Response.redirect(url.toString(), 301)
@@ -57,21 +58,21 @@ export async function onRequest(context) {
     return Response.redirect(url.toString(), 301)
   }
 
-  if (!hasFileExtension(normalizedPath) && normalizedPath !== '/' && url.pathname.endsWith('/')) {
-    url.pathname = normalizedPath
-    return Response.redirect(url.toString(), 308)
-  }
-
-  if ((request.method === 'GET' || request.method === 'HEAD') && !hasFileExtension(normalizedPath) && normalizedPath !== '/') {
-    const assetUrl = new URL(request.url)
-    assetUrl.pathname = `${normalizedPath}.html`
-
-    const assetResponse = await context.env.ASSETS.fetch(new Request(assetUrl.toString(), request))
-
-    if (assetResponse.ok) {
-      return assetResponse
+  if (!hasExtension) {
+    const canonicalPath = normalizedPath.replace(/^\/(ja|zh-tw)(?=\/|$)/i, (prefix) => prefix.toLowerCase())
+    if (url.pathname !== canonicalPath) {
+      url.pathname = canonicalPath
+      return Response.redirect(url.toString(), 308)
     }
   }
 
-  return context.next()
+  // Pages resolves pretty paths to their HTML assets and serves the top-level
+  // 404.html with status 404 when a static asset is missing.
+  const response = await context.next()
+  if (url.pathname === '/404' && (response.ok || response.status === 304)) {
+    const headers = new Headers(response.headers)
+    headers.delete('etag')
+    return new Response(response.body, { status: 404, headers })
+  }
+  return response
 }

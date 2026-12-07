@@ -1,0 +1,28 @@
+import type { SupportedLocale } from '../utils/localeRouting'
+
+export const SITE_NAME: string
+export const SITE_URL: string
+export const SUPPORTED_LOCALES: readonly SupportedLocale[]
+export function buildLocalizedPath(path: string, locale: SupportedLocale): string
+
+export interface PageMetadata {
+  title: string
+  description: string
+  image: string
+  language: string
+  canonical: string
+  alternates: { language: string; href: string }[]
+}
+
+export function getPageMetadata(
+  path: string,
+  locale: SupportedLocale,
+  content?: { title: string; description: string; image?: string },
+): PageMetadata | null
+
+export function getNotFoundMetadata(locale: SupportedLocale): {
+  heading: string
+  title: string
+  description: string
+  language: string
+}

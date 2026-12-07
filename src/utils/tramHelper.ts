@@ -6,9 +6,9 @@ import {
   getTramBookingType,
   getTramBookingUrl,
 } from '@/data/trams'
-import enMessages from '@/locales/en.json'
-import zhTWMessages from '@/locales/zh-TW.json'
-import jaMessages from '@/locales/ja.json'
+import enMessages from '@/locales/en.json' with { type: 'json' }
+import zhTWMessages from '@/locales/zh-TW.json' with { type: 'json' }
+import jaMessages from '@/locales/ja.json' with { type: 'json' }
 
 type MessageType = typeof enMessages
 

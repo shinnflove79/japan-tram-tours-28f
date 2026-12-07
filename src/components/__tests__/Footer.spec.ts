@@ -1,5 +1,6 @@
 import { mount } from '@vue/test-utils'
 import { describe, expect, it, vi } from 'vitest'
+import { ref } from 'vue'
 
 import Footer from '@/components/Footer.vue'
 
@@ -17,18 +18,21 @@ const messages: Record<string, string> = {
 vi.mock('vue-i18n', () => ({
   useI18n: () => ({
     t: (key: string) => messages[key] ?? key,
+    locale: ref('en'),
   }),
 }))
+
+const routerLinkStub = {
+  props: ['to'],
+  template: '<a :href="to.path"><slot /></a>',
+}
 
 describe('Footer', () => {
   it('renders the contact email as a mailto link', () => {
     const wrapper = mount(Footer, {
       global: {
         stubs: {
-          RouterLink: {
-            props: ['to'],
-            template: '<a :href="to"><slot /></a>',
-          },
+          RouterLink: routerLinkStub,
         },
       },
     })
@@ -43,10 +47,7 @@ describe('Footer', () => {
     const wrapper = mount(Footer, {
       global: {
         stubs: {
-          RouterLink: {
-            props: ['to'],
-            template: '<a :href="to"><slot /></a>',
-          },
+          RouterLink: routerLinkStub,
         },
       },
     })
@@ -60,10 +61,7 @@ describe('Footer', () => {
     const wrapper = mount(Footer, {
       global: {
         stubs: {
-          RouterLink: {
-            props: ['to'],
-            template: '<a :href="to"><slot /></a>',
-          },
+          RouterLink: routerLinkStub,
         },
       },
     })
@@ -76,10 +74,7 @@ describe('Footer', () => {
     const wrapper = mount(Footer, {
       global: {
         stubs: {
-          RouterLink: {
-            props: ['to'],
-            template: '<a :href="to" class="router-link-stub"><slot /></a>',
-          },
+          RouterLink: routerLinkStub,
         },
       },
     })

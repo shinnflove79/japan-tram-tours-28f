@@ -1,0 +1,121 @@
+import enMessages from '../locales/en.json' with { type: 'json' }
+import jaMessages from '../locales/ja.json' with { type: 'json' }
+import zhTWMessages from '../locales/zh-TW.json' with { type: 'json' }
+
+export const SITE_NAME = 'Japan Lux Train'
+export const SUPPORTED_LOCALES = ['en', 'ja', 'zh-TW']
+
+export const SITE_URL = 'https://japanluxtrain.com'
+const DEFAULT_IMAGE = '/images/hero-home.jpg'
+const languageByLocale = { en: 'en', ja: 'ja', 'zh-TW': 'zh-Hant' }
+const segmentByLocale = { en: '', ja: '/ja', 'zh-TW': '/zh-tw' }
+const homeByLocale = { en: enMessages.home, ja: jaMessages.home, 'zh-TW': zhTWMessages.home }
+
+const STATIC_PAGE_META = {
+  about: {
+    en: {
+      title: `About | ${SITE_NAME}`,
+      description: "Learn about Japan Lux Train and our mission to showcase Japan's most scenic tram and railway experiences.",
+    },
+    ja: {
+      title: `About | ${SITE_NAME}`,
+      description: 'Japan Lux Train の編集方針と、日本各地の路面電車・観光列車を紹介する目的をご案内します。',
+    },
+    'zh-TW': {
+      title: `About | ${SITE_NAME}`,
+      description: '了解 Japan Lux Train 的網站定位，以及我們如何整理日本各地觀光列車與路面電車資訊。',
+    },
+  },
+  gallery: {
+    en: {
+      title: `Gallery | ${SITE_NAME}`,
+      description: enMessages.home.galleryDescription,
+    },
+    ja: {
+      title: `Gallery | ${SITE_NAME}`,
+      description: '日本各地の観光列車と路面電車の写真ハイライトをまとめたギャラリーページです。',
+    },
+    'zh-TW': {
+      title: `Gallery | ${SITE_NAME}`,
+      description: '瀏覽日本各地觀光列車與路面電車的精選影像與風景亮點。',
+    },
+  },
+  insights: {
+    en: {
+      title: `Rail Insights | ${SITE_NAME}`,
+      description:
+        "Read practical and historical knowledge about Japan's trams and sightseeing trains, including route context and travel planning tips.",
+    },
+    ja: {
+      title: `Rail Insights | ${SITE_NAME}`,
+      description: '日本の路面電車や観光列車に関する実用情報、歴史、旅行計画のヒントをまとめています。',
+    },
+    'zh-TW': {
+      title: `Rail Insights | ${SITE_NAME}`,
+      description: '閱讀日本路面電車與觀光列車的實用知識、歷史背景與行程規劃建議。',
+    },
+  },
+  disclaimer: {
+    en: {
+      title: `Disclaimer | ${SITE_NAME}`,
+      description: 'Read the legal and content disclaimer for Japan Lux Train, including information usage limits and policy notes.',
+    },
+    ja: {
+      title: `Disclaimer | ${SITE_NAME}`,
+      description: 'Japan Lux Train に掲載する情報の取り扱い、免責事項、著作権ポリシーについてご確認ください。',
+    },
+    'zh-TW': {
+      title: `Disclaimer | ${SITE_NAME}`,
+      description: '查看 Japan Lux Train 的免責聲明、內容使用限制與版權說明。',
+    },
+  },
+}
+
+const missingByLocale = {
+  en: { heading: 'Page Not Found', description: 'The requested page could not be found.' },
+  ja: { heading: 'ページが見つかりません', description: 'お探しのページは見つかりませんでした。' },
+  'zh-TW': { heading: '找不到頁面', description: '找不到你要查看的頁面。' },
+}
+
+export const buildLocalizedPath = (path, locale) => {
+  const prefix = segmentByLocale[locale]
+  return prefix && path === '/' ? prefix : prefix + path
+}
+
+const absoluteUrl = (path) => new URL(path, SITE_URL).href
+
+export const getNotFoundMetadata = (locale) => ({
+  ...missingByLocale[locale],
+  title: `${missingByLocale[locale].heading} | ${SITE_NAME}`,
+  language: languageByLocale[locale],
+})
+
+export const getPageMetadata = (path, locale, content) => {
+  let copy
+  if (path === '/') {
+    const home = homeByLocale[locale]
+    copy = { title: `${home.heroTitle} | ${SITE_NAME}`, description: home.heroSubtitle }
+  } else if (content) {
+    copy = { ...content, title: `${content.title} | ${SITE_NAME}` }
+  } else {
+    copy = STATIC_PAGE_META[path.slice(1)]?.[locale]
+  }
+
+  if (!copy) return null
+
+  const canonical = absoluteUrl(buildLocalizedPath(path, locale))
+  const alternates = SUPPORTED_LOCALES.map((language) => ({
+    language: languageByLocale[language],
+    href: absoluteUrl(buildLocalizedPath(path, language)),
+  }))
+  alternates.push({ language: 'x-default', href: alternates[0].href })
+
+  return {
+    title: copy.title,
+    description: copy.description,
+    image: absoluteUrl(copy.image || DEFAULT_IMAGE),
+    language: languageByLocale[locale],
+    canonical,
+    alternates,
+  }
+}

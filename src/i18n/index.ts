@@ -1,7 +1,7 @@
 import { createI18n } from 'vue-i18n'
-import enMessages from '@/locales/en.json'
-import zhTWMessages from '@/locales/zh-TW.json'
-import jaMessages from '@/locales/ja.json'
+import enMessages from '@/locales/en.json' with { type: 'json' }
+import zhTWMessages from '@/locales/zh-TW.json' with { type: 'json' }
+import jaMessages from '@/locales/ja.json' with { type: 'json' }
 import { DEFAULT_LOCALE, asSupportedLocale, type SupportedLocale } from '@/utils/localeRouting'
 
 export type MessageSchema = typeof enMessages
@@ -20,7 +20,7 @@ const getSavedLanguage = (): SupportedLocale => {
   return asSupportedLocale(saved) || DEFAULT_LOCALE
 }
 
-const i18n = createI18n<[MessageSchema], SupportedLocale>({
+const i18n = createI18n<[MessageSchema], SupportedLocale, false>({
   legacy: false,
   locale: getSavedLanguage(),
   fallbackLocale: DEFAULT_LOCALE,

@@ -1,4 +1,10 @@
-import { createRouter, createWebHistory, type RouteRecordRaw, type RouteRecordSingleView } from 'vue-router'
+import {
+  createRouter,
+  createWebHistory,
+  START_LOCATION,
+  type RouteRecordRaw,
+  type RouteRecordSingleView,
+} from 'vue-router'
 import HomePage from '@/pages/HomePage.vue'
 import TramDetailsPage from '@/pages/TramDetailsPage.vue'
 import PlaceholderPage from '@/pages/PlaceholderPage.vue'
@@ -6,9 +12,15 @@ import DisclaimerPage from '@/pages/DisclaimerPage.vue'
 import AboutPage from '@/pages/AboutPage.vue'
 import InsightsPage from '@/pages/InsightsPage.vue'
 import InsightDetailPage from '@/pages/InsightDetailPage.vue'
+import NotFoundPage from '@/pages/NotFoundPage.vue'
+import i18n from '@/i18n'
+import { getInsightBySlug } from '@/data/insights'
+import { getPageMetadata } from '@/seo/pageMetadata.mjs'
+import { updateDocumentHead } from '@/seo/documentHead'
+import { sendPageView } from '@/utils/pageView'
+import { getTramWithTranslations } from '@/utils/tramHelper'
 import {
   DEFAULT_LOCALE,
-  SUPPORTED_LOCALES,
   asSupportedLocale,
   buildCanonicalPath,
   buildLocalizedPath,
@@ -94,6 +106,7 @@ const routes: RouteRecordRaw[] = [
       }
     },
   },
+  { path: '/:pathMatch(.*)*', component: NotFoundPage },
 ]
 
 const router = createRouter({
@@ -138,20 +151,28 @@ router.beforeEach((to) => {
   return true
 })
 
-router.afterEach((to) => {
-  const locale = (to.meta.locale as SupportedLocale | undefined) || stripLocalePrefix(to.path).locale
-  if ((SUPPORTED_LOCALES as readonly string[]).includes(locale) && typeof window !== 'undefined') {
-    localStorage.setItem('app-language', locale)
+router.afterEach((to, from, failure) => {
+  if (failure) return
+
+  const { locale, basePath } = stripLocalePrefix(to.path)
+  i18n.global.locale.value = locale
+  localStorage.setItem('app-language', locale)
+
+  let content
+  if (to.meta.pageName === 'TramDetails' && typeof to.params.id === 'string') {
+    const tram = getTramWithTranslations(to.params.id, locale)
+    if (tram) content = { title: tram.name, description: tram.description, image: tram.imageUrl }
+  } else if (to.meta.pageName === 'InsightDetail' && typeof to.params.slug === 'string') {
+    const insight = getInsightBySlug(to.params.slug, locale)
+    if (insight) content = { title: insight.content.title, description: insight.content.excerpt }
   }
 
-  const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag
-  if (!gtag) return
+  const page = getPageMetadata(basePath, locale, content)
+  updateDocumentHead(page, locale)
 
-  gtag('event', 'page_view', {
-    page_title: document.title,
-    page_location: window.location.href,
-    page_path: to.fullPath,
-  })
+  if (page && (from === START_LOCATION || to.path !== from.path)) {
+    sendPageView(page.title, to.path)
+  }
 })
 
 export default router

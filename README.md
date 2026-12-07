@@ -1,45 +1,33 @@
-# fusion-vue-tailwind-starter
+# Japan Lux Train
 
-This template should help get you started developing with Vue 3 in Vite.
+面向英语、繁体中文和日语旅客的日本观光铁路指南。线上入口为 [japanluxtrain.com](https://japanluxtrain.com/)。当前项目基准与阶段状态见 [PROGRESS.md](docs/PROGRESS.md)。
 
-## Recommended IDE Setup
+## 本地开发
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+建议使用 VS Code 和 Vue - Official（Volar）。在受控环境使用锁文件安装依赖。
 
 ```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
+npm ci
 npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
+npm run type-check
+npm run test:unit -- --run
 npm run build
+npm run preview
 ```
 
-### Run Unit Tests with [Vitest](https://vitest.dev/)
+完整构建会刷新 `public/` 中生成的 SEO 文件。本地 Vite 预览用于检查客户端页面。测试、Cloudflare 边缘规则及发布审批分别见 [TESTING.md](docs/TESTING.md) 和 [RELEASE.md](docs/RELEASE.md)。
 
-```sh
-npm run test:unit
-```
+## 项目文档
 
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+| 文档 | 内容 |
+| --- | --- |
+| [AGENTS.md](AGENTS.md) | 开发约束、阶段协作与授权。 |
+| [PROJECT.md](docs/PROJECT.md) | 产品定位、用户、目标和范围。 |
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | 技术栈、内容模型、语言路由和构建。 |
+| [ROADMAP.md](docs/ROADMAP.md) | 阶段路线与验收条件。 |
+| [PROGRESS.md](docs/PROGRESS.md) | 当前状态、Git/构建/测试与运营基准。 |
+| [SEO.md](docs/SEO.md) | URL、元数据、Sitemap 和索引约定。 |
+| [ANALYTICS.md](docs/ANALYTICS.md) | 事件口径、隐私和异常流量调查。 |
+| [TESTING.md](docs/TESTING.md) | 测试命令和回归矩阵。 |
+| [RELEASE.md](docs/RELEASE.md) | Git、Cloudflare Pages、人工审批与回滚。 |
+| [PROJECT_AUDIT.md](docs/PROJECT_AUDIT.md) | 初步审计的历史证据与复现。 |
