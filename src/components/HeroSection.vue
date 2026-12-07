@@ -15,6 +15,9 @@
         {{ ctaText }}
       </button>
     </div>
+    <p v-if="imageNotice" class="absolute bottom-3 left-3 rounded bg-black/75 px-2 py-1 text-xs text-white">
+      {{ imageNotice }}
+    </p>
   </section>
 </template>
 
@@ -26,6 +29,7 @@ interface Props {
   title: string
   subtitle?: string
   imageUrl: string
+  imageNotice?: string
   ctaText?: string
   ctaLink?: string
 }

@@ -1,29 +1,34 @@
 <template>
   <div v-if="tram" class="min-h-screen flex flex-col bg-background">
-    <HeroSection :title="tram.name" :subtitle="tram.nameJa" :imageUrl="tram.imageUrl" />
+    <HeroSection
+      :title="conanDetails?.heading ?? tram.name"
+      :subtitle="tram.nameJa"
+      :imageUrl="tram.imageUrl"
+      :imageNotice="conanDetails?.imageNotice"
+    />
 
     <section class="px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
       <div class="mx-auto max-w-4xl">
         <div class="mb-12">
           <div class="mb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <h1 class="mb-2 font-heading text-4xl font-bold text-primary sm:text-5xl">{{ tram.name }}</h1>
+              <component :is="conanDetails ? 'h2' : 'h1'" class="mb-2 font-heading text-4xl font-bold text-primary sm:text-5xl">{{ tram.name }}</component>
               <p class="text-lg font-body font-semibold text-accent">{{ tram.nameJa }}</p>
             </div>
             <div class="mt-4 text-right sm:mt-0">
-              <p class="text-sm font-body text-gray-600">{{ t('tramDetails.established2') }}</p>
+              <p class="text-sm font-body text-gray-600">{{ conanDetails?.themeLaunchLabel ?? t('tramDetails.established2') }}</p>
               <p class="font-heading text-3xl font-bold text-primary">{{ tram.yearEstablished }}</p>
             </div>
           </div>
 
           <div class="inline-flex items-center gap-2 rounded-full bg-accent/10 px-4 py-2 text-accent">
-            <span class="font-body font-semibold">{{ tram.location }}</span>
+            <span class="font-body font-semibold">{{ conanDetails?.location ?? tram.location }}</span>
           </div>
           <div
-            v-if="tram.company"
+            v-if="conanDetails || tram.company"
             class="ml-4 inline-flex items-center gap-2 rounded-full bg-accent/10 px-4 py-2 text-accent"
           >
-            <span class="font-body font-semibold">{{ tram.company }}</span>
+            <span class="font-body font-semibold">{{ conanDetails?.operator ?? tram.company }}</span>
           </div>
           <div class="ml-4 mt-4 inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-primary sm:mt-0">
             <span class="font-body font-semibold">{{ categoryLabel }}</span>
@@ -31,8 +36,9 @@
           <div class="ml-4 mt-4 inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-primary sm:mt-0">
             <span class="font-body font-semibold">{{ bookingTypeLabel }}</span>
           </div>
-          <div v-if="tram.bookingUrl" class="mt-4">
-            <a :href="tram.bookingUrl" target="_blank" rel="noopener noreferrer" class="text-sm text-primary underline">
+          <p v-if="conanDetails" class="mt-4 font-body text-gray-600">{{ conanDetails.intro }}</p>
+          <div v-if="bookingUrl" class="mt-4">
+            <a :href="bookingUrl" target="_blank" rel="noopener noreferrer" class="text-sm text-primary underline">
               {{ t('tramDetails.bookingLink') }}
             </a>
           </div>
@@ -44,8 +50,11 @@
             <p class="font-body text-gray-600">{{ tram.route }}</p>
           </div>
           <div class="rounded-2xl border border-gray-100 bg-white p-6">
-            <h3 class="mb-3 font-heading text-xl font-bold text-primary">{{ t('tramDetails.operatingHours') }}</h3>
+            <h3 class="mb-3 font-heading text-xl font-bold text-primary">{{ conanDetails?.scheduleHeading ?? t('tramDetails.operatingHours') }}</h3>
             <p class="font-body text-gray-600">{{ tram.operatingHours }}</p>
+            <a v-if="conanDetails" href="https://www.pref.tottori.lg.jp/hakuto/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline">
+              {{ conanDetails.scheduleLink }}
+            </a>
           </div>
         </div>
 
@@ -152,6 +161,31 @@ const tram = computed(() => {
   const id = route.params.id as string
   return getTramWithTranslations(id, locale.value)
 })
+
+const conanDetails = computed(() => {
+  if (tram.value?.id !== 'detective-conan-train') return undefined
+
+  const copy = 'trams.detectiveConanTrain'
+  return {
+    heading: t(`${copy}.detailHeading`),
+    location: t(`${copy}.detailLocation`),
+    intro: t(`${copy}.detailIntro`),
+    operator: t(`${copy}.detailOperator`),
+    scheduleHeading: t(`${copy}.detailScheduleHeading`),
+    scheduleLink: t(`${copy}.detailScheduleLink`),
+    themeLaunchLabel: t(`${copy}.themeLaunchLabel`),
+    imageNotice: t(`${copy}.imageNotice`),
+  }
+})
+
+const conanBookingUrls: Record<string, string> = {
+  en: 'https://www.westjr.co.jp/global/en/ticket/overview/',
+  ja: 'https://www.jr-odekake.net/goyoyaku/e5489/',
+  'zh-TW': 'https://www.westjr.co.jp/travel-information/tc/tickets-passes/',
+}
+const bookingUrl = computed(() =>
+  conanDetails.value ? conanBookingUrls[locale.value] ?? conanBookingUrls.en : tram.value?.bookingUrl,
+)
 
 const relatedTrams = computed(() =>
   getAllTramsWithTranslations(locale.value)

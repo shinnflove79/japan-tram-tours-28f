@@ -10,6 +10,11 @@ const DEFAULT_IMAGE = '/images/hero-home.jpg'
 const languageByLocale = { en: 'en', ja: 'ja', 'zh-TW': 'zh-Hant' }
 const segmentByLocale = { en: '', ja: '/ja', 'zh-TW': '/zh-tw' }
 const homeByLocale = { en: enMessages.home, ja: jaMessages.home, 'zh-TW': zhTWMessages.home }
+const conanByLocale = {
+  en: enMessages.trams.detectiveConanTrain,
+  ja: jaMessages.trams.detectiveConanTrain,
+  'zh-TW': zhTWMessages.trams.detectiveConanTrain,
+}
 
 const STATIC_PAGE_META = {
   about: {
@@ -97,6 +102,11 @@ export const getPageMetadata = (path, locale, content) => {
     copy = { title: `${home.heroTitle} | ${SITE_NAME}`, description: home.heroSubtitle }
   } else if (content) {
     copy = { ...content, title: `${content.title} | ${SITE_NAME}` }
+    if (path === '/tram/detective-conan-train') {
+      const conan = conanByLocale[locale]
+      copy.title = `${conan.detailHeading} | ${SITE_NAME}`
+      copy.description = conan.detailDescription
+    }
   } else {
     copy = STATIC_PAGE_META[path.slice(1)]?.[locale]
   }

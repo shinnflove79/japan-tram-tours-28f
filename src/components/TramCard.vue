@@ -6,7 +6,7 @@
       <div class="relative h-64 overflow-hidden bg-gray-200">
         <img
           :src="tram.imageUrl"
-          :alt="tram.name"
+          :alt="imageNotice ?? tram.name"
           :loading="lazyImage ? 'lazy' : undefined"
           @error="handleImageError"
           class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
@@ -16,6 +16,9 @@
         >
           <p class="text-sm font-body text-white">{{ t('tramCard.learnMore') }}</p>
         </div>
+        <p v-if="imageNotice" class="absolute left-2 top-2 rounded bg-black/75 px-2 py-1 text-xs text-white">
+          {{ imageNotice }}
+        </p>
       </div>
 
       <div class="flex flex-grow flex-col p-6">
@@ -30,7 +33,7 @@
         </p>
         <div class="flex items-center justify-between border-t border-gray-200 pt-4">
           <span class="text-xs font-body text-gray-500">
-            {{ t('tramDetails.established') }} {{ tram.yearEstablished }}
+            {{ t(isConan ? 'trams.detectiveConanTrain.themeLaunchLabel' : 'tramDetails.established') }} {{ tram.yearEstablished }}
           </span>
           <span class="text-sm font-heading font-bold text-accent transition-colors group-hover:text-accent-light">
             {{ t('tramCard.learnMore') }}
@@ -54,6 +57,8 @@ interface Props {
 
 const props = defineProps<Props>()
 const { t, locale } = useI18n()
+const isConan = computed(() => props.tram.id === 'detective-conan-train')
+const imageNotice = computed(() => isConan.value ? t('trams.detectiveConanTrain.imageNotice') : undefined)
 
 const fallbackCardImage = '/images/tram-placeholder.svg'
 

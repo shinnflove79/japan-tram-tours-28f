@@ -454,11 +454,11 @@ export const trams: TramBasic[] = [
   },
   {
     id: 'detective-conan-train',
-    yearEstablished: 2015,
+    yearEstablished: 2023,
     imageUrl: '/images/trams/detective-conan-train.jpg',
     region: 'Chugoku',
     company: 'JR West',
-    sourceUrl: 'https://www.jr-odekake.net/railroad/konanhakuto/',
+    sourceUrl: 'https://www.jr-odekake.net/train/s-hakuto/',
   },
   {
     id: 'kitaro-train',
