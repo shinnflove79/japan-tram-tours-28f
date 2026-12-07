@@ -30,4 +30,5 @@ npm run preview
 | [ANALYTICS.md](docs/ANALYTICS.md) | 事件口径、隐私和异常流量调查。 |
 | [TESTING.md](docs/TESTING.md) | 测试命令和回归矩阵。 |
 | [RELEASE.md](docs/RELEASE.md) | Git、Cloudflare Pages、人工审批与回滚。 |
+| [PREVIEW_ACCEPTANCE.md](docs/PREVIEW_ACCEPTANCE.md) | 第四阶段 Pages 预览地址和托管验证结果。 |
 | [PROJECT_AUDIT.md](docs/PROJECT_AUDIT.md) | 初步审计的历史证据与复现。 |
