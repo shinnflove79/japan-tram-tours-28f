@@ -41,7 +41,7 @@
         <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ content.section5Title }}</h2>
         <p class="font-body text-gray-700">
           {{ content.section5Label }}
-          <a href="mailto:shinnflove79@gmail.com" class="text-primary underline">shinnflove79@gmail.com</a>
+          <a :href="siteContactHref" class="text-primary underline">{{ siteContactEmail }}</a>
         </p>
       </section>
     </div>
@@ -51,6 +51,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { siteContactEmail, siteContactHref } from '@/data/siteContact'
 
 interface DisclaimerContent {
   title: string

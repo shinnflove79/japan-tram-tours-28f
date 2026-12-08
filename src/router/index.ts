@@ -2,7 +2,6 @@ import {
   createRouter,
   createMemoryHistory,
   createWebHistory,
-  START_LOCATION,
   type RouteRecordRaw,
   type RouteRecordSingleView,
 } from 'vue-router'
@@ -11,6 +10,7 @@ import TramDetailsPage from '@/pages/TramDetailsPage.vue'
 import PlaceholderPage from '@/pages/PlaceholderPage.vue'
 import DisclaimerPage from '@/pages/DisclaimerPage.vue'
 import AboutPage from '@/pages/AboutPage.vue'
+import PrivacyPage from '@/pages/PrivacyPage.vue'
 import InsightsPage from '@/pages/InsightsPage.vue'
 import InsightDetailPage from '@/pages/InsightDetailPage.vue'
 import NotFoundPage from '@/pages/NotFoundPage.vue'
@@ -18,7 +18,8 @@ import i18n from '@/i18n'
 import { getInsightBySlug } from '@/data/insights'
 import { getPageMetadata } from '@/seo/pageMetadata.mjs'
 import { updateDocumentHead } from '@/seo/documentHead'
-import { sendPageView } from '@/utils/pageView'
+import { updateAnalyticsPage } from '@/utils/pageView'
+import { writePreference } from '@/utils/browserStorage'
 import { getTramWithTranslations } from '@/utils/tramHelper'
 import {
   DEFAULT_LOCALE,
@@ -72,6 +73,11 @@ const routeDefinitions: RouteDefinition[] = [
     path: '/disclaimer',
     name: 'Disclaimer',
     component: DisclaimerPage,
+  },
+  {
+    path: '/privacy',
+    name: 'Privacy',
+    component: PrivacyPage,
   },
 ]
 
@@ -152,12 +158,12 @@ router.beforeEach((to) => {
   return true
 })
 
-router.afterEach((to, from, failure) => {
+router.afterEach((to, _from, failure) => {
   if (failure) return
 
   const { locale, basePath } = stripLocalePrefix(to.path)
   i18n.global.locale.value = locale
-  localStorage.setItem('app-language', locale)
+  writePreference('app-language', locale)
 
   let content
   if (to.meta.pageName === 'TramDetails' && typeof to.params.id === 'string') {
@@ -171,9 +177,7 @@ router.afterEach((to, from, failure) => {
   const page = getPageMetadata(basePath, locale, content)
   updateDocumentHead(page, locale)
 
-  if (page && (from === START_LOCATION || to.path !== from.path)) {
-    sendPageView(page.title, to.path)
-  }
+  updateAnalyticsPage(page && { title: page.title, path: to.path })
 })
 
 export default router

@@ -109,6 +109,33 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://japanluxtrain.com/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/privacy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/privacy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/privacy" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://japanluxtrain.com/insights/best-luxury-trains-in-japan</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/insights/best-luxury-trains-in-japan" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/insights/best-luxury-trains-in-japan" />

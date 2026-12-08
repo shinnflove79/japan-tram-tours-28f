@@ -41,6 +41,7 @@
 import { computed, ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
+import { writePreference } from '@/utils/browserStorage'
 import {
   buildLocalizedPath,
   stripLocalePrefix,
@@ -69,7 +70,7 @@ const setLanguage = (code: SupportedLocale) => {
   const nextQuery = { ...route.query }
   delete nextQuery.lang
 
-  localStorage.setItem('app-language', code)
+  writePreference('app-language', code)
   void router.push({
     path: buildLocalizedPath(stripLocalePrefix(route.path).basePath, code),
     query: nextQuery,

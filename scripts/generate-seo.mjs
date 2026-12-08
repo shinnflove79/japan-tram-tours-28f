@@ -1,6 +1,6 @@
 ﻿import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { isIndexablePath } from '../src/seo/pageMetadata.mjs'
+import { STATIC_PAGE_PATHS, isIndexablePath } from '../src/seo/pageMetadata.mjs'
 
 const SITE_URL = 'https://japanluxtrain.com'
 const root = process.cwd()
@@ -18,10 +18,9 @@ if (!idsBlockMatch?.groups?.ids) {
 const tramIds = Array.from(idsBlockMatch.groups.ids.matchAll(/'([^']+)'/g)).map((match) => match[1])
 const insightsSource = readFileSync(insightsFile, 'utf8')
 const insightSlugs = Array.from(insightsSource.matchAll(/slug:\s*'([^']+)'/g)).map((match) => match[1])
-const staticPaths = ['/', '/about', '/gallery', '/insights', '/disclaimer']
 const tramPaths = tramIds.map((id) => `/tram/${id}`)
 const insightPaths = insightSlugs.map((slug) => `/insights/${slug}`)
-const indexablePaths = [...staticPaths, ...insightPaths, ...tramPaths].filter(isIndexablePath)
+const indexablePaths = [...STATIC_PAGE_PATHS, ...insightPaths, ...tramPaths].filter(isIndexablePath)
 const supportedLocales = ['en', 'ja', 'zh-TW']
 const localeToHrefLang = {
   en: 'en',

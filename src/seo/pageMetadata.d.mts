@@ -2,6 +2,7 @@ import type { SupportedLocale } from '../utils/localeRouting'
 
 export const SITE_NAME: string
 export const SITE_URL: string
+export const STATIC_PAGE_PATHS: readonly string[]
 export const SUPPORTED_LOCALES: readonly SupportedLocale[]
 export function buildLocalizedPath(path: string, locale: SupportedLocale): string
 export function isIndexablePath(path: string): boolean

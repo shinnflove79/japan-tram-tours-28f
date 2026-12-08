@@ -9,7 +9,6 @@ const messages: Record<string, string> = {
   'footer.brandDesc': 'Brand description',
   'footer.quickLinks': 'Quick Links',
   'footer.followUs': 'Contact Us',
-  'footer.contactEmail': 'shinnflove79@gmail.com',
   'footer.copyright': '© 2024 Japan Trams. All rights reserved.',
   'nav.home': 'Home',
   'nav.about': 'About',
@@ -39,8 +38,8 @@ describe('Footer', () => {
 
     const emailLink = wrapper.find('a[href^="mailto:"]')
     expect(emailLink.exists()).toBe(true)
-    expect(emailLink.attributes('href')).toBe('mailto:shinnflove79@gmail.com')
-    expect(emailLink.text()).toBe('shinnflove79@gmail.com')
+    expect(emailLink.attributes('href')).toBe('mailto:contact@japanluxtrain.com')
+    expect(emailLink.text()).toBe('contact@japanluxtrain.com')
   })
 
   it('renders copyright with the current year', () => {

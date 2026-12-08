@@ -6,6 +6,7 @@ export const SITE_NAME = 'Japan Lux Train'
 export const SUPPORTED_LOCALES = ['en', 'ja', 'zh-TW']
 
 export const SITE_URL = 'https://japanluxtrain.com'
+export const STATIC_PAGE_PATHS = ['/', '/about', '/gallery', '/insights', '/disclaimer', '/privacy']
 const DEFAULT_IMAGE = '/images/hero-home.jpg'
 const languageByLocale = { en: 'en', ja: 'ja', 'zh-TW': 'zh-Hant' }
 const segmentByLocale = { en: '', ja: '/ja', 'zh-TW': '/zh-tw' }
@@ -17,6 +18,11 @@ const conanByLocale = {
 }
 
 const STATIC_PAGE_META = {
+  privacy: {
+    en: { title: `Privacy Policy | ${SITE_NAME}`, description: 'Understand how Japan Lux Train uses analytics, cookies and external services, and how to manage your choice.' },
+    ja: { title: `プライバシーポリシー | ${SITE_NAME}`, description: 'Japan Lux Train のアクセス解析、Cookie、外部サービスの利用と設定の変更方法をご案内します。' },
+    'zh-TW': { title: `隱私權政策 | ${SITE_NAME}`, description: '了解 Japan Lux Train 如何使用流量分析、Cookie 和外部服務，以及如何管理您的選擇。' },
+  },
   about: {
     en: {
       title: `About | ${SITE_NAME}`,

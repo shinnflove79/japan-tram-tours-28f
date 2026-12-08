@@ -7,6 +7,7 @@ import { loadStaticRenderer } from './static-html.mjs'
 import {
   SITE_NAME,
   SUPPORTED_LOCALES,
+  STATIC_PAGE_PATHS,
   buildLocalizedPath,
   getNotFoundMetadata,
   getPageMetadata,
@@ -149,10 +150,8 @@ const writePage = async (path, locale, content) => {
   writeFileSync(outputPath, html, 'utf8')
 }
 
-const staticPaths = ['/', '/about', '/gallery', '/insights', '/disclaimer']
-
 for (const locale of SUPPORTED_LOCALES) {
-  for (const path of staticPaths) await writePage(path, locale)
+  for (const path of STATIC_PAGE_PATHS) await writePage(path, locale)
   for (const tram of trams) {
     const copy = LOCALE_MESSAGES[locale].trams[tramKeyMap[tram.id]]
     await writePage(`/tram/${tram.id}`, locale, {
@@ -180,5 +179,5 @@ const notFoundPage = renderPage(language, notFoundHead).replace(
 )
 writeFileSync(resolve(distDir, '404.html'), notFoundPage, 'utf8')
 
-const pageCount = (staticPaths.length + trams.length + insights.length) * SUPPORTED_LOCALES.length
+const pageCount = (STATIC_PAGE_PATHS.length + trams.length + insights.length) * SUPPORTED_LOCALES.length
 console.log(`Prerendered full HTML for ${pageCount} localized pages and a 404 fallback`)

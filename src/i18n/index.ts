@@ -3,6 +3,7 @@ import enMessages from '@/locales/en.json' with { type: 'json' }
 import zhTWMessages from '@/locales/zh-TW.json' with { type: 'json' }
 import jaMessages from '@/locales/ja.json' with { type: 'json' }
 import { DEFAULT_LOCALE, asSupportedLocale, type SupportedLocale } from '@/utils/localeRouting'
+import { readPreference } from '@/utils/browserStorage'
 
 export type MessageSchema = typeof enMessages
 
@@ -16,7 +17,7 @@ const messages: Record<SupportedLocale, MessageSchema> = {
 // Get saved language from localStorage or default to English
 const getSavedLanguage = (): SupportedLocale => {
   if (typeof window === 'undefined') return DEFAULT_LOCALE
-  const saved = localStorage.getItem('app-language')
+  const saved = readPreference('app-language')
   return asSupportedLocale(saved) || DEFAULT_LOCALE
 }
 

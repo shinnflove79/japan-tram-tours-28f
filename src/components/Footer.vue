@@ -54,16 +54,28 @@
           <h4 class="mb-4 font-heading font-bold text-white">{{ contactTitleText }}</h4>
           <p class="break-words font-body text-sm text-gray-400">
             <a
-              :href="mailtoLink"
+              :href="siteContactHref"
               class="rounded-sm transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-secondary"
             >
-              {{ contactEmailText }}
+              {{ siteContactEmail }}
             </a>
           </p>
         </div>
       </div>
 
       <div class="border-t border-accent/20 pt-8">
+        <div class="mb-2 flex flex-wrap items-center justify-center gap-x-4 font-body text-sm">
+          <router-link :to="buildLocalizedRoute('/privacy', locale)" class="py-2 underline">{{ privacy.title }}</router-link>
+          <button
+            v-if="analyticsEnabled"
+            type="button"
+            data-analytics-settings
+            aria-controls="analytics-settings"
+            :aria-expanded="settingsOpen"
+            class="py-2 underline"
+            @click="$emit('openSettings', $event)"
+          >{{ privacy.settings }}</button>
+        </div>
         <p class="text-center font-body text-sm text-gray-500">{{ copyrightText }}</p>
       </div>
     </div>
@@ -73,13 +85,18 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { buildLocalizedRoute } from '@/utils/localeRouting'
+import { privacyCopy } from '@/data/privacy'
+import { siteContactEmail, siteContactHref } from '@/data/siteContact'
+import { asSupportedLocale, buildLocalizedRoute } from '@/utils/localeRouting'
 
 defineOptions({
   name: 'AppFooter',
 })
+defineProps<{ analyticsEnabled?: boolean; settingsOpen?: boolean }>()
+defineEmits<{ openSettings: [event: MouseEvent] }>()
 
 const { t, locale } = useI18n()
+const privacy = computed(() => privacyCopy[asSupportedLocale(locale.value) ?? 'en'])
 const currentYear = new Date().getFullYear()
 
 const asText = (value: unknown, fallback = ''): string => {
@@ -105,9 +122,6 @@ const disclaimerText = computed(() => {
   return 'Copyright & Disclaimer'
 })
 
-const CONTACT_EMAIL = 'shinnflove79@gmail.com'
-const contactEmailText = computed(() => CONTACT_EMAIL)
-const mailtoLink = computed(() => `mailto:${contactEmailText.value}`)
 
 const copyrightText = computed(() => {
   const raw = asText(t('footer.copyright'), `© ${currentYear} Japan Trams. All rights reserved.`)

@@ -49,6 +49,7 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { Tram } from '@/types/tram'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
+import { trackTramCard } from '@/utils/pageView'
 
 interface Props {
   tram: Tram
@@ -83,10 +84,7 @@ const categoryKeyMap: Record<Tram['category'], string> = {
 const categoryLabel = computed(() => t(categoryKeyMap[props.tram.category]))
 
 const trackTramDetailClick = () => {
-  const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag
-  if (!gtag) return
-
-  gtag('event', 'view_tram_detail', {
+  trackTramCard({
     tram_id: props.tram.id,
     tram_name: props.tram.name,
     tram_name_ja: props.tram.nameJa,
