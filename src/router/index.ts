@@ -1,5 +1,6 @@
 import {
   createRouter,
+  createMemoryHistory,
   createWebHistory,
   START_LOCATION,
   type RouteRecordRaw,
@@ -89,7 +90,7 @@ const buildLocalizedRoutes = (locale: SupportedLocale) => {
   }))
 }
 
-const routes: RouteRecordRaw[] = [
+export const routes: RouteRecordRaw[] = [
   ...buildLocalizedRoutes(DEFAULT_LOCALE),
   ...buildLocalizedRoutes('ja'),
   ...buildLocalizedRoutes('zh-TW'),
@@ -110,7 +111,7 @@ const routes: RouteRecordRaw[] = [
 ]
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: import.meta.env.SSR ? createMemoryHistory() : createWebHistory(import.meta.env.BASE_URL),
   routes,
   scrollBehavior(_to, _from, savedPosition) {
     if (savedPosition) {

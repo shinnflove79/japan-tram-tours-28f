@@ -20,11 +20,11 @@ const getSavedLanguage = (): SupportedLocale => {
   return asSupportedLocale(saved) || DEFAULT_LOCALE
 }
 
-const i18n = createI18n<[MessageSchema], SupportedLocale, false>({
+export const createSiteI18n = (locale: SupportedLocale) => createI18n<[MessageSchema], SupportedLocale, false>({
   legacy: false,
-  locale: getSavedLanguage(),
+  locale,
   fallbackLocale: DEFAULT_LOCALE,
   messages,
 })
 
-export default i18n
+export default createSiteI18n(getSavedLanguage())

@@ -73,7 +73,7 @@
         <div class="mb-12">
           <h2 class="mb-6 font-heading text-3xl font-bold text-primary">{{ t('tramDetails.relatedTrams') }}</h2>
           <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
-            <TramCard v-for="relatedTram in relatedTrams" :key="relatedTram.id" :tram="relatedTram" />
+            <TramCard v-for="relatedTram in relatedTrams" :key="relatedTram.id" :tram="relatedTram" lazy-image />
           </div>
         </div>
 

@@ -98,8 +98,9 @@
         </p>
         <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
           <article
-            v-for="regionGroup in visibleRegionDirectoryGroups"
+            v-for="(regionGroup, index) in regionDirectoryGroups"
             :key="regionGroup.region"
+            :class="!showAllRegions && index >= mobileRegionGroupLimit ? 'hidden md:block' : undefined"
             class="rounded-2xl border border-gray-200 bg-white p-6"
           >
             <h3 class="font-heading text-2xl font-semibold text-primary">
@@ -138,7 +139,13 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <TramCard v-for="tram in visibleFeaturedTrams" :key="tram.id" :tram="tram" lazy-image />
+          <TramCard
+            v-for="(tram, index) in featuredTrams"
+            :key="tram.id"
+            :tram="tram"
+            :class="index >= 3 ? 'hidden md:block' : undefined"
+            lazy-image
+          />
         </div>
       </div>
     </section>
@@ -262,8 +269,9 @@
         </div>
         <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
           <article
-            v-for="article in visibleInsightsPreview"
+            v-for="(article, index) in featuredGuides"
             :key="article.slug"
+            :class="index >= 2 ? 'hidden md:block' : undefined"
             class="rounded-2xl border border-gray-200 p-6"
           >
             <h3 class="font-heading text-xl font-semibold text-primary">
@@ -484,7 +492,6 @@ const filteredTrams = computed(() => {
 })
 
 const featuredTrams = computed(() => filteredTrams.value.slice(0, 6))
-const visibleFeaturedTrams = computed(() => (isMobile.value ? featuredTrams.value.slice(0, 3) : featuredTrams.value))
 const popularTrams = computed(() => filteredTrams.value)
 
 const tramsByLocation = computed(() => {
@@ -526,12 +533,6 @@ const featuredGuides = computed<GuidePreview[]>(() =>
   }),
 )
 
-const insightsPreview = computed(() => featuredGuides.value)
-const visibleInsightsPreview = computed(() => (isMobile.value ? insightsPreview.value.slice(0, 2) : insightsPreview.value))
-const visibleRegionDirectoryGroups = computed(() => {
-  if (!isMobile.value || showAllRegions.value) return regionDirectoryGroups.value
-  return regionDirectoryGroups.value.slice(0, mobileRegionGroupLimit)
-})
 
 const faqItems = computed(() => [
   { question: t('home.seo.faqQ1'), answer: t('home.seo.faqA1') },

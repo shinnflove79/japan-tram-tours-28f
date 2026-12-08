@@ -3,6 +3,7 @@ import { dirname, resolve } from 'node:path'
 import enMessages from '../src/locales/en.json' with { type: 'json' }
 import jaMessages from '../src/locales/ja.json' with { type: 'json' }
 import zhTWMessages from '../src/locales/zh-TW.json' with { type: 'json' }
+import { loadStaticRenderer } from './static-html.mjs'
 import {
   SITE_NAME,
   SUPPORTED_LOCALES,
@@ -87,6 +88,9 @@ const tramsSource = readFileSync(tramsSourcePath, 'utf8')
 const insightsSource = readFileSync(insightsSourcePath, 'utf8')
 const tramHelperSource = readFileSync(tramHelperPath, 'utf8')
 const template = readFileSync(templatePath, 'utf8')
+const emptyRoot = '<div id="app"></div>'
+if (!template.includes(emptyRoot)) throw new Error('Missing application root in build template')
+const renderStaticPage = await loadStaticRenderer()
 
 const trams = evaluateLiteral(extractLiteral(tramsSource, 'export const trams:', '[', ']'))
 const insights = evaluateLiteral(extractLiteral(insightsSource, 'export const insights:', '[', ']'))
@@ -119,7 +123,7 @@ const renderPage = (language, headMarkup) => template
   .replace(/<title>[\s\S]*?<\/title>\s*/gi, '')
   .replace('</head>', () => `    ${headMarkup}\n  </head>`)
 
-const writePage = (path, locale, content) => {
+const writePage = async (path, locale, content) => {
   const metadata = getPageMetadata(path, locale, content)
   if (!metadata) throw new Error(`Missing page metadata for ${locale} ${path}`)
 
@@ -135,6 +139,12 @@ const writePage = (path, locale, content) => {
     html = html.replace('<head>', `<head>\n    ${preload}`)
   }
 
+  const body = await renderStaticPage(localizedPath)
+  if (!body.includes('<h1') || !body.includes('href=')) {
+    throw new Error(`Empty static page: ${localizedPath}`)
+  }
+  html = html.replace(emptyRoot, () => `<div id="app" data-prerendered-path="${localizedPath}">${body}</div>`)
+
   mkdirSync(dirname(outputPath), { recursive: true })
   writeFileSync(outputPath, html, 'utf8')
 }
@@ -142,10 +152,10 @@ const writePage = (path, locale, content) => {
 const staticPaths = ['/', '/about', '/gallery', '/insights', '/disclaimer']
 
 for (const locale of SUPPORTED_LOCALES) {
-  for (const path of staticPaths) writePage(path, locale)
+  for (const path of staticPaths) await writePage(path, locale)
   for (const tram of trams) {
     const copy = LOCALE_MESSAGES[locale].trams[tramKeyMap[tram.id]]
-    writePage(`/tram/${tram.id}`, locale, {
+    await writePage(`/tram/${tram.id}`, locale, {
       title: copy.name,
       description: copy.description,
       image: tram.imageUrl,
@@ -153,7 +163,7 @@ for (const locale of SUPPORTED_LOCALES) {
   }
   for (const article of insights) {
     const copy = article.content[locale]
-    writePage(`/insights/${article.slug}`, locale, { title: copy.title, description: copy.excerpt })
+    await writePage(`/insights/${article.slug}`, locale, { title: copy.title, description: copy.excerpt })
   }
 }
 
@@ -165,10 +175,10 @@ const notFoundHead = [
   '<meta name="robots" content="noindex, follow" />',
 ].join('\n    ')
 const notFoundPage = renderPage(language, notFoundHead).replace(
-  '<div id="app"></div>',
+  emptyRoot,
   `<div id="app"><main><h1>${escapeHtml(heading)}</h1><p>${escapeHtml(description)}</p><a href="/">Home</a></main></div>`,
 )
 writeFileSync(resolve(distDir, '404.html'), notFoundPage, 'utf8')
 
 const pageCount = (staticPaths.length + trams.length + insights.length) * SUPPORTED_LOCALES.length
-console.log(`Prerendered ${pageCount} localized HTML pages and a 404 fallback`)
+console.log(`Prerendered full HTML for ${pageCount} localized pages and a 404 fallback`)
