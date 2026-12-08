@@ -87,6 +87,8 @@ export const buildLocalizedPath = (path, locale) => {
   return prefix && path === '/' ? prefix : prefix + path
 }
 
+export const isIndexablePath = (path) => path !== '/gallery'
+
 const absoluteUrl = (path) => new URL(path, SITE_URL).href
 
 export const getNotFoundMetadata = (locale) => ({
@@ -125,6 +127,7 @@ export const getPageMetadata = (path, locale, content) => {
     description: copy.description,
     image: absoluteUrl(copy.image || DEFAULT_IMAGE),
     language: languageByLocale[locale],
+    indexable: isIndexablePath(path),
     canonical,
     alternates,
   }

@@ -12,7 +12,7 @@
         <div class="mb-12">
           <div class="mb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <component :is="conanDetails ? 'h2' : 'h1'" class="mb-2 font-heading text-4xl font-bold text-primary sm:text-5xl">{{ tram.name }}</component>
+              <h2 class="mb-2 font-heading text-4xl font-bold text-primary sm:text-5xl">{{ tram.name }}</h2>
               <p class="text-lg font-body font-semibold text-accent">{{ tram.nameJa }}</p>
             </div>
             <div class="mt-4 text-right sm:mt-0">

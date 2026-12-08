@@ -96,10 +96,10 @@ const trams = evaluateLiteral(extractLiteral(tramsSource, 'export const trams:',
 const insights = evaluateLiteral(extractLiteral(insightsSource, 'export const insights:', '[', ']'))
 const tramKeyMap = evaluateLiteral(extractLiteral(tramHelperSource, 'const tramKeyMap', '{', '}'))
 
-const buildHeadMarkup = ({ title, description, canonical, image, alternates }) => [
+const buildHeadMarkup = ({ title, description, canonical, image, alternates, indexable }) => [
   `<title>${escapeHtml(title)}</title>`,
   `<meta name="description" content="${escapeHtml(description)}" />`,
-  `<meta name="robots" content="${previewBuild ? 'noindex, follow' : 'index, follow'}" />`,
+  `<meta name="robots" content="${indexable && !previewBuild ? 'index, follow' : 'noindex, follow'}" />`,
   `<link rel="canonical" href="${canonical}" />`,
   ...alternates.map(
     ({ language, href }) => `<link rel="alternate" hreflang="${language}" href="${href}" />`,

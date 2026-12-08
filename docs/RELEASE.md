@@ -28,3 +28,7 @@ GitHub 远端 `origin` 为 `https://github.com/shinnflove79/japan-tram-tours-28f
 ## 回滚
 
 发布前确认固定部署 `dc276801` 仍可回滚，记录完整部署 ID 和域名规则。若定义的 URL、资源、索引或统计回归影响生产，报告影响并取得人工批准，在 Pages 生产部署列表选定该部署及关联 SHA 回滚。应预期旧代码的标题错配、重复手动导航及 `200` fallback 恢复。GA4 设置独立于 Pages 回滚，按审批处理，旧代码也继续使用手动页面浏览，通常保持关闭历史追踪。回滚后重新检查裸域三语、资源、历史跳转和当前统计行为，记录结果并留意后续 `main` 推送会重新自动部署。 [Cloudflare Pages 回滚文档](https://developers.cloudflare.com/pages/configuration/rollbacks/)
+
+## 基础 SEO 三项修复的发布与回滚
+
+本次发布只包含 Sitemap 日期、123 页重复 H1 和三语 Gallery 索引策略。发布前稳定 SHA 为 e0b50eefb539676d9dea8a8a4c46580843ece968，对应部署 ID 969b9c81-dc17-4a3c-9ce3-84d02313b33a。部署后逐页确认 159 个有效 URL、156 条 Sitemap 记录及三条 Gallery 的 noindex。若发生重大回归，在取得回滚批准后，在 Cloudflare Pages 的生产部署列表选择该稳定部署并复查 URL、索引与统计。 [稳定固定部署](https://969b9c81.japan-tram-tours-28f.pages.dev/) · [验收清单](STATIC_HTML_ROLLOUT_ACCEPTANCE.md#三语-gallery-索引调整--本地验收)

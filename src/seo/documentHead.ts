@@ -16,7 +16,7 @@ export function updateDocumentHead(page: PageMetadata | null, locale: SupportedL
   document.title = title
   document.documentElement.lang = language
   setMeta('name', 'description', description)
-  const indexable = page && window.location.origin === SITE_URL
+  const indexable = page?.indexable && window.location.origin === SITE_URL
   setMeta('name', 'robots', indexable ? 'index, follow' : 'noindex, follow')
 
   const links = [...document.head.querySelectorAll<HTMLLinkElement>(

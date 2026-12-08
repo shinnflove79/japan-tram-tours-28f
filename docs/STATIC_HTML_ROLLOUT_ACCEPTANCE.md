@@ -75,3 +75,30 @@ Node 24.14.0、npm 11.9.0、Vite 7.0.6。隔离生产构建 17.36 秒，含客�
 - 本地可在隔离目录从稳定 SHA 重建参考产物。若未来上线后发生重大异常，按发布记录由负责人回滚至固定部署 `f7f3f7b9`。本轮保留工作区及稳定生产版本，没有提交、推送、部署或调整后台。 [发布与回滚](RELEASE.md)
 
 原始数据和复核脚本保存在 Git 忽略的 `logs/static-html-rollout/`。阶段一的配对与滚动分别为 `stage1.ndjson` 和 `stage1-scroll.json`，全站性能为 `stage2.ndjson`，159 页检查为 `pages.json`。本地功能及性能验收完成，等待人工审批。
+
+## 基础 SEO 修复 · 本地验收
+
+2026-12-08（日本时间）。以 `e0b50eefb539676d9dea8a8a4c46580843ece968` 为稳定生产基准，按批准范围实施两项独立修复。现行索引政策及统计配置继续沿用。
+
+| 核验项 | 本地结果 |
+| --- | --- |
+| Sitemap | 从生成器和仓库静态 Sitemap 移除按构建时间填写的 159 个 `<lastmod>`。候选 XML 与基准相比只有这些元素移除，159 个唯一规范 URL、顺序及每个 URL 的 `en`、`ja`、`zh-Hant`、`x-default` 替代项逐条一致。用相同输入重复生成得到同一文件。 [生成脚本](../scripts/generate-seo.mjs) · [Sitemap](../public/sitemap.xml) |
+| H1 与标题层级 | 逐页核对英语、日语、繁中各 53 页的静态 `main`。159 页各有且只有一个 H1。123 页普通详情的第二个 H1 改为保留原有文字和 class 的 H2，原先的 `H1 → H3` 跳级一并消除。候选的 159 页正文中无标题级别向下跳级，柯南三语及其他页面的标题结构与基准一致。 [列车详情模板](../src/pages/TramDetailsPage.vue) |
+| 原始 HTML 与 SEO | 在旧构建中对同一第二标题仅作 H1 到 H2 的对照转换后，159 个应用根节点的序列化 HTML 均与候选一致。逐页核对 Title、Meta Description、canonical、`hreflang`、robots、分享标签、文档语言，原有内容和链接保留。Gallery 仍为 `index, follow` 且在 Sitemap。404 正文、robots.txt 和 Pages 路由及跳转文件一致。 |
+| 浏览器 | 用隔离 Chrome 在两版屏蔽统计和外部字体。三语共 15 个样本覆盖首页、长崎路面电车、江之电、柯南详情及攻略详情。禁用脚本时可读取主要内容且各有一个 H1。390px 和 1366px 下进行 30 组对照，原始 H1/H2 节点接管后保留，原始与渲染后标题层级一致。可见文字、计算后的标题样式、坐标、尺寸与基准一致，未发现横向溢出或 hydration 警告。 |
+| 工程验证 | 隔离副本的正式模式 `npm run build`、独立 `npm run type-check`、`npm run test:unit -- --run` 均通过。生成 159 页及 404 回退，4 个文件共 21 项单测通过。 |
+
+逐页证据和浏览器结果保存在 Git 忽略的 `logs/basic-seo/`。本轮仅完成本地验收，保留原工作区修改与稳定生产部署。随后另行验收三语 Gallery。
+
+## 三语 Gallery 索引调整 · 本地验收
+
+负责人于 2026-12-08 在 GSC 确认 `/gallery`、`/ja/gallery`、`/zh-tw/gallery` 均已收录，并批准纳入本地 SEO 修复。部署前的 Google 索引状态以该人工结果为准。
+
+| 核验项 | 本地结果 |
+| --- | --- |
+| 有效 URL 与 Sitemap | 正式模式的 159 个规范路径在隔离 HTTP 环境均返回 `200`，含三个 Gallery。Sitemap 只移除三个 Gallery 条目及所属替代项，其余 156 条逐字节保留，继续省略 `lastmod`。robots.txt 仍允许抓取，Pages 路由及跳转文件一致。 |
+| 原始正文与元数据 | 正式构建中只有三语 Gallery 为 `noindex, follow`，其余 156 页为 `index, follow`。预览构建全部 159 页继续使用 `noindex, follow`。两套产物各为 159 份静态正文及 404。对照上一轮基础 SEO 产物，159 页的正文、单一 H1、Title、Meta Description、canonical、四条 `hreflang`、文档语言与分享标签一致。 |
+| 浏览器 | 42 项检查通过，覆盖三语无脚本直达、正式模式桌面和移动 hydration、预览模式接管、实际页内链接、后退前进及三次界面语言切换。正式源模拟中，进入 Gallery 恢复 `noindex, follow`，离开回到首页恢复 `index, follow`。浏览器只接收本机构建产物，外部统计请求被拦截。 |
+| 构建与类型 | 隔离副本正式和预览模式的 `npm run build`、独立 `npm run type-check`、`npm run test:unit -- --run` 均通过，4 个测试文件共 21 项。 |
+
+逐页和浏览器证据在 Git 忽略的 `logs/gallery-seo/`。候选继续保留此前的 H1 与 `lastmod` 修复。发布前生产基准为 e0b50eefb539676d9dea8a8a4c46580843ece968。获准部署后，通过 GSC 观察重新抓取及退索引。

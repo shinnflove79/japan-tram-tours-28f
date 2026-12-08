@@ -51,3 +51,7 @@
 | P2 | 仓库未发现逐图授权记录或本站隐私政策。待核实仓库外凭证、告知和 GA4 数据处理设置。 |
 
 证据详见 [PROJECT_AUDIT.md](PROJECT_AUDIT.md)。阶段范围和验收条件见 [ROADMAP.md](ROADMAP.md)。
+
+## 基础 SEO 三项修复
+
+2026-12-08（日本时间），负责人通过本地验收并批准统一部署。候选保有 159 个有效页面和 156 条 Sitemap 记录。普通列车详情移除重复 H1，Sitemap 省略构建日期，三语 Gallery 保留原路径并设置 noindex。发布前基准为 e0b50eefb539676d9dea8a8a4c46580843ece968。 [本地验收](STATIC_HTML_ROLLOUT_ACCEPTANCE.md#三语-gallery-索引调整--本地验收)

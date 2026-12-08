@@ -4,12 +4,14 @@ export const SITE_NAME: string
 export const SITE_URL: string
 export const SUPPORTED_LOCALES: readonly SupportedLocale[]
 export function buildLocalizedPath(path: string, locale: SupportedLocale): string
+export function isIndexablePath(path: string): boolean
 
 export interface PageMetadata {
   title: string
   description: string
   image: string
   language: string
+  indexable: boolean
   canonical: string
   alternates: { language: string; href: string }[]
 }

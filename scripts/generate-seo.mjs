@@ -1,5 +1,6 @@
 ﻿import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { isIndexablePath } from '../src/seo/pageMetadata.mjs'
 
 const SITE_URL = 'https://japanluxtrain.com'
 const root = process.cwd()
@@ -20,7 +21,7 @@ const insightSlugs = Array.from(insightsSource.matchAll(/slug:\s*'([^']+)'/g)).m
 const staticPaths = ['/', '/about', '/gallery', '/insights', '/disclaimer']
 const tramPaths = tramIds.map((id) => `/tram/${id}`)
 const insightPaths = insightSlugs.map((slug) => `/insights/${slug}`)
-const allPaths = [...staticPaths, ...insightPaths, ...tramPaths]
+const indexablePaths = [...staticPaths, ...insightPaths, ...tramPaths].filter(isIndexablePath)
 const supportedLocales = ['en', 'ja', 'zh-TW']
 const localeToHrefLang = {
   en: 'en',
@@ -33,7 +34,6 @@ const localeToPathSegment = {
   'zh-TW': 'zh-tw',
 }
 
-const now = new Date().toISOString()
 const buildLocalizedUrl = (path, lang) => {
   const normalizedPath = path === '/' ? '/' : path
   const segment = localeToPathSegment[lang]
@@ -43,7 +43,7 @@ const buildLocalizedUrl = (path, lang) => {
   return url.toString()
 }
 
-const sitemapEntries = allPaths
+const sitemapEntries = indexablePaths
   .flatMap((path) => {
     const priority = path === '/' ? '1.0' : path.startsWith('/tram/') ? '0.8' : '0.6'
     const localizedUrls = supportedLocales.map((lang) => ({
@@ -61,7 +61,6 @@ const sitemapEntries = allPaths
             `    <xhtml:link rel="alternate" hreflang="${hrefLang}" href="${alternateUrl}" />`,
         ),
         `    <xhtml:link rel="alternate" hreflang="x-default" href="${localizedUrls[0].url}" />`,
-        `    <lastmod>${now}</lastmod>`,
         '    <changefreq>weekly</changefreq>',
         `    <priority>${priority}</priority>`,
         '  </url>',
@@ -84,4 +83,4 @@ mkdirSync(publicDir, { recursive: true })
 writeFileSync(resolve(publicDir, 'sitemap.xml'), sitemap, 'utf8')
 writeFileSync(resolve(publicDir, 'robots.txt'), robots, 'utf8')
 
-console.log(`Generated sitemap.xml (${allPaths.length * supportedLocales.length} URLs) and robots.txt`)
+console.log(`Generated sitemap.xml (${indexablePaths.length * supportedLocales.length} URLs) and robots.txt`)
