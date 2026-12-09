@@ -13,7 +13,8 @@ export interface Tram {
   nameJa: string
   location: string
   description: string
-  yearEstablished: number
+  yearEstablished?: number
+  currentNameSince?: string
   imageUrl: string
   route: string
   operatingHours: string
@@ -25,4 +26,16 @@ export interface Tram {
   bookingUrl?: string
   company?: string // operator or company name
   sourceUrl?: string // optional attribution link
+  tripGuide?: {
+    intro: string
+    transfersHeading: string
+    transfers: { label: string; detail: string; url: string }[]
+    bookingHeading: string
+    bookingNote: string
+    bookingLabel: string
+    bookingUrl: string
+    scheduleLabel: string
+    sourceUrl: string
+    imageNotice: string
+  }
 }

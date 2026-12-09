@@ -83,6 +83,7 @@
   "tramDetails": {
     "established": "開業",
     "established2": "開業",
+    "currentNameSince": "現名称の使用開始日",
     "location": "場所",
     "route": "ルート",
     "operatingHours": "営業時間",
@@ -550,16 +551,39 @@
     },
     "jrKusatsuShima": {
       "name": "草津・四万",
-      "location": "東京・上野 ⇔ 草津・軽井沢",
-      "description": "山岳温泉地や高原の朧憩客車。",
-      "route": "北部山岳ルート",
-      "operatingHours": "毎日運行（季節スケジュール）",
-      "history": "日本有数の高級温泉地への上級列車。",
+      "location": "上野 ↔ 長野原草津口（中之条経由）",
+      "description": "上野発着を中心に走る全車指定席の特急「草津・四万」。長野原草津口・中之条から温泉地へのバス乗り継ぎ、時刻表と指定席の予約方法を案内します。",
+      "route": "上野 → 大宮 → 高崎 → 渋川 → 中之条 → 長野原草津口。主な停車駅を掲載しています。利用する列車の停車駅は公式時刻表でご確認ください。",
+      "operatingHours": "定期列車は上野発着です。臨時列車は運転日が限られ、発着駅が異なる場合があります。予約前に運転日・停車駅・発車時刻をご確認ください。",
+      "history": "2023年3月18日に特急「草津」から「草津・四万」へ改称されました。",
       "highlights": [
-        "温泉リゾート",
-        "山岳雰囲気",
-        "レジャー旅行"
-      ]
+        "JR東日本のE257系",
+        "普通車全車指定席",
+        "草津温泉・四万温泉へのバス接続"
+      ],
+      "tripGuide": {
+        "intro": "JR東日本の特急「草津・四万」は吾妻線を走ります。草津温泉へは長野原草津口駅、四万温泉へは中之条駅で路線バスに乗り継げます。普通車は全車指定席です。2023年3月18日に特急「草津」から「草津・四万」へ改称されました。",
+        "transfersHeading": "温泉地へのバス乗り継ぎ",
+        "transfers": [
+          {
+            "label": "草津温泉行きのバス時刻表",
+            "detail": "長野原草津口駅からJRバス関東で草津温泉バスターミナルへ。",
+            "url": "https://www.jrbuskanto.co.jp/bus_etc/cntimep01.cfm?pa=1&pb=1&pc=j0450121&pd=0&st=1"
+          },
+          {
+            "label": "四万温泉へのアクセス",
+            "detail": "中之条駅から関越交通の路線バスで四万温泉へ。",
+            "url": "https://nakanojo-kanko.jp/access/"
+          }
+        ],
+        "bookingHeading": "指定席の予約と乗車券",
+        "bookingNote": "えきねっとで乗車日と乗降駅（例：上野から中之条）を入力し、列車と座席を選択してください。在来線チケットレス特急券は指定席特急券のみの商品です。別途、有効な乗車券などが必要です。",
+        "bookingLabel": "えきねっとの予約案内",
+        "bookingUrl": "https://www.eki-net.com/top/jrticket/guide/reserve/ticketless.html",
+        "scheduleLabel": "JR東日本の時刻表を確認",
+        "sourceUrl": "https://www.jreast.co.jp/multi/traininformation/kusatsu_shima/index.html",
+        "imageNotice": "列車のイメージ図"
+      }
     },
     "jrInahoShirayuki": {
       "name": "いなほ・しらゆき",

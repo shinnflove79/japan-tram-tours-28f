@@ -48,7 +48,8 @@ export const tramIds = [
 
 export interface TramBasic {
   id: string
-  yearEstablished: number
+  yearEstablished?: number
+  currentNameSince?: string
   imageUrl: string
   region: string
   category?: TramCategory
@@ -153,7 +154,6 @@ const bookingUrlById: Partial<Record<string, string>> = {
   'jr-nikko-kinugawa': 'https://www.eki-net.com/',
   'jr-odoriko': 'https://www.eki-net.com/',
   'jr-sazanami-wakashio': 'https://www.eki-net.com/',
-  'jr-kusatsu-shima': 'https://www.eki-net.com/',
   'jr-inaho-shirayuki': 'https://www.eki-net.com/',
   'west-express-ginga': 'https://www.jr-odekake.net/',
   'twilight-express-mizukaze': 'https://www.twilightexpress-mizukaze.jp/en/',
@@ -414,9 +414,9 @@ export const trams: TramBasic[] = [
   },
   {
     id: 'jr-kusatsu-shima',
-    yearEstablished: 1999,
-    imageUrl: '/images/trams/jr-kusatsu-shima.jpg',
-    region: 'Chubu',
+    currentNameSince: '2023-03-18',
+    imageUrl: '/images/trams/kusatsu-shima-illustration.png',
+    region: 'Kanto',
     company: 'JR East',
     sourceUrl: 'https://www.jreast.co.jp/en/multi/traininformation/kusatsu_shima/',
   },

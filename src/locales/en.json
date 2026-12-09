@@ -83,6 +83,7 @@
   "tramDetails": {
     "established": "Est.",
     "established2": "Established",
+    "currentNameSince": "Current name since",
     "location": "Location",
     "route": "Route",
     "operatingHours": "Operating Hours",
@@ -550,16 +551,39 @@
     },
     "jrKusatsuShima": {
       "name": "Kusatsu & Shima",
-      "location": "Tokyo/Ueno ⇔ Kusatsu, Karuizawa",
-      "description": "Mountain resort express trains offering hot spring and mountain leisure.",
-      "route": "Northern mountain routes",
-      "operatingHours": "Daily service with seasonal scheduling",
-      "history": "Premium trains for visiting Japan's famous mountain onsen.",
+      "location": "Ueno ↔ Naganohara-Kusatsuguchi via Nakanojo",
+      "description": "JR East’s all-reserved limited express usually runs from Ueno. Find the stops for Kusatsu and Shima Onsen, bus connections and how to book.",
+      "route": "Ueno → Omiya → Takasaki → Shibukawa → Nakanojo → Naganohara-Kusatsuguchi. This is a selection of stops. Check the timetable for your train.",
+      "operatingHours": "Regular services start or end at Ueno. Extra trains run on selected dates and may start or end at another station. Check the date, stations and departure time before booking.",
+      "history": "JR East renamed the former Kusatsu limited express on March 18, 2023.",
       "highlights": [
-        "Hot spring resorts",
-        "Mountain atmosphere",
-        "Leisure travel"
-      ]
+        "JR East E257 series",
+        "All seats reserved",
+        "Bus connections to Kusatsu and Shima Onsen"
+      ],
+      "tripGuide": {
+        "intro": "JR East’s Kusatsu-Shima limited express runs along the Agatsuma Line. Change at Naganohara-Kusatsuguchi for Kusatsu Onsen, or at Nakanojo for Shima Onsen. All seats in ordinary cars are reserved. JR East renamed the former Kusatsu limited express on March 18, 2023.",
+        "transfersHeading": "Bus connections to the hot springs",
+        "transfers": [
+          {
+            "label": "Kusatsu Onsen bus timetable",
+            "detail": "At Naganohara-Kusatsuguchi, take JR Bus Kanto to Kusatsu Onsen Bus Terminal.",
+            "url": "https://www.jrbuskanto.co.jp/bus_etc/cntimep01.cfm?pa=1&pb=1&pc=j0450121&pd=0&st=1"
+          },
+          {
+            "label": "Shima Onsen access guide",
+            "detail": "At Nakanojo, take the Kan-etsu Transportation bus to Shima Onsen.",
+            "url": "https://nakanojo-kanko.jp/shima/en/"
+          }
+        ],
+        "bookingHeading": "Reserved seats and tickets",
+        "bookingNote": "In JR-EAST Train Reservation, search by travel date and station pair, such as Ueno to Nakanojo. Check the train, reserved seat and ticket collection or boarding instructions. An Eki-net conventional ticketless limited-express ticket covers the reserved-seat supplement only. A separate base-fare ticket or other valid fare is required.",
+        "bookingLabel": "Open JR-EAST Train Reservation",
+        "bookingUrl": "https://www.eki-net.com/en/jreast-train-reservation/Top/Index",
+        "scheduleLabel": "Check JR East timetables",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/traininformation/kusatsu_shima/",
+        "imageNotice": "Generic train illustration"
+      }
     },
     "jrInahoShirayuki": {
       "name": "Inaho & Shirayuki",

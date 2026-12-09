@@ -83,6 +83,7 @@
   "tramDetails": {
     "established": "建於",
     "established2": "建立",
+    "currentNameSince": "現行名稱啟用日期",
     "location": "位置",
     "route": "路線",
     "operatingHours": "營業時間",
@@ -549,17 +550,40 @@
       ]
     },
     "jrKusatsuShima": {
-      "name": "草津號 · 四萬號",
-      "location": "東京·上野 ⇔ 草津·輕井澤",
-      "description": "山岳溫泉地與高原度假的高級快車列車。",
-      "route": "北部山岳路線",
-      "operatingHours": "全日運行（季節時程）",
-      "history": "前往日本頂級溫泉地的高級列車。",
+      "name": "草津・四萬號",
+      "location": "上野 ↔ 長野原草津口（經中之條）",
+      "description": "草津・四萬號是 JR 東日本全車指定席特急，通常由上野出發。前往草津溫泉在長野原草津口轉巴士，四萬溫泉在中之條轉巴士。查詢官方時刻與訂位方式。",
+      "route": "上野 → 大宮 → 高崎 → 澀川 → 中之條 → 長野原草津口。以上為主要停靠站，請依搭乘日期及車次查閱 JR 東日本時刻表。",
+      "operatingHours": "定期班次往返上野站。臨時班次僅在指定日期行駛，起訖車站可能不同。訂位前請確認運行日、停靠站及發車時間。",
+      "history": "原特急「草津」於 2023 年 3 月 18 日改名為「草津・四萬」。",
       "highlights": [
-        "溫泉度假村",
-        "山岳氛圍",
-        "休閒旅遊"
-      ]
+        "JR 東日本 E257 系列",
+        "普通車全車指定席",
+        "草津溫泉及四萬溫泉巴士接駁"
+      ],
+      "tripGuide": {
+        "intro": "草津・四萬號是行經吾妻線的 JR 東日本特急。前往草津溫泉請在長野原草津口轉搭巴士，前往四萬溫泉則在中之條轉乘。普通車全車指定席。原特急「草津」於 2023 年 3 月 18 日改名為「草津・四萬」。",
+        "transfersHeading": "溫泉接駁巴士",
+        "transfers": [
+          {
+            "label": "草津溫泉巴士時刻表",
+            "detail": "在長野原草津口站轉搭 JR 巴士關東至草津溫泉巴士總站。",
+            "url": "https://www.jrbuskanto.co.jp/bus_etc/cntimep01.cfm?pa=1&pb=1&pc=j0450121&pd=0&st=1"
+          },
+          {
+            "label": "四萬溫泉交通指南",
+            "detail": "在中之條站轉搭關越交通路線巴士至四萬溫泉。",
+            "url": "https://nakanojo-kanko.jp/shima/chinese-traditional/"
+          }
+        ],
+        "bookingHeading": "指定席訂位與乘車券",
+        "bookingNote": "可在 JR-EAST Train Reservation 切換繁體中文，輸入乘車日及上下車站（例如上野到長野原草津口），確認車次、座位及取票或乘車方式。日本版 Eki-net 的在來線免取票特急券只包含指定席特急券，另需有效乘車券或其他適用乘車憑證。",
+        "bookingLabel": "開啟 JR-EAST Train Reservation",
+        "bookingUrl": "https://www.eki-net.com/en/jreast-train-reservation/Top/Index",
+        "scheduleLabel": "查詢 JR 東日本時刻表",
+        "sourceUrl": "https://www.jreast.co.jp/zh-CHT/multi/traininformation/kusatsu_shima/",
+        "imageNotice": "列車示意圖"
+      }
     },
     "jrInahoShirayuki": {
       "name": "稻穗號 · 白雪號",

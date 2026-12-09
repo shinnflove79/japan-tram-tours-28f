@@ -4,7 +4,7 @@
       :title="conanDetails?.heading ?? tram.name"
       :subtitle="tram.nameJa"
       :imageUrl="tram.imageUrl"
-      :imageNotice="conanDetails?.imageNotice"
+      :imageNotice="conanDetails?.imageNotice ?? tram.tripGuide?.imageNotice"
     />
 
     <section class="px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
@@ -16,8 +16,8 @@
               <p class="text-lg font-body font-semibold text-accent">{{ tram.nameJa }}</p>
             </div>
             <div class="mt-4 text-right sm:mt-0">
-              <p class="text-sm font-body text-gray-600">{{ conanDetails?.themeLaunchLabel ?? t('tramDetails.established2') }}</p>
-              <p class="font-heading text-3xl font-bold text-primary">{{ tram.yearEstablished }}</p>
+              <p class="text-sm font-body text-gray-600">{{ serviceDateLabel }}</p>
+              <p class="font-heading text-3xl font-bold text-primary">{{ tram.currentNameSince ?? tram.yearEstablished }}</p>
             </div>
           </div>
 
@@ -36,10 +36,10 @@
           <div class="ml-4 mt-4 inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-primary sm:mt-0">
             <span class="font-body font-semibold">{{ bookingTypeLabel }}</span>
           </div>
-          <p v-if="conanDetails" class="mt-4 font-body text-gray-600">{{ conanDetails.intro }}</p>
+          <p v-if="conanDetails || tram.tripGuide" class="mt-4 font-body text-gray-600">{{ conanDetails?.intro ?? tram.tripGuide?.intro }}</p>
           <div v-if="bookingUrl" class="mt-4">
             <a :href="bookingUrl" target="_blank" rel="noopener noreferrer" class="text-sm text-primary underline">
-              {{ t('tramDetails.bookingLink') }}
+              {{ tram.tripGuide?.bookingLabel ?? t('tramDetails.bookingLink') }}
             </a>
           </div>
         </div>
@@ -55,7 +55,26 @@
             <a v-if="conanDetails" href="https://www.pref.tottori.lg.jp/hakuto/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline">
               {{ conanDetails.scheduleLink }}
             </a>
+            <a v-else-if="tram.tripGuide" href="https://timetables.jreast.co.jp/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline">
+              {{ tram.tripGuide.scheduleLabel }}
+            </a>
           </div>
+        </div>
+
+        <div v-if="tram.tripGuide" class="mb-12 space-y-6 border-b border-gray-200 pb-12">
+          <section>
+            <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ tram.tripGuide.transfersHeading }}</h2>
+            <ul class="list-disc space-y-2 pl-5 font-body leading-7 text-gray-700">
+              <li v-for="transfer in tram.tripGuide.transfers" :key="transfer.url">
+                <a :href="transfer.url" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline">{{ transfer.label }}</a>
+                <span> {{ transfer.detail }}</span>
+              </li>
+            </ul>
+          </section>
+          <section>
+            <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ tram.tripGuide.bookingHeading }}</h2>
+            <p class="font-body leading-7 text-gray-700">{{ tram.tripGuide.bookingNote }}</p>
+          </section>
         </div>
 
         <div class="mb-12 rounded-2xl border border-primary/20 bg-primary/5 p-6">
@@ -185,6 +204,10 @@ const conanBookingUrls: Record<string, string> = {
 }
 const bookingUrl = computed(() =>
   conanDetails.value ? conanBookingUrls[locale.value] ?? conanBookingUrls.en : tram.value?.bookingUrl,
+)
+const serviceDateLabel = computed(() =>
+  conanDetails.value?.themeLaunchLabel ??
+  t(tram.value?.currentNameSince ? 'tramDetails.currentNameSince' : 'tramDetails.established2'),
 )
 
 const relatedTrams = computed(() =>

@@ -468,7 +468,7 @@ const regionDirectoryGroups = computed(() => {
     .filter((region) => groups[region]?.length)
     .map((region) => ({
       region,
-      trams: [...groups[region]].sort((a, b) => b.yearEstablished - a.yearEstablished).slice(0, 4),
+      trams: [...groups[region]].sort((a, b) => (b.yearEstablished ?? 0) - (a.yearEstablished ?? 0)).slice(0, 4),
     }))
 })
 

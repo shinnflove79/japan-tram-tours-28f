@@ -76,6 +76,8 @@ export function getTramWithTranslations(id: string, locale: string): Tram | unde
   const jaTramData = jaMessages.trams[tramKey]
   if (!tramData) return undefined
 
+  const tripGuide = 'tripGuide' in tramData ? tramData.tripGuide : undefined
+
   return {
     id: basicTram.id,
     name: tramData.name,
@@ -83,6 +85,7 @@ export function getTramWithTranslations(id: string, locale: string): Tram | unde
     location: tramData.location,
     description: tramData.description,
     yearEstablished: basicTram.yearEstablished,
+    currentNameSince: basicTram.currentNameSince,
     imageUrl: basicTram.imageUrl,
     route: tramData.route,
     operatingHours: tramData.operatingHours,
@@ -91,9 +94,10 @@ export function getTramWithTranslations(id: string, locale: string): Tram | unde
     region: basicTram.region,
     category: basicTram.category ?? getTramCategory(basicTram.id),
     bookingType: basicTram.bookingType ?? getTramBookingType(basicTram.id),
-    bookingUrl: basicTram.bookingUrl ?? getTramBookingUrl(basicTram.id, basicTram.sourceUrl),
+    bookingUrl: tripGuide?.bookingUrl ?? basicTram.bookingUrl ?? getTramBookingUrl(basicTram.id, basicTram.sourceUrl),
     company: basicTram.company,
-    sourceUrl: basicTram.sourceUrl,
+    sourceUrl: tripGuide?.sourceUrl ?? basicTram.sourceUrl,
+    tripGuide,
   }
 }
 

@@ -33,7 +33,7 @@
         </p>
         <div class="flex items-center justify-between border-t border-gray-200 pt-4">
           <span class="text-xs font-body text-gray-500">
-            {{ t(isConan ? 'trams.detectiveConanTrain.themeLaunchLabel' : 'tramDetails.established') }} {{ tram.yearEstablished }}
+            {{ t(dateLabel) }} {{ tram.currentNameSince ?? tram.yearEstablished }}
           </span>
           <span class="text-sm font-heading font-bold text-accent transition-colors group-hover:text-accent-light">
             {{ t('tramCard.learnMore') }}
@@ -59,7 +59,13 @@ interface Props {
 const props = defineProps<Props>()
 const { t, locale } = useI18n()
 const isConan = computed(() => props.tram.id === 'detective-conan-train')
-const imageNotice = computed(() => isConan.value ? t('trams.detectiveConanTrain.imageNotice') : undefined)
+const imageNotice = computed(() =>
+  isConan.value ? t('trams.detectiveConanTrain.imageNotice') : props.tram.tripGuide?.imageNotice,
+)
+const dateLabel = computed(() => {
+  if (props.tram.currentNameSince) return 'tramDetails.currentNameSince'
+  return isConan.value ? 'trams.detectiveConanTrain.themeLaunchLabel' : 'tramDetails.established'
+})
 
 const fallbackCardImage = '/images/tram-placeholder.svg'
 
