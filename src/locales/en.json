@@ -394,17 +394,61 @@
       ]
     },
     "izukyuSaphirOdoriko": {
-      "name": "Izukyu SAPHIR Odoriko",
-      "location": "Izu Peninsula, Shizuoka",
-      "description": "A luxury sightseeing train offering spectacular coastal and mountain views.",
-      "route": "Atami – Izukyu-Shimoda",
-      "operatingHours": "Limited daily service",
-      "history": "Redesigned in 2015, it combines vintage charm with modern comfort.",
+      "name": "SAPHIR Odoriko",
+      "location": "Tokyo ↔ Izukyu-Shimoda",
+      "description": "Ride JR East’s all-Green Car limited express to Izukyu-Shimoda. Compare Premium Green seats and private compartments, and learn how to book your seat and meals.",
+      "route": "Key stops from Tokyo: Shinagawa, Yokohama, Atami, Ito, Izu-Kogen, Kawazu and Izukyu-Shimoda. The service uses the Izukyu Line between Ito and Izukyu-Shimoda. Check your train’s stops before booking.",
+      "operatingHours": "Trains 1 and 2 normally run daily between Tokyo and Izukyu-Shimoda. On selected dates, train 3 leaves from Tokyo, train 5 from Shinjuku, and train 4 returns to Tokyo. Check the departure station and operating date.",
+      "history": "SAPHIR Odoriko began service on March 14, 2020.",
       "highlights": [
-        "Ocean vistas",
-        "Luxury seating",
-        "Photo opportunities"
-      ]
+        "Premium Green seats",
+        "Green Car private compartments",
+        "Onboard cafeteria"
+      ],
+      "tripGuide": {
+        "intro": "SAPHIR Odoriko is JR East’s limited express to Izukyu-Shimoda. The eight-car E261 train entered service on March 14, 2020. All passenger seats are reserved Green Car seats. For Shuzenji, choose a regular Odoriko bound for Shuzenji.",
+        "bookingLabel": "Book Green Car or Premium Green seats with JR-EAST Train Reservation",
+        "bookingUrl": "https://www.eki-net.com/en/jreast-train-reservation/Top/Index",
+        "scheduleLabel": "Check JR East’s SAPHIR Odoriko timetable",
+        "scheduleUrl": "https://www.jreast.co.jp/saphir/en/cars/station/",
+        "sourceUrl": "https://www.jreast.co.jp/saphir/en/",
+        "imageNotice": "Generic illustration · not a photo of the train",
+        "sections": [
+          {
+            "heading": "Green Car, Premium Green and private compartments",
+            "paragraphs": [
+              "Car 1 has Premium Green seats with one individual seat on each side of the aisle. Cars 5–8 have Green Car seats with two seats on one side and one on the other.",
+              "Cars 2 and 3 have private compartments for 1–4 or 1–6 people. A compartment cannot be booked for a trip entirely on the Izukyu Line between Ito and Izukyu-Shimoda."
+            ],
+            "links": [
+              { "label": "JR East car and seat guide", "url": "https://www.jreast.co.jp/saphir/en/cars/" },
+              { "label": "Izukyu fares and compartment restrictions", "url": "https://www.izukyu.co.jp/fares/express.php" }
+            ]
+          },
+          {
+            "heading": "How to reserve and what tickets you need",
+            "paragraphs": [
+              "Green Car and Premium Green seats can be booked online through JR-EAST Train Reservation. For a private compartment, use a JR ticket office (Midori-no-madoguchi) or reserved-seat ticket machine.",
+              "Before boarding, make sure you have a valid basic-fare ticket and the limited-express and Green Car or compartment tickets for your trip. Select your travel date and stations to check the fare and availability."
+            ],
+            "links": [
+              { "label": "JR East fares and ticket charges", "url": "https://www.jreast.co.jp/saphir/en/cars/ticket/" }
+            ]
+          },
+          {
+            "heading": "Cafeteria and separate meal reservations",
+            "paragraphs": [
+              "Book your train seat first. Reserve and pay for meals separately through SAPHIR Pay. Use a smartphone and the Japanese-language booking page, and pay online by card after registering. Main dishes are limited by time slot. Ask the attendant about same-day availability.",
+              "Premium Green and Green Car passengers are served main dishes in the car 4 cafeteria. If you booked a private compartment, the main dish is delivered there. Check the current menu for your trip."
+            ],
+            "links": [
+              { "label": "JR East cafeteria and menu", "url": "https://www.jreast.co.jp/saphir/en/food/" },
+              { "label": "Order meals with SAPHIR Pay (Japanese)", "url": "https://maas-portal.com/saphir-pay/tickets/4791" }
+            ]
+          }
+        ],
+        "relatedTram": { "id": "jr-odoriko", "label": "See the regular Odoriko for Shuzenji and Izukyu-Shimoda" }
+      }
     },
     "kuramaRailway": {
       "name": "Kurama Railway",

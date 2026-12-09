@@ -55,14 +55,14 @@
             <a v-if="conanDetails" href="https://www.pref.tottori.lg.jp/hakuto/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline">
               {{ conanDetails.scheduleLink }}
             </a>
-            <a v-else-if="tram.tripGuide" href="https://timetables.jreast.co.jp/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline">
+            <a v-else-if="tram.tripGuide" :href="tram.tripGuide.scheduleUrl ?? 'https://timetables.jreast.co.jp/'" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline">
               {{ tram.tripGuide.scheduleLabel }}
             </a>
           </div>
         </div>
 
         <div v-if="tram.tripGuide" class="mb-12 space-y-6 border-b border-gray-200 pb-12">
-          <section>
+          <section v-if="tram.tripGuide.transfers?.length">
             <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ tram.tripGuide.transfersHeading }}</h2>
             <ul class="list-disc space-y-2 pl-5 font-body leading-7 text-gray-700">
               <li v-for="transfer in tram.tripGuide.transfers" :key="transfer.url">
@@ -71,10 +71,28 @@
               </li>
             </ul>
           </section>
-          <section>
+          <section v-if="tram.tripGuide.bookingNote">
             <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ tram.tripGuide.bookingHeading }}</h2>
             <p class="font-body leading-7 text-gray-700">{{ tram.tripGuide.bookingNote }}</p>
           </section>
+          <section v-for="section in tram.tripGuide.sections" :key="section.heading">
+            <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ section.heading }}</h2>
+            <p v-for="paragraph in section.paragraphs" :key="paragraph" class="mb-2 font-body leading-7 text-gray-700">
+              {{ paragraph }}
+            </p>
+            <ul class="list-disc space-y-2 pl-5 font-body leading-7 text-gray-700">
+              <li v-for="link in section.links" :key="link.url">
+                <a :href="link.url" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline">{{ link.label }}</a>
+              </li>
+            </ul>
+          </section>
+          <router-link
+            v-if="tram.tripGuide.relatedTram"
+            :to="buildLocalizedRoute(`/tram/${tram.tripGuide.relatedTram.id}`, locale)"
+            class="inline-block font-semibold text-primary underline"
+          >
+            {{ tram.tripGuide.relatedTram.label }}
+          </router-link>
         </div>
 
         <div class="mb-12 rounded-2xl border border-primary/20 bg-primary/5 p-6">

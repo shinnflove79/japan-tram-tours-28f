@@ -394,17 +394,61 @@
       ]
     },
     "izukyuSaphirOdoriko": {
-      "name": "伊豆急行SAPHIR踊子號",
-      "location": "靜岡縣伊豆半島",
-      "description": "提供海岸與山巒絕景的高級觀光列車。",
-      "route": "熱海～伊豆急下田",
-      "operatingHours": "限定運行",
-      "history": "2015年翻新，融合懷舊與現代風格。",
+      "name": "SAPHIR踊子號",
+      "location": "東京 ⇔ 伊豆急下田",
+      "description": "JR 東日本 SAPHIR 踊子號往返東京與伊豆急下田。比較頂級綠色座席、綠色包廂及一般綠色座席，查詢車票訂位與餐飲預約方式。",
+      "route": "東京發車的主要停靠站包括品川、橫濱、熱海、伊東、伊豆高原、河津與伊豆急下田。伊東至伊豆急下田行駛伊豆急行線，實際停靠站依車次而定。",
+      "operatingHours": "東京至伊豆急下田的 1 號及回東京的 2 號通常每日行駛。指定日期另有東京發的 3 號、新宿發的 5 號及回東京的 4 號。訂位前請確認行駛日期和上車站。",
+      "history": "SAPHIR 踊子號於 2020 年 3 月 14 日開始營運。",
       "highlights": [
-        "海景觀光",
-        "豪華座椅",
-        "拍照景點"
-      ]
+        "頂級綠色座席",
+        "綠色包廂",
+        "車上餐廳"
+      ],
+      "tripGuide": {
+        "intro": "SAPHIR 踊子號（JR 東日本繁中寫作「SAPHIR踴子」）是前往伊豆急下田的特急。列車於 2020 年 3 月 14 日開始營運，使用 E261 系 8 輛編組，所有客席均為綠色車廂指定席。要去修善寺，請選搭開往修善寺的普通舞女號。",
+        "bookingLabel": "在 JR-EAST Train Reservation 預訂綠色車廂或頂級綠色座席",
+        "bookingUrl": "https://www.eki-net.com/en/jreast-train-reservation/Top/Index",
+        "scheduleLabel": "查詢 JR 東日本的 SAPHIR 踊子號時刻表",
+        "scheduleUrl": "https://www.jreast.co.jp/saphir/en/cars/station/",
+        "sourceUrl": "https://www.jreast.co.jp/zh-CHT/multi/traininformation/saphir/",
+        "imageNotice": "通用列車示意圖，並非實車照片",
+        "sections": [
+          {
+            "heading": "三種座席：綠色車廂、頂級綠色座席與綠色包廂",
+            "paragraphs": [
+              "1 號車的頂級綠色座席（Premium Green）在走道兩側各有一張獨立座椅。5～8 號車為綠色車廂（Green Car），每排走道兩側分別設兩席和一席。",
+              "2、3 號車設有綠色包廂，分為 1～4 人與 1～6 人兩種。若只搭乘伊東至伊豆急下田的伊豆急行線區間，無法使用包廂。"
+            ],
+            "links": [
+              { "label": "JR 東日本車廂及座席說明", "url": "https://www.jreast.co.jp/saphir/en/cars/" },
+              { "label": "伊豆急行票價與包廂使用限制", "url": "https://www.izukyu.co.jp/fares/express.php" }
+            ]
+          },
+          {
+            "heading": "車票訂位：座席可上網預訂，包廂到車站辦理",
+            "paragraphs": [
+              "綠色車廂與頂級綠色座席可用 JR-EAST Train Reservation 線上預訂。綠色包廂請到 JR 綠色窗口或指定席售票機辦理。",
+              "上車前備妥有效乘車券，以及適用於搭乘區間的特急券和綠色座席或包廂所需票券。以搭乘日期和上下車站查詢票價與餘位。"
+            ],
+            "links": [
+              { "label": "JR 東日本票價及費用說明", "url": "https://www.jreast.co.jp/saphir/en/cars/ticket/" }
+            ]
+          },
+          {
+            "heading": "車上餐廳與餐飲預約",
+            "paragraphs": [
+              "先訂車票，再用手機開啟日文版 SAPHIR Pay，另外預約餐點及付款。預約須註冊並以信用卡線上付款。主餐依時段限量，若想當天加訂，可向車上服務人員詢問有無名額。",
+              "頂級綠色座席與一般綠色車廂旅客到 4 號車餐廳用主餐；綠色包廂旅客的主餐送至包廂。出發前請查閱適用的官方菜單。"
+            ],
+            "links": [
+              { "label": "JR 東日本車上餐廳與菜單", "url": "https://www.jreast.co.jp/saphir/food/" },
+              { "label": "開啟 SAPHIR Pay 預約餐飲（日文）", "url": "https://maas-portal.com/saphir-pay/tickets/4791" }
+            ]
+          }
+        ],
+        "relatedTram": { "id": "jr-odoriko", "label": "前往修善寺或伊豆急下田：查看普通舞女號" }
+      }
     },
     "kuramaRailway": {
       "name": "鞍馬鐵道",

@@ -28,14 +28,21 @@ export interface Tram {
   sourceUrl?: string // optional attribution link
   tripGuide?: {
     intro: string
-    transfersHeading: string
-    transfers: { label: string; detail: string; url: string }[]
-    bookingHeading: string
-    bookingNote: string
+    transfersHeading?: string
+    transfers?: { label: string; detail: string; url: string }[]
+    bookingHeading?: string
+    bookingNote?: string
     bookingLabel: string
     bookingUrl: string
     scheduleLabel: string
+    scheduleUrl?: string
     sourceUrl: string
     imageNotice: string
+    sections?: {
+      heading: string
+      paragraphs: string[]
+      links: { label: string; url: string }[]
+    }[]
+    relatedTram?: { id: string; label: string }
   }
 }
