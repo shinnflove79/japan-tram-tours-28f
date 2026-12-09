@@ -569,16 +569,51 @@
     },
     "jrOdoriko": {
       "name": "舞女號",
-      "location": "東京·新宿 ⇔ 伊豆急下田、修善寺",
-      "description": "前往伊豆半島海濱與溫泉的風光快速列車。",
-      "route": "伊豆半島路線",
-      "operatingHours": "全日運行",
-      "history": "前往海灘與溫泉熱門目的地的標準列車。",
+      "location": "東京一帶 ⇔ 伊豆急下田、修善寺",
+      "description": "JR 舞女號是前往伊豆的特急列車。比較伊豆急下田與修善寺兩個方向，查詢主要停靠站、指定席與官方訂位方式。",
+      "route": "從東京一帶前往熱海。往伊豆急下田經伊東，往修善寺經三島。選擇與目的地相符的班次和車廂。",
+      "operatingHours": "舞女號有每日班次和指定日期行駛的班次，部分由新宿或池袋出發。搭車前請核對日期、上車站與終點。",
+      "history": "舞女號於 1981 年 10 月開始營運，定期班次於 2021 年 3 月統一使用翻新的 E257 系。",
       "highlights": [
-        "海灘眺望",
-        "海灘存取",
-        "溫泉入口"
-      ]
+        "經伊東前往伊豆急下田",
+        "經三島前往修善寺",
+        "指定席"
+      ],
+      "tripGuide": {
+        "intro": "JR 舞女號（Odoriko，JR 東日本稱「踴子號」）是往伊豆半島的特急。去伊東或伊豆東海岸，請選伊豆急下田方向；去修善寺，請選經三島前往修善寺的車次或車廂。舞女號於 1981 年 10 月開始營運，定期班次於 2021 年 3 月統一使用翻新的 E257 系。",
+        "bookingLabel": "在 JR-EAST Train Reservation 預訂舞女號指定席",
+        "bookingUrl": "https://www.eki-net.com/en/jreast-train-reservation/Top/Index",
+        "scheduleLabel": "到 JR 東日本時刻表核對車次及停靠站",
+        "scheduleUrl": "https://timetables.jreast.co.jp/en/",
+        "sourceUrl": "https://www.jreast.co.jp/zh-CHT/multi/traininformation/odoriko/",
+        "imageNotice": "通用列車示意圖，並非實車照片",
+        "sections": [
+          {
+            "heading": "伊豆急下田與修善寺：兩個方向怎麼選？",
+            "paragraphs": [
+              "伊豆急下田方向：離開熱海後，沿途主要停靠伊東、伊豆高原、河津等站。伊東至伊豆急下田行駛伊豆急行線。",
+              "修善寺方向：離開熱海後經三島，轉入伊豆箱根鐵道駿豆線，經伊豆長岡等站到修善寺。",
+              "部分班次如時刻表所列的舞女號 1 號，兩組車廂會連掛至熱海再分開。部分班次只開往單一終點。請依乘車日核對車次，上車前確認車票的車廂號碼和車廂顯示的目的地。"
+            ],
+            "links": [
+              { "label": "JR 東日本舞女號路線與停靠站", "url": "https://www.jreast.co.jp/zh-CHT/multi/traininformation/odoriko/" }
+            ]
+          },
+          {
+            "heading": "指定席、車廂選擇與訂位",
+            "paragraphs": [
+              "普通車可預訂指定席。綠色車廂只在部分車次或編組提供，訂位時請確認所選終點可預訂的座席。",
+              "適用區間的座席未指定券可使用普通車空位，持該座位指定席票券的旅客到場時須讓座，座位不保證。若只搭乘伊豆箱根鐵道線內區間，請依 JR 時刻表指示購買座席未指定券。",
+              "在 JR-EAST Train Reservation 或 JR 窗口、指定席售票機，依實際乘車日與上下車站訂位。使用免取票特急券時仍須備妥乘車券。若跨越交通 IC 卡使用區域，請先確認全程車資的支付方式。"
+            ],
+            "links": [
+              { "label": "JR 東日本免取票特急券說明", "url": "https://www.jreast.co.jp/en/multi/ticket/eticket.html" },
+              { "label": "伊豆急行特急票價與座席規則", "url": "https://www.izukyu.co.jp/fares/express.php" }
+            ]
+          }
+        ],
+        "relatedTram": { "id": "izukyu-saphir-odoriko", "label": "比較前往伊豆急下田、全車綠色座席的 SAPHIR 踊子號" }
+      }
     },
     "jrSazanamiWakashio": {
       "name": "漣號 · 若潮號",

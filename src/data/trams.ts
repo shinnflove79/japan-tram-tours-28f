@@ -398,8 +398,8 @@ export const trams: TramBasic[] = [
   },
   {
     id: 'jr-odoriko',
-    yearEstablished: 1995,
-    imageUrl: '/images/trams/jr-odoriko.jpg',
+    yearEstablished: 1981,
+    imageUrl: '/images/trams/jr-odoriko-illustration.png',
     region: 'Kanto',
     company: 'JR East',
     sourceUrl: 'https://www.jreast.co.jp/en/multi/traininformation/odoriko/',

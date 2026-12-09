@@ -569,16 +569,51 @@
     },
     "jrOdoriko": {
       "name": "Odoriko",
-      "location": "Tokyo/Shinjuku ⇔ Izukyu-Shimoda, Shuzenji",
-      "description": "Scenic coastal express train with ocean and mountain views.",
-      "route": "Izu Peninsula routes",
-      "operatingHours": "Daily service",
-      "history": "A favorite train for beach and hot spring destinations.",
+      "location": "Tokyo area ⇔ Izukyu-Shimoda or Shuzenji",
+      "description": "JR East’s Odoriko limited express serves Izukyu-Shimoda and Shuzenji. Check which train and cars to board, and how to reserve a seat.",
+      "route": "From the Tokyo area to Atami. For the east coast, take the train or cars for Izukyu-Shimoda via Ito. For Shuzenji, choose the service or cars via Mishima.",
+      "operatingHours": "Odoriko has daily services and additional trains on selected dates. Some trains start at Shinjuku or Ikebukuro. Check your travel date, departure station and destination.",
+      "history": "The Odoriko limited express began service in October 1981. Regular services switched entirely to refurbished E257 trains in March 2021.",
       "highlights": [
-        "Coastal views",
-        "Beach access",
-        "Onsen gateways"
-      ]
+        "Izukyu-Shimoda via Ito",
+        "Shuzenji via Mishima",
+        "Reserved seats"
+      ],
+      "tripGuide": {
+        "intro": "JR East’s Odoriko is a limited express to the Izu Peninsula. Choose Izukyu-Shimoda for Ito and the east coast, or a train or cars bound for Shuzenji via Mishima. The service began in October 1981. Its regular fleet switched entirely to refurbished E257 trains in March 2021.",
+        "bookingLabel": "Book an Odoriko seat with JR-EAST Train Reservation",
+        "bookingUrl": "https://www.eki-net.com/en/jreast-train-reservation/Top/Index",
+        "scheduleLabel": "Check train dates and stops in JR East’s timetable",
+        "scheduleUrl": "https://timetables.jreast.co.jp/en/",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/traininformation/odoriko/",
+        "imageNotice": "Generic illustration · not a photo of the train",
+        "sections": [
+          {
+            "heading": "Two destinations and the train split at Atami",
+            "paragraphs": [
+              "Izukyu-Shimoda: from Atami, the coastal route serves stops such as Ito, Izu-Kogen and Kawazu. Trains enter the Izukyu Line at Ito.",
+              "Shuzenji: from Atami, the train runs via Mishima, then takes the Izuhakone Railway’s Sunzu Line via stations such as Izu-Nagaoka.",
+              "Some trains, such as Odoriko 1 in the current timetable, run as two coupled sections to Atami and split there. Other trains serve only one destination. Check your travel date and train number, then board the car shown on your reservation and check its destination display."
+            ],
+            "links": [
+              { "label": "JR East Odoriko route and station guide", "url": "https://www.jreast.co.jp/en/multi/traininformation/odoriko/" }
+            ]
+          },
+          {
+            "heading": "Seats, cars and reservations",
+            "paragraphs": [
+              "Odoriko has reserved ordinary seats. Green Car seats are available on some trains or sections, so check the options for your destination.",
+              "Where available, a seat-unassigned ticket lets you use an empty ordinary seat until the passenger who reserved it arrives. It does not guarantee a seat. For travel entirely on the Izuhakone Railway section, JR’s timetable directs passengers to use a seat-unassigned ticket.",
+              "Enter your travel date and exact stations in JR-EAST Train Reservation, or use a JR ticket office or reserved-seat ticket machine. A ticketless limited-express ticket requires a separate basic fare. Check the rules for your full journey, including how to pay the basic fare when crossing IC card areas."
+            ],
+            "links": [
+              { "label": "JR East’s ticketless limited-express guide", "url": "https://www.jreast.co.jp/en/multi/ticket/eticket.html" },
+              { "label": "Izukyu limited-express ticket rules", "url": "https://www.izukyu.co.jp/fares/express.php" }
+            ]
+          }
+        ],
+        "relatedTram": { "id": "izukyu-saphir-odoriko", "label": "Compare SAPHIR Odoriko, the all-Green Car service to Izukyu-Shimoda" }
+      }
     },
     "jrSazanamiWakashio": {
       "name": "Sazanami, Wakashio & Shiosai",
