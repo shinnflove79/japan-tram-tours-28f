@@ -265,16 +265,59 @@
     },
     "izukyuResort21": {
       "name": "伊豆急リゾート21",
-      "location": "伊豆半島",
-      "description": "海岸線の景色と豪華な内装が魅力のプレミアム観光列車。",
-      "route": "熱海－下田",
-      "operatingHours": "限定運行",
-      "history": "1985年に伊豆観光のために導入。",
+      "location": "伊豆東海岸・熱海～伊豆急下田",
+      "description": "伊豆急リゾート21は熱海・伊豆急下田方面を走る普通列車です。黒船電車・キンメ電車の公式時刻表と、海側の自由席の利用方法を案内します。",
+      "route": "熱海から伊東、伊豆高原、伊豆熱川、伊豆稲取、河津などを経て伊豆急下田へ。熱海～伊東はJR伊東線を走ります。一部の列車は途中駅発着です。",
+      "operatingHours": "月ごとの時刻表でA行路・B行路を確認し、乗車日の運行変更は最新の運行情報をご確認ください。",
+      "history": "伊豆急行2100系「リゾート21」は1985年に運行を開始しました。",
       "highlights": [
-        "海景",
-        "快適シート",
-        "車内カフェ"
-      ]
+        "海側のパノラマシート",
+        "編成両端の展望席",
+        "黒船電車とキンメ電車"
+      ],
+      "tripGuide": {
+        "intro": "伊豆急リゾート21は、伊豆の東海岸を走る伊豆急行2100系の普通列車です。1985年に運行を開始しました。普通列車として運行する場合は、乗車区間の普通乗車券で利用できます。全車自由席で、予約やリゾート21の追加料金は不要です。",
+        "bookingLabel": "伊豆急のリゾート21運転時刻を確認",
+        "bookingUrl": "https://www.izukyu.co.jp/resort21/",
+        "scheduleLabel": "伊豆急の最新の運行情報を確認",
+        "scheduleUrl": "https://www.izukyu.co.jp/update/detail.php",
+        "sourceUrl": "https://www.izukyu.co.jp/faq/index.php?id=train",
+        "imageNotice": "列車のイメージ図（実車の写真ではありません）",
+        "sections": [
+          {
+            "heading": "黒船電車とキンメ電車",
+            "paragraphs": [
+              "黒船電車は下田の開港の歴史にちなんだ車両です。赤いキンメ電車は伊豆の特産・金目鯛がモチーフで、普通車7両の編成です。",
+              "車両図鑑では黒船電車をグリーン車を含む8両編成としています。普通列車の座席表はロイヤルボックスのない7両のものです。乗車日の運用をご確認ください。"
+            ],
+            "links": [
+              { "label": "伊豆急行の電車図鑑", "url": "https://www.izukyu.co.jp/train/train.php" },
+              { "label": "黒船電車座席表", "url": "https://www.izukyu.co.jp/resort21/pdf/kurofune_sheet.pdf" },
+              { "label": "キンメ電車座席表", "url": "https://www.izukyu.co.jp/resort21/pdf/kinme_sheet.pdf" }
+            ]
+          },
+          {
+            "heading": "普通乗車券と海側の自由席",
+            "paragraphs": [
+              "普通列車では、海側のパノラマシートや編成両端の展望席も自由席です。空いている席を利用できます。",
+              "乗車する全区間の運賃をご確認ください。イベント列車の申込みや料金は個別の告知でご確認ください。"
+            ],
+            "links": [
+              { "label": "伊豆急行の運賃案内", "url": "https://www.izukyu.co.jp/fares/index.php" }
+            ]
+          },
+          {
+            "heading": "月ごとの時刻表の見方",
+            "paragraphs": [
+              "乗車月の時刻表を開き、乗車日とA行路・B行路に記載された車両名を照合します。次に行路別の時刻表で方向と乗降駅をご確認ください。",
+              "他の車両に変更される場合があります。お出かけ前に運行情報をご確認ください。"
+            ],
+            "links": [
+              { "label": "伊豆急行のリゾート21時刻表と運行カレンダー", "url": "https://www.izukyu.co.jp/resort21/" }
+            ]
+          }
+        ]
+      }
     },
     "kotoden": {
       "name": "琴電",

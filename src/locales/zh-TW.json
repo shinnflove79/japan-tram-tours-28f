@@ -265,16 +265,59 @@
     },
     "izukyuResort21": {
       "name": "伊豆急觀光列車21",
-      "location": "伊豆半島",
-      "description": "提供海景和豪華內裝的高級觀光列車。",
-      "route": "熱海至下田",
-      "operatingHours": "限時運行",
-      "history": "1985年為促進伊豆觀光而引進。",
+      "location": "伊豆東海岸・熱海至伊豆急下田",
+      "description": "Resort 21 是往返熱海與伊豆急下田方向的伊豆觀海列車。查詢黑船電車、金目鯛電車的官方時刻、自由席與普通車票。",
+      "route": "從熱海經伊東、伊豆高原、伊豆熱川、伊豆稻取及河津前往伊豆急下田。熱海至伊東行駛 JR 伊東線，部分班次在中途站起訖。",
+      "operatingHours": "請按乘車日期查閱每月 A／B 行路時刻表，出發前再確認當日運行資訊。",
+      "history": "伊豆急行的 2100 系 Resort 21 於 1985 年開始營運。",
       "highlights": [
-        "海景",
-        "舒適座椅",
-        "車內咖啡"
-      ]
+        "朝海觀景座席",
+        "列車兩端的展望座席",
+        "黑船電車及金目鯛電車"
+      ],
+      "tripGuide": {
+        "intro": "Resort 21 是伊豆急行的 2100 系伊豆觀海列車，1985 年開始營運。搭乘普通班次時，只需購買所搭區間的普通車票。全車為自由席，無須預約，也不需支付 Resort 21 附加費。",
+        "bookingLabel": "查詢伊豆急行 Resort 21 官方時刻表",
+        "bookingUrl": "https://www.izukyu.co.jp/resort21/",
+        "scheduleLabel": "查詢伊豆急行最新運行資訊",
+        "scheduleUrl": "https://www.izukyu.co.jp/update/detail.php",
+        "sourceUrl": "https://www.izukyu.co.jp/faq/index.php?id=train",
+        "imageNotice": "通用列車示意圖，並非實車照片",
+        "sections": [
+          {
+            "heading": "黑船電車與金目鯛電車",
+            "paragraphs": [
+              "黑船電車以開港歷史為主題，紅色的金目鯛電車以伊豆特產金目鯛為主題，由 7 輛普通車組成。",
+              "伊豆急行車輛圖鑑將黑船電車列為含綠色車廂的 8 輛規格；普通班次的座席圖所示為未連掛 Royal Box 的 7 輛編組。實際車型與編組請以乘車日安排為準。"
+            ],
+            "links": [
+              { "label": "伊豆急行車輛圖鑑", "url": "https://www.izukyu.co.jp/train/train.php" },
+              { "label": "黑船電車座席圖", "url": "https://www.izukyu.co.jp/resort21/pdf/kurofune_sheet.pdf" },
+              { "label": "金目鯛電車座席圖", "url": "https://www.izukyu.co.jp/resort21/pdf/kinme_sheet.pdf" }
+            ]
+          },
+          {
+            "heading": "普通車票與觀海座席",
+            "paragraphs": [
+              "普通班次的朝海觀景座席和列車兩端的展望座席都是自由席，請依現場空位入座。",
+              "請按實際搭乘區間查詢全程票價。若搭乘活動列車，車票及預約方式以該活動的公告為準。"
+            ],
+            "links": [
+              { "label": "伊豆急行普通車票價", "url": "https://www.izukyu.co.jp/fares/index.php" }
+            ]
+          },
+          {
+            "heading": "如何查閱每月官方時刻表",
+            "paragraphs": [
+              "選擇乘車月份和日期，對照 A／B 行路所列的車型，再到相應行路的時刻表查看行駛方向、上車站與下車站。",
+              "伊豆急行可能更換運行車輛，請於出發前再次查閱運行資訊。"
+            ],
+            "links": [
+              { "label": "伊豆急行 Resort 21 時刻表與運行日曆", "url": "https://www.izukyu.co.jp/resort21/" }
+            ]
+          }
+        ]
+      }
     },
     "kotoden": {
       "name": "琴電",

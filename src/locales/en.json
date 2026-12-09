@@ -265,16 +265,59 @@
     },
     "izukyuResort21": {
       "name": "Izukyu Resort 21",
-      "location": "Izu Peninsula",
-      "description": "A premium sightseeing train offering coastal views and luxury interiors.",
-      "route": "Atami – Shimoda",
-      "operatingHours": "Limited runs",
-      "history": "Introduced in 1985 to boost Izu tourism.",
+      "location": "Izu east coast · Atami to Izukyu-Shimoda",
+      "description": "Izukyu Resort 21 is a local train with sea-facing seats. Check the official timetable for the Black Ship and Kinme trains between Atami and Izukyu-Shimoda.",
+      "route": "Atami to Izukyu-Shimoda via Ito, Izu-Kogen, Izu-Atagawa, Izu-Inatori and Kawazu. Atami to Ito is on the JR Ito Line. Some trains start or end at intermediate stations.",
+      "operatingHours": "Check the monthly timetable for the two operating patterns and the service updates for changes on your travel date.",
+      "history": "Izukyu Railway’s 2100-series Resort 21 began operating in 1985.",
       "highlights": [
-        "Ocean vistas",
-        "Comfort seating",
-        "Onboard café"
-      ]
+        "Sea-facing seats",
+        "End observation seats",
+        "Black Ship and Kinme trains"
+      ],
+      "tripGuide": {
+        "intro": "Izukyu Resort 21 is Izukyu Railway’s 2100-series local train with views of Izu’s east coast. It began operating in 1985. On regular local services, buy an ordinary ticket for the section you ride. All seats are unreserved and there is no reservation or Resort 21 surcharge.",
+        "bookingLabel": "Check Izukyu’s Resort 21 timetable",
+        "bookingUrl": "https://www.izukyu.co.jp/resort21/",
+        "scheduleLabel": "Check Izukyu’s service updates",
+        "scheduleUrl": "https://www.izukyu.co.jp/update/detail.php",
+        "sourceUrl": "https://www.izukyu.co.jp/faq/index.php?id=train",
+        "imageNotice": "Generic illustration · not a photo of the train",
+        "sections": [
+          {
+            "heading": "Black Ship and Kinme trains",
+            "paragraphs": [
+              "The Black Ship Train recalls Shimoda’s port history. The red Kinme Train takes its name from a local fish and has seven ordinary cars.",
+              "The Black Ship fleet listing shows an eight-car specification with a Green Car. The ordinary-service seating plan shows seven cars without the Royal Box. Check the train operating on your travel date."
+            ],
+            "links": [
+              { "label": "Izukyu fleet guide", "url": "https://www.izukyu.co.jp/train/train.php" },
+              { "label": "Black Ship seating plan", "url": "https://www.izukyu.co.jp/resort21/pdf/kurofune_sheet.pdf" },
+              { "label": "Kinme seating plan", "url": "https://www.izukyu.co.jp/resort21/pdf/kinme_sheet.pdf" }
+            ]
+          },
+          {
+            "heading": "Ordinary tickets and sea-facing seats",
+            "paragraphs": [
+              "On regular services, take any available seat, including the sea-facing seats and the observation seats at the ends of the train. Availability varies with how busy the train is.",
+              "Check the fare for your full journey. Special event trains may have separate ticketing and reservation rules, which Izukyu publishes in the event notice."
+            ],
+            "links": [
+              { "label": "Izukyu fare guide", "url": "https://www.izukyu.co.jp/fares/index.php" }
+            ]
+          },
+          {
+            "heading": "How to read the monthly timetable",
+            "paragraphs": [
+              "On the official timetable page, choose your travel month and find your date. Match the listed train type with schedule A or B, then use that schedule to check the direction, boarding station and destination.",
+              "Izukyu may substitute another train. Check for service updates before you leave."
+            ],
+            "links": [
+              { "label": "Izukyu Resort 21 timetable and calendar", "url": "https://www.izukyu.co.jp/resort21/" }
+            ]
+          }
+        ]
+      }
     },
     "kotoden": {
       "name": "Kotoden",

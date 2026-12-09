@@ -64,7 +64,6 @@ const luxuryTrainIds = new Set([
   'west-express-ginga',
   'twilight-express-mizukaze',
   'berumonta-train',
-  'izukyu-resort21',
 ])
 
 const themedTrainIds = new Set([
@@ -113,7 +112,6 @@ const localOperatorBookingIds = new Set([
   'matsumoto-tram',
   'enoden',
   'eizan-rail',
-  'izukyu-resort21',
   'kotoden',
   'toyama-chiho',
   'hakodate-tram',
@@ -238,10 +236,11 @@ export const trams: TramBasic[] = [
   {
     id: 'izukyu-resort21',
     yearEstablished: 1985,
-    imageUrl: '/images/trams/izukyu-resort21.jpg',
+    imageUrl: '/images/trams/resort21-illustration.png',
     region: 'Kanto',
     company: 'Izukyu Corporation',
-    sourceUrl: 'https://www.izukyu.co.jp/',
+    bookingType: 'not_required',
+    sourceUrl: 'https://www.izukyu.co.jp/resort21/',
   },
   {
     id: 'kotoden',
