@@ -19,6 +19,7 @@ export interface TransportGuide {
   region: string
   aliases: string[]
   intro: string
+  relatedTram?: { id: string; label: string }
   sections: {
     heading: string
     text: string

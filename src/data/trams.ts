@@ -126,7 +126,6 @@ const localOperatorBookingIds = new Set([
   'kurama-railway',
   'tateyama-kurobe',
   'aso-railway',
-  'sakurajima-railway',
   'kochi-tram',
   'sagano-romantic-train',
 ])
@@ -352,11 +351,9 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'sakurajima-railway',
-    yearEstablished: 1974,
-    imageUrl: '/images/trams/sakurajima-railway.jpg',
+    kind: 'transport_guide',
+    imageUrl: '/images/trams/sakurajima-transport-illustration.png',
     region: 'Kyushu',
-    company: 'Sakurajima Scenic Railway',
-    sourceUrl: 'https://www.city.kagoshima.lg.jp/',
   },
   {
     id: 'kochi-tram',

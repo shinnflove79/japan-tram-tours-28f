@@ -30,7 +30,36 @@ describe('Tokushima transport guide', () => {
     expect(guide).not.toHaveProperty('company')
     expect(getTramWithTranslations('tokushima-tram', locale)).toBeUndefined()
     expect(getAllTramsWithTranslations(locale).map(({ id }) => id)).not.toContain('tokushima-tram')
-    expect(getAllTransportGuidesWithTranslations(locale).map(({ id }) => id)).toEqual(['tokushima-tram'])
-    expect(getTramWithTranslations('sakurajima-railway', locale)).toBeDefined()
+    expect(getAllTransportGuidesWithTranslations(locale).map(({ id }) => id)).toEqual([
+      'sakurajima-railway', 'tokushima-tram',
+    ])
+    expect(getTramWithTranslations('kagoshima-tram', locale)).toBeDefined()
+  })
+})
+
+describe('Sakurajima transport guide', () => {
+  it.each([
+    ['en', 'Getting to Sakurajima', 'Suizokukan-guchi', 'Sakurajima Port', 'Yunohira Observatory'],
+    ['ja', '桜島への行き方', '水族館口', '桜島港', '湯之平展望所'],
+    ['zh-TW', '櫻島交通指南', '水族館口', '櫻島港', '湯之平展望所'],
+  ])('preserves the city tram, ferry and island bus sequence in %s', (locale, title, stop, port, observatory) => {
+    const guide = getTransportGuideWithTranslations('sakurajima-railway', locale)
+
+    expect(guide).toMatchObject({
+      kind: 'transport_guide',
+      region: 'Kyushu',
+      imageUrl: '/images/trams/sakurajima-transport-illustration.png',
+      relatedTram: { id: 'kagoshima-tram' },
+    })
+    expect(guide?.name).toContain(title)
+    expect(guide?.sections).toHaveLength(3)
+    expect(guide?.sections[0]?.text).toContain(stop)
+    expect(guide?.sections[1]?.text).toContain(port)
+    expect(guide?.sections[2]?.text).toContain(observatory)
+    expect(guide?.sections[2]?.links[0]?.url).toBe(
+      'https://www.city.kagoshima.lg.jp/sakurajima-ferry/kanko/airandobyu.html',
+    )
+    expect(getTramWithTranslations('sakurajima-railway', locale)).toBeUndefined()
+    expect(getAllTramsWithTranslations(locale).map(({ id }) => id)).not.toContain('sakurajima-railway')
   })
 })

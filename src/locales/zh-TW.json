@@ -568,18 +568,67 @@
         "觀光車廂"
       ]
     },
-    "sakurajimaRailway": {
-      "name": "櫻島觀光列車",
-      "location": "鹿兒島、九州",
-      "description": "眺望活火山櫻島的觀光列車。",
-      "route": "港灣附近觀光路線",
-      "operatingHours": "上午6:30至下午8:00",
-      "history": "1974年建立，提供火山區域觀光。",
-      "highlights": [
-        "火山景觀",
-        "海島動態",
-        "自然體驗"
-      ]
+    "sakurajimaTransportGuide": {
+      "name": "櫻島交通指南：市電、渡輪與環島巴士",
+      "location": "鹿兒島縣鹿兒島市",
+      "description": "搭鹿兒島市電到水族館口，步行至鹿兒島港轉搭櫻島渡輪，抵達後查詢島內環島巴士。",
+      "transportGuide": {
+        "imageNotice": "交通示意圖",
+        "aliases": [
+          "櫻島",
+          "桜島",
+          "櫻島港",
+          "鹿兒島港",
+          "水族館口",
+          "Sakurajima Island View",
+          "湯之平展望所"
+        ],
+        "intro": "從鹿兒島市區搭市電到水族館口，再步行至鹿兒島港搭乘櫻島渡輪。抵達櫻島港後，可轉搭島內環島巴士。",
+        "sections": [
+          {
+            "heading": "搭鹿兒島市電前往渡輪碼頭",
+            "text": "從 JR 鹿兒島中央站附近的「鹿兒島中央站前」電停搭乘往鹿兒島站前的市電，在「水族館口」下車。依鹿兒島市的步行指引前往鹿兒島港的櫻島渡輪碼頭。",
+            "links": [
+              {
+                "label": "鹿兒島市交通局市電路線",
+                "url": "https://www.kotsu-city-kagoshima.jp/wp/timesearch/rosen_list.php?syubetuId=1"
+              },
+              {
+                "label": "前往渡輪碼頭的步行指引",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/access/noriba-akusesu.html"
+              }
+            ]
+          },
+          {
+            "heading": "從鹿兒島港搭乘櫻島渡輪",
+            "text": "在鹿兒島港登船、於櫻島港下船。請依官方乘船指南找到旅客入口，出發前查閱當日時刻及營運公告，並另外確認回程船班。",
+            "links": [
+              {
+                "label": "櫻島渡輪乘船指南",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/howtouse/hajimete.html"
+              },
+              {
+                "label": "櫻島渡輪時刻表",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/koro-jikoku/timetable.html"
+              }
+            ]
+          },
+          {
+            "heading": "從櫻島港轉搭環島巴士",
+            "text": "下船後，依指示前往櫻島港的 Sakurajima Island View 巴士站。環線經過櫻島西側的赤水展望廣場、湯之平展望所等站，再返回櫻島港。安排回程渡輪前，請先核對巴士的最新路線及末班車。",
+            "links": [
+              {
+                "label": "Sakurajima Island View 官方路線與時刻",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/kanko/airandobyu.html"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "kagoshima-tram",
+          "label": "鹿兒島市電乘車指南"
+        }
+      }
     },
     "kochiTram": {
       "name": "土佐電氣軌道",

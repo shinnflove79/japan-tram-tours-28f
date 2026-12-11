@@ -15,6 +15,14 @@
         </ul>
       </section>
 
+      <p v-if="guide.relatedTram" class="mb-6">
+        <router-link
+          :to="buildLocalizedRoute(`/tram/${guide.relatedTram.id}`, locale)"
+          class="font-semibold text-primary underline"
+        >
+          {{ guide.relatedTram.label }}
+        </router-link>
+      </p>
       <router-link :to="buildLocalizedRoute('/', locale)" class="font-semibold text-primary underline">
         {{ t('tramDetails.backToHome') }}
       </router-link>

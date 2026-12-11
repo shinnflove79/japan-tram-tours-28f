@@ -43,7 +43,7 @@ const tramKeyMap: Record<string, keyof typeof enMessages['trams']> = {
   'kurama-railway': 'kuramaRailway',
   'tateyama-kurobe': 'tateyamaKurobe',
   'aso-railway': 'asoRailway',
-  'sakurajima-railway': 'sakurajimaRailway',
+  'sakurajima-railway': 'sakurajimaTransportGuide',
   'kochi-tram': 'kochiTram',
   'tokushima-tram': 'tokushimaTransportGuide',
   'jr-hitachi-tokiwa': 'jrHitachiTokiwa',

@@ -568,18 +568,68 @@
         "Observation cars"
       ]
     },
-    "sakurajimaRailway": {
-      "name": "Sakurajima Scenic Railway",
-      "location": "Kagoshima, Kyushu",
-      "description": "A railway offering pristine views of active volcano Sakurajima Island.",
-      "route": "Coastal scenic routes",
-      "operatingHours": "6:30 AM - 8:00 PM",
-      "history": "Established in 1974 to promote volcanic area tourism.",
-      "highlights": [
-        "Volcano views",
-        "Island scenery",
-        "Nature experience"
-      ]
+    "sakurajimaTransportGuide": {
+      "name": "Getting to Sakurajima: Tram, Ferry and Island Bus",
+      "location": "Kagoshima City, Kagoshima Prefecture",
+      "description": "Take the Kagoshima tram to the ferry terminal, cross to Sakurajima and find the Island View bus for travel around the island.",
+      "transportGuide": {
+        "imageNotice": "Illustrative transport diagram",
+        "aliases": [
+          "Sakurajima",
+          "Kagoshima Port",
+          "Sakurajima Port",
+          "Suizokukan-guchi",
+          "Sakurajima Island View",
+          "Yunohira Observatory",
+          "水族館口",
+          "桜島港"
+        ],
+        "intro": "From central Kagoshima, take the city tram to Suizokukan-guchi and walk to Kagoshima Port. The Sakurajima Ferry crosses to Sakurajima Port, where you can transfer to the island’s sightseeing loop bus.",
+        "sections": [
+          {
+            "heading": "Kagoshima city tram to the ferry terminal",
+            "text": "From the Kagoshima-Chuo-Ekimae tram stop near JR Kagoshima-Chuo Station, take a tram toward Kagoshima-Ekimae and get off at Suizokukan-guchi. Follow the city’s walking directions to the Sakurajima Ferry Terminal on the Kagoshima Port side.",
+            "links": [
+              {
+                "label": "Kagoshima City Transportation Bureau tram routes",
+                "url": "https://www.kotsu-city-kagoshima.jp/wp/timesearch/rosen_list.php?syubetuId=1"
+              },
+              {
+                "label": "Ferry terminal access and walking directions",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/access/noriba-akusesu.html"
+              }
+            ]
+          },
+          {
+            "heading": "Sakurajima Ferry from Kagoshima Port",
+            "text": "Board at Kagoshima Port and get off at Sakurajima Port. Use the city’s passenger guide to find the boarding area and check the current timetable and service notices before you leave. Confirm the return sailing separately.",
+            "links": [
+              {
+                "label": "Sakurajima Ferry boarding guide",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/howtouse/hajimete.html"
+              },
+              {
+                "label": "Sakurajima Ferry timetable",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/koro-jikoku/timetable.html"
+              }
+            ]
+          },
+          {
+            "heading": "Sakurajima Island View loop bus",
+            "text": "After disembarking, follow the signs to the Island View stop at Sakurajima Port. The bus loops through western Sakurajima via stops including Akamizu Observatory Square and Yunohira Observatory before returning to the port. Check the current route and last departures before planning the ferry connection.",
+            "links": [
+              {
+                "label": "Official Sakurajima Island View route and timetable",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/kanko/airandobyu.html"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "kagoshima-tram",
+          "label": "Kagoshima city tram guide"
+        }
+      }
     },
     "kochiTram": {
       "name": "Kochi Tram (Tosaden)",

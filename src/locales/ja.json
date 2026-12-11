@@ -568,18 +568,67 @@
         "観光装飾車"
       ]
     },
-    "sakurajimaRailway": {
-      "name": "桜島観光列車",
-      "location": "鹿児島、九州",
-      "description": "浮島火山桜島を眺める観光列車。",
-      "route": "港近観光路線",
-      "operatingHours": "午前6:30～午後8:00",
-      "history": "1974年接訪、浮島火山観光を提供。",
-      "highlights": [
-        "火山眼望",
-        "海岳動画",
-        "自然体験"
-      ]
+    "sakurajimaTransportGuide": {
+      "name": "桜島への行き方：市電・フェリー・周遊バス",
+      "location": "鹿児島県鹿児島市",
+      "description": "鹿児島市電の水族館口から鹿児島港へ。桜島フェリーと、桜島港発の周遊バスへの乗り継ぎをご案内します。",
+      "transportGuide": {
+        "imageNotice": "交通のイメージ図",
+        "aliases": [
+          "桜島",
+          "桜島港",
+          "鹿児島港",
+          "水族館口",
+          "サクラジマアイランドビュー",
+          "湯之平展望所",
+          "Sakurajima"
+        ],
+        "intro": "鹿児島市街地から市電で水族館口へ。そこから鹿児島港まで歩き、桜島フェリーに乗ります。桜島港に着いたら、島内を巡る周遊バスに乗り継げます。",
+        "sections": [
+          {
+            "heading": "鹿児島市電でフェリー乗り場へ",
+            "text": "JR鹿児島中央駅近くの「鹿児島中央駅前」電停から鹿児島駅前行きに乗り、「水族館口」で下車します。鹿児島市の徒歩案内に沿って、鹿児島港側の桜島フェリーターミナルへ向かいます。",
+            "links": [
+              {
+                "label": "鹿児島市交通局の市電路線案内",
+                "url": "https://www.kotsu-city-kagoshima.jp/wp/timesearch/rosen_list.php?syubetuId=1"
+              },
+              {
+                "label": "フェリー乗り場への徒歩案内",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/access/noriba-akusesu.html"
+              }
+            ]
+          },
+          {
+            "heading": "鹿児島港から桜島フェリー",
+            "text": "鹿児島港で乗船し、桜島港で下船します。旅客の乗船口は公式案内で確認し、出発前に当日の時刻表と運航情報をご確認ください。帰りの便も別に確認しておくと安心です。",
+            "links": [
+              {
+                "label": "桜島フェリーの乗船案内",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/howtouse/hajimete.html"
+              },
+              {
+                "label": "桜島フェリーの時刻表",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/koro-jikoku/timetable.html"
+              }
+            ]
+          },
+          {
+            "heading": "桜島港から周遊バス",
+            "text": "下船後、桜島港のサクラジマアイランドビュー乗り場へ。バスは赤水展望広場や湯之平展望所など島の西側を巡り、桜島港に戻ります。フェリーへの乗り継ぎを計画する前に、最新の経路と最終便をご確認ください。",
+            "links": [
+              {
+                "label": "サクラジマアイランドビューの経路・時刻案内",
+                "url": "https://www.city.kagoshima.lg.jp/sakurajima-ferry/kanko/airandobyu.html"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "kagoshima-tram",
+          "label": "鹿児島市電のガイド"
+        }
+      }
     },
     "kochiTram": {
       "name": "土佐電気軌道",
