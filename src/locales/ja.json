@@ -155,19 +155,50 @@
       ]
     },
     "arashiyamaTram": {
-      "name": "嵐山電車",
-      "location": "京都嵐山",
-      "description": "嵐山地区を通り、竹林、寺社、伝統的な茶屋を通過する魅力的なオープンエアの電車路線。",
-      "route": "蘭電楽卿道から大宮町へ",
-      "operatingHours": "午前9:00～午後6:00（季節による変動あり）",
-      "history": "1910年の開業以来、嵐山電車は京都を探索する最もロマンチックな方法の一つです。オープンエアの体験は訪問者をこの歴史地区の自然美と結びつけています。",
-      "highlights": [
-        "竹林の景色",
-        "歴史的な寺社",
-        "伝統的な建築",
-        "季節の桜",
-        "伝統的な日本庭園"
-      ]
+      "name": "嵐電（京福電車）",
+      "location": "京都府京都市",
+      "description": "嵐電の嵐山本線と北野線を案内。四条大宮から嵐山までの経路、帷子ノ辻での乗り換え、運賃の支払い方を確認できます。",
+      "route": "嵐山本線：四条大宮 → 帷子ノ辻 → 嵐山。北野線：帷子ノ辻 → 北野白梅町。",
+      "operatingHours": "お出かけ前に運行会社の最新情報をご確認ください。",
+      "history": "四条大宮〜嵐山間は1910年に開業しました。北野線は別の支線です。",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "嵐電は京福電気鉄道が運行する電車です。北野線へは帷子ノ辻で乗り換えます。嵯峨野観光鉄道のトロッコ列車とは駅や乗車券が異なります。",
+        "bookingHeading": "普通乗車券と乗り方",
+        "bookingNote": "通常の電車は予約不要です。乗車時にICカードをタッチする必要はありません。運賃は最後に降りる駅で、案内に従って駅の改札または車内の運賃箱で現金・対応ICカードを使って支払います。帷子ノ辻で乗り換える際は支払いません。",
+        "bookingLabel": "公式の乗車・運賃案内",
+        "bookingUrl": "https://www.keifuku.co.jp/cms/randen_howto/",
+        "scheduleLabel": "公式の時刻表・路線案内",
+        "scheduleUrl": "https://www.keifuku.co.jp/randen_timetable.php",
+        "sourceUrl": "https://www.keifuku.co.jp/randen_timetable.php",
+        "imageNotice": "車両イメージ（イラスト）",
+        "sections": [
+          {
+            "heading": "嵐山本線と北野線",
+            "paragraphs": [
+              "乗る路線と乗り換えは、京福電鉄の路線図でご確認ください。"
+            ],
+            "links": [
+              {
+                "label": "嵐電の路線図・時刻表",
+                "url": "https://www.keifuku.co.jp/randen_timetable.php"
+              }
+            ]
+          },
+          {
+            "heading": "路線の歴史",
+            "paragraphs": [
+              "四条大宮〜嵐山間は1910年に開業しました。北野線は別の支線です。"
+            ],
+            "links": [
+              {
+                "label": "運行会社の沿革",
+                "url": "https://www.keifuku.co.jp/cms/company/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "nagasakiStreetcar": {
       "name": "長崎電気軌道",
@@ -460,17 +491,54 @@
       ]
     },
     "toyohashiTram": {
-      "name": "豊橋鉄道",
+      "name": "豊橋鉄道 市内線（豊橋の市電）",
       "location": "愛知県豊橋市",
-      "description": "市中心部と港を循環するコンパクトな路面電車。",
-      "route": "市中心部と港",
-      "operatingHours": "午前5:30～午後11:30",
-      "history": "1925年に地域の都市化とともに開業。",
-      "highlights": [
-        "港の眺め",
-        "コンパクトループ",
-        "地元の魅力"
-      ]
+      "description": "豊橋鉄道の市内線を案内。駅前から井原を経て赤岩口・運動公園前へ向かう電車の選び方と、乗車時の支払い方を確認できます。",
+      "route": "市内線：駅前 → 井原 → 赤岩口または運動公園前（主な停留場）。",
+      "operatingHours": "お出かけ前に運行会社の最新情報をご確認ください。",
+      "history": "豊橋の路面電車は1925年に開業しました。",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "豊橋駅近くの駅前停留場から乗車し、赤岩口行きか運動公園前行きかを行先表示で確認します。乗り換えが必要な場合は、のりかえ券を受け取り、案内に従って競輪場前または井原で乗り換えてください。",
+        "bookingHeading": "普通乗車券と乗り方",
+        "bookingNote": "通常の電車は予約不要です。前扉から乗車し、現金または対応する交通系ICカードで運賃を先に支払います。目的の停留場が案内されたら降車ボタンを押し、中央の扉から降ります。イベント電車は別途ご確認ください。",
+        "bookingLabel": "公式の乗車・運賃案内",
+        "bookingUrl": "https://www.toyotetsu.com/shinaisen/howto.html",
+        "scheduleLabel": "公式の時刻表・路線案内",
+        "scheduleUrl": "https://www.toyotetsu.com/shinaisen/timetable.html",
+        "sourceUrl": "https://www.toyotetsu.com/shinaisen/timetable.html",
+        "imageNotice": "車両イメージ（イラスト）",
+        "sections": [
+          {
+            "heading": "路線とイベント電車",
+            "paragraphs": [
+              "イベント電車は運行日や予約条件を豊橋鉄道の案内でご確認ください。"
+            ],
+            "links": [
+              {
+                "label": "豊橋鉄道市内線の路線図・時刻表",
+                "url": "https://www.toyotetsu.com/shinaisen/timetable.html"
+              },
+              {
+                "label": "豊橋鉄道のイベント電車",
+                "url": "https://www.toyotetsu.com/shinaisen/eventtrain.html"
+              }
+            ]
+          },
+          {
+            "heading": "路線の歴史",
+            "paragraphs": [
+              "豊橋の路面電車は1925年に開業しました。"
+            ],
+            "links": [
+              {
+                "label": "運行会社の沿革",
+                "url": "https://www.toyotetsu.com/recruit/history/history1925/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "izukyuSaphirOdoriko": {
       "name": "サフィール踊り子",
@@ -530,17 +598,54 @@
       }
     },
     "kuramaRailway": {
-      "name": "鞍馬鉄道",
-      "location": "京都市北部、関西",
-      "description": "京都の寺院を辿る風情ある古鉄道。",
-      "route": "鞍馬～貴船口",
-      "operatingHours": "午前8:00～午後5:00",
-      "history": "1927年開業、古鉄道として愛されている。",
-      "highlights": [
-        "寺院景観",
-        "レトロ車両",
-        "森林風景"
-      ]
+      "name": "叡山電車 鞍馬線",
+      "location": "京都府京都市北部",
+      "description": "叡山電車鞍馬線の宝ケ池・貴船口・鞍馬と、出町柳からの直通列車を案内。普通乗車券や展望列車「きらら」の利用方法も確認できます。",
+      "route": "鞍馬線：宝ケ池 → 貴船口 → 鞍馬（主な駅）。出町柳からの直通列車は宝ケ池まで叡山本線を走ります。",
+      "operatingHours": "お出かけ前に運行会社の最新情報をご確認ください。",
+      "history": "1928年に山端（現在の宝ケ池）〜市原間が開通しました。現在は叡山電鉄が運行しています。",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "出町柳では鞍馬行きをお選びください。鞍馬線は宝ケ池で叡山本線から分かれます。貴船口は鞍馬線の途中駅です。",
+        "bookingHeading": "普通乗車券と乗り方",
+        "bookingNote": "普通乗車券または対応する交通系ICカードを利用できます。券売機のない無人駅では、乗車駅証明書と運賃精算の案内に従ってください。展望列車「きらら」は普通運賃で予約不要です。対象の便は車両別時刻表で確認してください。",
+        "bookingLabel": "公式の乗車・運賃案内",
+        "bookingUrl": "https://eizandensha.co.jp/guide/faq/",
+        "scheduleLabel": "公式の時刻表・路線案内",
+        "scheduleUrl": "https://eizandensha.co.jp/guide/station/",
+        "sourceUrl": "https://eizandensha.co.jp/guide/station/",
+        "imageNotice": "車両イメージ（イラスト）",
+        "sections": [
+          {
+            "heading": "鞍馬方面の電車",
+            "paragraphs": [
+              "乗車前に行き先と停車駅をご確認ください。"
+            ],
+            "links": [
+              {
+                "label": "叡山電車の路線図・各駅情報",
+                "url": "https://eizandensha.co.jp/guide/station/"
+              }
+            ]
+          },
+          {
+            "heading": "路線の歴史",
+            "paragraphs": [
+              "1928年に山端（現在の宝ケ池）〜市原間が開通しました。現在は叡山電鉄が運行しています。"
+            ],
+            "links": [
+              {
+                "label": "運行会社の沿革",
+                "url": "https://eizandensha.co.jp/company/"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "eizan-rail",
+          "label": "叡山電車の概要"
+        }
+      }
     },
     "tateyamaKurobe": {
       "name": "立山黒部アルペンルート",
@@ -556,17 +661,66 @@
       ]
     },
     "asoRailway": {
-      "name": "阿蘇火山鉄道",
-      "location": "阿蘇郡市、九州",
-      "description": "阿蘇火山カルデラを囲む山岳鉄道。",
-      "route": "果名～高栗",
-      "operatingHours": "限定運行（観光装飾車配備）",
-      "history": "1988年設立、火山地帯観光を提供。",
-      "highlights": [
-        "阿蘇カルデラ眺望",
-        "山岳風景",
-        "観光装飾車"
-      ]
+      "name": "南阿蘇鉄道 高森線",
+      "location": "熊本県南阿蘇村・高森町",
+      "description": "南阿蘇鉄道高森線の立野・中松・高森と、普通列車のきっぷ、季節運行のトロッコ列車「ゆうすげ号」の利用方法を案内します。",
+      "route": "高森線：立野 → 中松 → 高森（主な駅）。JR肥後大津への直通便は時刻表で確認してください。",
+      "operatingHours": "お出かけ前に運行会社の最新情報をご確認ください。",
+      "history": "立野〜高森間は1928年に開業し、1986年に南阿蘇鉄道が運行を引き継ぎました。2023年に全線の運転を再開しました。",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "南阿蘇鉄道が高森線を運行しています。JR豊肥本線からは立野で乗り換えます。肥後大津へ直通する普通列車もあるため、利用する便は時刻表でご確認ください。",
+        "bookingHeading": "普通乗車券と乗り方",
+        "bookingNote": "普通列車を個人で利用する場合は予約不要です。立野・高森では券売機で購入できます。ほかの駅できっぷを持たずに乗る場合は整理券を取り、案内に従って車内で精算してください。JR直通便の精算方法は別途ご確認ください。 南阿蘇鉄道ではSuicaやSUGOCAなどの交通系ICカードは利用できません。JRの駅をICカードで入場して直通列車を利用する場合は、公式案内に従い肥後大津駅でJR区間のICカード運賃を精算してください。",
+        "bookingLabel": "公式の乗車・運賃案内",
+        "bookingUrl": "https://www.mt-torokko.com/information/fare/",
+        "scheduleLabel": "公式の時刻表・路線案内",
+        "scheduleUrl": "https://www.mt-torokko.com/information/timetable/",
+        "sourceUrl": "https://www.mt-torokko.com/information/timetable/",
+        "imageNotice": "車両イメージ（イラスト）",
+        "sections": [
+          {
+            "heading": "ゆうすげ号とサニー号トレイン",
+            "paragraphs": [
+              "トロッコ列車「ゆうすげ号」は冬季運休があり、運行日は全席指定です。 「ゆうすげ号」は普通運賃に座席指定料金が加わります。運行日を確認し、個人の事前予約は公式サイトから行います。当日券は空席がある場合に限られます。サニー号トレインは冬季の案内では普通列車として運行し、普通運賃で予約不要です。それ以降の運行は公式発表をご確認ください。"
+            ],
+            "links": [
+              {
+                "label": "ゆうすげ号の運行日と乗車案内",
+                "url": "https://www.mt-torokko.com/trolley-train/"
+              },
+              {
+                "label": "ゆうすげ号・普通列車の時刻表",
+                "url": "https://www.mt-torokko.com/information/timetable/"
+              },
+              {
+                "label": "2027年のゆうすげ号運行案内",
+                "url": "https://www.mt-torokko.com/2026/12/11/8410/"
+              },
+              {
+                "label": "サニー号トレインの冬季運行案内",
+                "url": "https://www.mt-torokko.com/2026/11/20/8364/"
+              },
+              {
+                "label": "きっぷとJR直通列車に関する公式FAQ",
+                "url": "https://www.mt-torokko.com/faq/"
+              }
+            ]
+          },
+          {
+            "heading": "路線の歴史",
+            "paragraphs": [
+              "立野〜高森間は1928年に開業し、1986年に南阿蘇鉄道が運行を引き継ぎました。2023年に全線の運転を再開しました。"
+            ],
+            "links": [
+              {
+                "label": "運行会社の沿革",
+                "url": "https://www.mt-torokko.com/history/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "sakurajimaTransportGuide": {
       "name": "桜島への行き方：市電・フェリー・周遊バス",

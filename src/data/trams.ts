@@ -109,7 +109,6 @@ const agencyBookingIds = new Set(['twilight-express-mizukaze', 'west-express-gin
 
 const localOperatorBookingIds = new Set([
   'hakone-tozan',
-  'arashiyama-tram',
   'nagasaki-streetcar',
   'hiroshima-electric',
   'enoden',
@@ -122,10 +121,7 @@ const localOperatorBookingIds = new Set([
   'okayama-tram',
   'toden-arakawa',
   'kumamoto-tram',
-  'toyohashi-tram',
-  'kurama-railway',
   'tateyama-kurobe',
-  'aso-railway',
   'kochi-tram',
   'sagano-romantic-train',
 ])
@@ -172,10 +168,11 @@ export const trams: RailContentBasic[] = [
   {
     id: 'arashiyama-tram',
     yearEstablished: 1910,
-    imageUrl: '/images/trams/arashiyama-tram.jpg',
+    imageUrl: '/images/trams/rail-illustration.png',
     region: 'Kansai',
     company: 'Keifuku Electric Railroad',
-    sourceUrl: 'https://www.keifuku.co.jp/',
+    bookingType: 'not_required',
+    sourceUrl: 'https://www.keifuku.co.jp/randen_timetable.php',
   },
   {
     id: 'nagasaki-streetcar',
@@ -311,10 +308,11 @@ export const trams: RailContentBasic[] = [
   {
     id: 'toyohashi-tram',
     yearEstablished: 1925,
-    imageUrl: '/images/trams/toyohashi-tram.jpg',
+    imageUrl: '/images/trams/rail-illustration.png',
     region: 'Chubu',
     company: 'Toyohashi Railroad',
-    sourceUrl: 'https://www.toyotetsu.com/',
+    bookingType: 'not_required',
+    sourceUrl: 'https://www.toyotetsu.com/shinaisen/timetable.html',
   },
   {
     id: 'izukyu-saphir-odoriko',
@@ -327,11 +325,13 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'kurama-railway',
-    yearEstablished: 1927,
-    imageUrl: '/images/trams/kurama-railway.jpg',
+    yearEstablished: 1928,
+    imageUrl: '/images/trams/rail-illustration.png',
     region: 'Kansai',
-    company: 'Kurama Railway',
-    sourceUrl: 'https://eizandensha.co.jp/',
+    category: 'local_railway',
+    company: 'Eizan Electric Railway',
+    bookingType: 'not_required',
+    sourceUrl: 'https://eizandensha.co.jp/guide/station/',
   },
   {
     id: 'tateyama-kurobe',
@@ -343,11 +343,13 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'aso-railway',
-    yearEstablished: 1988,
-    imageUrl: '/images/trams/aso-railway.jpg',
+    yearEstablished: 1986,
+    imageUrl: '/images/trams/rail-illustration.png',
     region: 'Kyushu',
-    company: 'Aso Railway',
-    sourceUrl: 'https://www.mt-torokko.com/',
+    category: 'local_railway',
+    company: 'Minamiaso Railway',
+    bookingType: 'not_required',
+    sourceUrl: 'https://www.mt-torokko.com/information/timetable/',
   },
   {
     id: 'sakurajima-railway',

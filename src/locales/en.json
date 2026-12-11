@@ -155,19 +155,50 @@
       ]
     },
     "arashiyamaTram": {
-      "name": "Arashiyama Tram",
-      "location": "Arashiyama, Kyoto",
-      "description": "A charming open-air tram line that winds through the scenic Arashiyama district, passing by bamboo groves, temples, and traditional tea houses.",
-      "route": "Randen-Gakuryo-Michi to Omiya-cho",
-      "operatingHours": "9:00 AM - 6:00 PM (varies by season)",
-      "history": "Operating since 1910, the Arashiyama tram is one of Kyoto's most romantic ways to explore the district. The open-air experience connects visitors with the natural beauty of this historic area.",
-      "highlights": [
-        "Bamboo grove views",
-        "Historic temples",
-        "Traditional architecture",
-        "Seasonal cherry blossoms",
-        "Traditional Japanese gardens"
-      ]
+      "name": "Randen: Kyoto Arashiyama Tram",
+      "location": "Kyoto, Kansai",
+      "description": "Ride Kyoto’s Randen tram to Arashiyama or transfer at Katabiranotsuji for Kitano-Hakubaicho. Find the two routes and how to pay.",
+      "route": "Arashiyama Main Line: Shijo-Omiya → Katabiranotsuji → Arashiyama. Kitano Line: Katabiranotsuji → Kitano-Hakubaicho.",
+      "operatingHours": "Check the operator’s current timetable before travelling.",
+      "history": "The original Shijo-Omiya to Arashiyama section opened in 1910. The Kitano Line is a separate branch.",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "Keifuku Electric Railroad operates Randen as two regular tram lines. Check your destination and transfer at Katabiranotsuji for the Kitano Line. The separately operated Sagano Scenic Railway uses different stations and tickets.",
+        "bookingHeading": "Ordinary tickets and boarding",
+        "bookingNote": "Regular trams do not require a reservation. Board without tapping your IC card. Pay with cash or an accepted transit IC card at your final stop, at the ticket gate or the fare box as directed. If transferring at Katabiranotsuji, pay when you finish the journey.",
+        "bookingLabel": "Official boarding or fare guide",
+        "bookingUrl": "https://www.keifuku.co.jp/cms/randen_howto/",
+        "scheduleLabel": "Official timetable and route",
+        "scheduleUrl": "https://www.keifuku.co.jp/randen_timetable.php",
+        "sourceUrl": "https://www.keifuku.co.jp/randen_timetable.php",
+        "imageNotice": "Generic train illustration",
+        "sections": [
+          {
+            "heading": "Two Randen routes",
+            "paragraphs": [
+              "Use the route map to choose the main line or the Kitano branch."
+            ],
+            "links": [
+              {
+                "label": "Randen route map and timetable",
+                "url": "https://www.keifuku.co.jp/randen_timetable.php"
+              }
+            ]
+          },
+          {
+            "heading": "Line history",
+            "paragraphs": [
+              "The original Shijo-Omiya to Arashiyama section opened in 1910. The Kitano Line is a separate branch."
+            ],
+            "links": [
+              {
+                "label": "Operator’s history",
+                "url": "https://www.keifuku.co.jp/cms/company/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "nagasakiStreetcar": {
       "name": "Nagasaki Streetcar",
@@ -461,16 +492,53 @@
     },
     "toyohashiTram": {
       "name": "Toyohashi Tram",
-      "location": "Toyohashi, Chubu",
-      "description": "Operated by Toyohashi Railroad, famous for its compact city loop.",
-      "route": "City center and port",
-      "operatingHours": "5:30 AM - 11:30 PM",
-      "history": "Started in 1925 as part of local urban expansion.",
-      "highlights": [
-        "Port views",
-        "Compact loop",
-        "Local charm"
-      ]
+      "location": "Toyohashi, Aichi Prefecture",
+      "description": "Take the Toyohashi city tram from Ekimae toward Akaiwaguchi or Undo-koen-mae. Check the branch at Ihara, boarding and fare payment.",
+      "route": "City tram: Ekimae → Ihara → Akaiwaguchi or Undo-koen-mae (selected stops).",
+      "operatingHours": "Check the operator’s current timetable before travelling.",
+      "history": "Toyohashi’s first city tram service opened in 1925.",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "Toyohashi Railroad’s city tram starts at Ekimae near Toyohashi Station. Check the destination display for Akaiwaguchi or Undo-koen-mae. If you need to change, ask for a transfer ticket and follow the operator’s directions at Keirinjo-mae or Ihara.",
+        "bookingHeading": "Ordinary tickets and boarding",
+        "bookingNote": "Regular trams do not require a reservation. Board through the front door and pay on entry with cash or an accepted transit IC card. Press the stop button before your stop and leave through the centre door. Special event trams have separate arrangements.",
+        "bookingLabel": "Official boarding or fare guide",
+        "bookingUrl": "https://www.toyotetsu.com/shinaisen/howto.html",
+        "scheduleLabel": "Official timetable and route",
+        "scheduleUrl": "https://www.toyotetsu.com/shinaisen/timetable.html",
+        "sourceUrl": "https://www.toyotetsu.com/shinaisen/timetable.html",
+        "imageNotice": "Generic train illustration",
+        "sections": [
+          {
+            "heading": "Route and special services",
+            "paragraphs": [
+              "For event trams, check the operator’s current notice and separate booking conditions."
+            ],
+            "links": [
+              {
+                "label": "Toyohashi city tram map and timetable",
+                "url": "https://www.toyotetsu.com/shinaisen/timetable.html"
+              },
+              {
+                "label": "Toyohashi event trams",
+                "url": "https://www.toyotetsu.com/shinaisen/eventtrain.html"
+              }
+            ]
+          },
+          {
+            "heading": "Line history",
+            "paragraphs": [
+              "Toyohashi’s first city tram service opened in 1925."
+            ],
+            "links": [
+              {
+                "label": "Operator’s history",
+                "url": "https://www.toyotetsu.com/recruit/history/history1925/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "izukyuSaphirOdoriko": {
       "name": "SAPHIR Odoriko",
@@ -530,17 +598,54 @@
       }
     },
     "kuramaRailway": {
-      "name": "Kurama Railway",
-      "location": "Kyoto, Kansai",
-      "description": "A scenic vintage railway through Kyoto's mountain temples and forests.",
-      "route": "Kurama – Kibune-Guchi",
-      "operatingHours": "8:00 AM - 5:00 PM",
-      "history": "Operating since 1927, it's a heritage railway beloved by tourists.",
-      "highlights": [
-        "Temple views",
-        "Vintage cars",
-        "Forest scenery"
-      ]
+      "name": "Eizan Railway Kurama Line",
+      "location": "Northern Kyoto, Kansai",
+      "description": "Take Eizan Railway toward Kurama via Kibuneguchi. Check through trains from Demachiyanagi, ordinary tickets and how to ride the Kirara panoramic train.",
+      "route": "Kurama Line: Takaragaike → Kibuneguchi → Kurama (selected stops). Through trains from Demachiyanagi use the Eizan Main Line as far as Takaragaike.",
+      "operatingHours": "Check the operator’s current timetable before travelling.",
+      "history": "The first section from Yamabana (now Takaragaike) to Ichihara opened in 1928. Eizan Electric Railway operates the line today.",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "At Demachiyanagi, look for a train bound for Kurama. The Kurama Line begins at Takaragaike, where it branches from the Eizan Main Line. Kibuneguchi is an intermediate stop.",
+        "bookingHeading": "Ordinary tickets and boarding",
+        "bookingNote": "Use an ordinary ticket or an accepted transit IC card. At an unstaffed station without a ticket machine, follow the station instructions for obtaining proof of boarding and settling the fare. Kirara runs on selected services at ordinary fare without seat reservations; check the operator’s vehicle timetable.",
+        "bookingLabel": "Official boarding or fare guide",
+        "bookingUrl": "https://eizandensha.co.jp/guide/faq/",
+        "scheduleLabel": "Official timetable and route",
+        "scheduleUrl": "https://eizandensha.co.jp/guide/station/",
+        "sourceUrl": "https://eizandensha.co.jp/guide/station/",
+        "imageNotice": "Generic train illustration",
+        "sections": [
+          {
+            "heading": "Trains toward Kurama",
+            "paragraphs": [
+              "Check the direction and scheduled stops before boarding."
+            ],
+            "links": [
+              {
+                "label": "Eizan Railway route map and stations",
+                "url": "https://eizandensha.co.jp/guide/station/"
+              }
+            ]
+          },
+          {
+            "heading": "Line history",
+            "paragraphs": [
+              "The first section from Yamabana (now Takaragaike) to Ichihara opened in 1928. Eizan Electric Railway operates the line today."
+            ],
+            "links": [
+              {
+                "label": "Operator’s history",
+                "url": "https://eizandensha.co.jp/company/"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "eizan-rail",
+          "label": "Eizan Railway overview"
+        }
+      }
     },
     "tateyamaKurobe": {
       "name": "Tateyama Kurobe Alpine Route",
@@ -556,17 +661,66 @@
       ]
     },
     "asoRailway": {
-      "name": "Aso Railway",
-      "location": "Aso, Kumamoto, Kyushu",
-      "description": "A scenic mountain railway surrounding Mount Aso's caldera.",
-      "route": "Tateno – Takamori",
-      "operatingHours": "Limited daily service with scenic observation cars",
-      "history": "Founded in 1988, it offers nature tourism through volcanic landscape.",
-      "highlights": [
-        "Aso caldera",
-        "Mountain views",
-        "Observation cars"
-      ]
+      "name": "Minamiaso Railway Takamori Line",
+      "location": "Minamiaso and Takamori, Kumamoto",
+      "description": "Ride the Takamori Line from Tateno to Takamori via Nakamatsu. Check local train tickets and separate rules for the seasonal Yusuge trolley train.",
+      "route": "Takamori Line: Tateno → Nakamatsu → Takamori (selected stops). Check the timetable for through services to JR Higo-Ozu.",
+      "operatingHours": "Check the operator’s current timetable before travelling.",
+      "history": "The original Tateno–Takamori railway opened in 1928. Minamiaso Railway took over in 1986 and reopened the full line in 2023.",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "Minamiaso Railway operates the Takamori Line. Transfer at Tateno from the JR Hohi Main Line, or check whether your local train runs through to or from Higo-Ozu.",
+        "bookingHeading": "Ordinary tickets and boarding",
+        "bookingNote": "Individual passengers on regular local trains do not need to reserve. The operator lists ticket machines at Tateno and Takamori. If boarding without a ticket at another stop, take a numbered ticket and settle the fare on board as directed. Check the operator’s rules separately for JR through trains. Transit IC cards such as Suica and SUGOCA are not accepted on Minamiaso Railway. If you entered JR with an IC card before taking a through service, follow the operator’s instructions to settle the JR IC fare at Higo-Ozu.",
+        "bookingLabel": "Official boarding or fare guide",
+        "bookingUrl": "https://www.mt-torokko.com/information/fare/",
+        "scheduleLabel": "Official timetable and route",
+        "scheduleUrl": "https://www.mt-torokko.com/information/timetable/",
+        "sourceUrl": "https://www.mt-torokko.com/information/timetable/",
+        "imageNotice": "Generic train illustration",
+        "sections": [
+          {
+            "heading": "Yusuge and Sunny are different services",
+            "paragraphs": [
+              "Yusuge runs on selected dates outside the winter suspension period and uses reserved seating. For Yusuge, pay the ordinary fare plus a reserved-seat surcharge. Check the published operating dates and book individual seats online. Same-day tickets are sold only if seats remain. The Sunny Train’s winter notice lists it as a regular local train at ordinary fare without reservations. Check the operator’s notices for any later dates."
+            ],
+            "links": [
+              {
+                "label": "Yusuge operating calendar and ticket rules",
+                "url": "https://www.mt-torokko.com/trolley-train/"
+              },
+              {
+                "label": "Current Yusuge and local train timetables",
+                "url": "https://www.mt-torokko.com/information/timetable/"
+              },
+              {
+                "label": "2027 Yusuge season announcement",
+                "url": "https://www.mt-torokko.com/2026/12/11/8410/"
+              },
+              {
+                "label": "Sunny Train winter service notice",
+                "url": "https://www.mt-torokko.com/2026/11/20/8364/"
+              },
+              {
+                "label": "Operator FAQ on tickets and JR through services",
+                "url": "https://www.mt-torokko.com/faq/"
+              }
+            ]
+          },
+          {
+            "heading": "Line history",
+            "paragraphs": [
+              "The original Tateno–Takamori railway opened in 1928. Minamiaso Railway took over in 1986 and reopened the full line in 2023."
+            ],
+            "links": [
+              {
+                "label": "Operator’s history",
+                "url": "https://www.mt-torokko.com/history/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "sakurajimaTransportGuide": {
       "name": "Getting to Sakurajima: Tram, Ferry and Island Bus",

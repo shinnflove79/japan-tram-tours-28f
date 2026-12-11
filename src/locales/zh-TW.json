@@ -155,19 +155,50 @@
       ]
     },
     "arashiyamaTram": {
-      "name": "嵐山電車",
-      "location": "京都嵐山",
-      "description": "一條迷人的露天電車線路，蜿蜒穿過嵐山風景區，經過竹林、寺廟和傳統茶館。",
-      "route": "蘭登楽卿道到大宮町",
-      "operatingHours": "上午9:00 - 下午6:00（根據季節變化）",
-      "history": "自1910年開始運營，嵐山電車是京都最具浪漫色彩的探索方式之一。露天體驗將遊客與這個歷史地區的自然美景相連。",
-      "highlights": [
-        "竹林景色",
-        "歷史悠久的寺廟",
-        "傳統建築",
-        "季節性櫻花",
-        "傳統日本花園"
-      ]
+      "name": "京都嵐電（京福電車）",
+      "location": "京都府京都市",
+      "description": "搭京都嵐電前往嵐山，或在帷子之辻轉乘北野線。查詢兩條路線的區間及車資支付方式。",
+      "route": "嵐山本線：四條大宮 → 帷子之辻 → 嵐山。北野線：帷子之辻 → 北野白梅町。",
+      "operatingHours": "出發前請查看營運方的最新時刻與營運資訊。",
+      "history": "四條大宮至嵐山路段於 1910 年開業。北野線是另一條支線。",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "嵐電由京福電氣鐵道營運。前往北野線須在帷子之辻轉乘。嵯峨野觀光鐵道的小火車使用不同的車站與車票。",
+        "bookingHeading": "普通車票與乘車方式",
+        "bookingNote": "一般班次無須預約，上車時也不必感應 IC 卡。到最後下車的車站時，依指示在車站閘口或車內投幣箱用現金或適用的交通 IC 卡付款。在帷子之辻轉乘時不需付費。",
+        "bookingLabel": "官方乘車及票務指南",
+        "bookingUrl": "https://www.keifuku.co.jp/cms/randen_howto/",
+        "scheduleLabel": "官方時刻與路線",
+        "scheduleUrl": "https://www.keifuku.co.jp/randen_timetable.php",
+        "sourceUrl": "https://www.keifuku.co.jp/randen_timetable.php",
+        "imageNotice": "通用列車示意圖",
+        "sections": [
+          {
+            "heading": "嵐山本線與北野線",
+            "paragraphs": [
+              "請參考京福電鐵的路線圖選擇本線或北野線，並確認轉乘。"
+            ],
+            "links": [
+              {
+                "label": "嵐電路線圖與時刻表",
+                "url": "https://www.keifuku.co.jp/randen_timetable.php"
+              }
+            ]
+          },
+          {
+            "heading": "路線沿革",
+            "paragraphs": [
+              "四條大宮至嵐山路段於 1910 年開業。北野線是另一條支線。"
+            ],
+            "links": [
+              {
+                "label": "營運方官方沿革",
+                "url": "https://www.keifuku.co.jp/cms/company/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "nagasakiStreetcar": {
       "name": "長崎路面電車",
@@ -460,17 +491,54 @@
       ]
     },
     "toyohashiTram": {
-      "name": "豊橋鉄道",
-      "location": "愛知県豊橋市",
-      "description": "環繞市中心與港口的緊湊路面電車。",
-      "route": "市中心與港口",
-      "operatingHours": "上午5:30至晚上11:30",
-      "history": "1925年隨城市發展開通。",
-      "highlights": [
-        "港口景觀",
-        "緊湊環路",
-        "地方風情"
-      ]
+      "name": "豐橋路面電車（豐橋鐵道市內線）",
+      "location": "愛知縣豐橋市",
+      "description": "從豐橋站旁的站前電停搭乘市內線，經井原前往赤岩口或運動公園前。查詢分岔路線及上車付款方式。",
+      "route": "市內線：站前 → 井原 → 赤岩口或運動公園前（主要停靠站）。",
+      "operatingHours": "出發前請查看營運方的最新時刻與營運資訊。",
+      "history": "豐橋路面電車於 1925 年開業。",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "從豐橋站附近的站前電停搭車，留意目的地是赤岩口或運動公園前。需要轉乘時，請領取轉乘券並依營運方指示在競輪場前或井原換車。",
+        "bookingHeading": "普通車票與乘車方式",
+        "bookingNote": "一般班次無須預約。從前門上車時先以現金或適用的交通 IC 卡付費，抵達前按下車鈴，並從中央車門下車。活動電車另有規則。",
+        "bookingLabel": "官方乘車及票務指南",
+        "bookingUrl": "https://www.toyotetsu.com/shinaisen/howto.html",
+        "scheduleLabel": "官方時刻與路線",
+        "scheduleUrl": "https://www.toyotetsu.com/shinaisen/timetable.html",
+        "sourceUrl": "https://www.toyotetsu.com/shinaisen/timetable.html",
+        "imageNotice": "通用列車示意圖",
+        "sections": [
+          {
+            "heading": "路線與活動電車",
+            "paragraphs": [
+              "活動電車的營運日期與預約條件請查閱豐橋鐵道公告。"
+            ],
+            "links": [
+              {
+                "label": "豐橋鐵道市內線路線圖與時刻表",
+                "url": "https://www.toyotetsu.com/shinaisen/timetable.html"
+              },
+              {
+                "label": "豐橋鐵道活動電車",
+                "url": "https://www.toyotetsu.com/shinaisen/eventtrain.html"
+              }
+            ]
+          },
+          {
+            "heading": "路線沿革",
+            "paragraphs": [
+              "豐橋路面電車於 1925 年開業。"
+            ],
+            "links": [
+              {
+                "label": "營運方官方沿革",
+                "url": "https://www.toyotetsu.com/recruit/history/history1925/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "izukyuSaphirOdoriko": {
       "name": "SAPHIR踊子號",
@@ -530,17 +598,54 @@
       }
     },
     "kuramaRailway": {
-      "name": "鞍馬鐵道",
-      "location": "京都市北部、關西",
-      "description": "穿過京都寺院與山林的風情古鐵道。",
-      "route": "鞍馬～貴船口",
-      "operatingHours": "上午8:00至下午5:00",
-      "history": "1927年開業，深受遊客喜愛的古鐵道。",
-      "highlights": [
-        "寺院風景",
-        "復古車廂",
-        "森林景觀"
-      ]
+      "name": "叡山電車鞍馬線",
+      "location": "京都府京都市北部",
+      "description": "查詢叡山電車鞍馬線的寶池、貴船口與鞍馬，以及從出町柳直通的班次、普通車票與「Kirara」展望列車乘車方式。",
+      "route": "鞍馬線：寶池 → 貴船口 → 鞍馬（主要車站）。出町柳直通班次在抵達寶池前行駛叡山本線。",
+      "operatingHours": "出發前請查看營運方的最新時刻與營運資訊。",
+      "history": "山端（現稱寶池）至市原首段於 1928 年通車。目前由叡山電鐵營運。",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "在出町柳請搭乘開往鞍馬的列車。鞍馬線在寶池自叡山本線分岔，貴船口是鞍馬線的中途站。",
+        "bookingHeading": "普通車票與乘車方式",
+        "bookingNote": "可使用普通乘車券或適用的交通 IC 卡。沒有售票機的無人站，請依指示領取乘車站證明並結算車資。「Kirara」展望列車適用普通車資，無須預約座位；實際班次請查詢車型時刻表。",
+        "bookingLabel": "官方乘車及票務指南",
+        "bookingUrl": "https://eizandensha.co.jp/guide/faq/",
+        "scheduleLabel": "官方時刻與路線",
+        "scheduleUrl": "https://eizandensha.co.jp/guide/station/",
+        "sourceUrl": "https://eizandensha.co.jp/guide/station/",
+        "imageNotice": "通用列車示意圖",
+        "sections": [
+          {
+            "heading": "前往鞍馬的列車",
+            "paragraphs": [
+              "上車前請確認行駛方向及停靠站。"
+            ],
+            "links": [
+              {
+                "label": "叡山電車路線圖與車站",
+                "url": "https://eizandensha.co.jp/guide/station/"
+              }
+            ]
+          },
+          {
+            "heading": "路線沿革",
+            "paragraphs": [
+              "山端（現稱寶池）至市原首段於 1928 年通車。目前由叡山電鐵營運。"
+            ],
+            "links": [
+              {
+                "label": "營運方官方沿革",
+                "url": "https://eizandensha.co.jp/company/"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "eizan-rail",
+          "label": "叡山電車總覽"
+        }
+      }
     },
     "tateyamaKurobe": {
       "name": "立山黑部阿爾卑斯路線",
@@ -556,17 +661,66 @@
       ]
     },
     "asoRailway": {
-      "name": "阿蘇火山鐵道",
-      "location": "熊本阿蘇地區、九州",
-      "description": "環繞阿蘇火山火山口的山岳鐵道。",
-      "route": "果名～高栗",
-      "operatingHours": "限定運行（配備觀光車廂）",
-      "history": "1988年創立，提供火山區域觀光。",
-      "highlights": [
-        "阿蘇火山口景觀",
-        "山岳風景",
-        "觀光車廂"
-      ]
+      "name": "南阿蘇鐵道高森線",
+      "location": "熊本縣南阿蘇村與高森町",
+      "description": "搭南阿蘇鐵道高森線從立野經中松到高森，查詢普通列車購票方式，以及季節性觀光小火車「Yusuge 號」的獨立訂位規則。",
+      "route": "高森線：立野 → 中松 → 高森（主要車站）。直通 JR 肥後大津的班次請查時刻表。",
+      "operatingHours": "出發前請查看營運方的最新時刻與營運資訊。",
+      "history": "立野至高森路段於 1928 年通車，1986 年由南阿蘇鐵道接手營運，並於 2023 年恢復全線行駛。",
+      "highlights": [],
+      "tripGuide": {
+        "intro": "高森線由南阿蘇鐵道營運。搭 JR 豐肥本線可在立野轉乘，也可先查詢是否有直通肥後大津的普通列車。",
+        "bookingHeading": "普通車票與乘車方式",
+        "bookingNote": "個人搭乘普通列車無須預約。立野與高森站有售票機。若在其他車站未持票上車，請領取整理券並依指示在車內付費。JR 直通班次的結算方式請另查官方說明。 南阿蘇鐵道無法使用 Suica、SUGOCA 等交通 IC 卡。若以 IC 卡進入 JR 車站後搭乘直通班次，請依官方指示在肥後大津站結清 JR 區間的 IC 卡車資。",
+        "bookingLabel": "官方乘車及票務指南",
+        "bookingUrl": "https://www.mt-torokko.com/information/fare/",
+        "scheduleLabel": "官方時刻與路線",
+        "scheduleUrl": "https://www.mt-torokko.com/information/timetable/",
+        "sourceUrl": "https://www.mt-torokko.com/information/timetable/",
+        "imageNotice": "通用列車示意圖",
+        "sections": [
+          {
+            "heading": "Yusuge 號與 Sunny 號",
+            "paragraphs": [
+              "觀光小火車「Yusuge 號」在指定日期行駛，冬季停運，且採全車指定席。 「Yusuge 號」須支付普通車資及指定席費用。請先查閱行駛日，個人可透過官方網站預約；當日票僅在有空位時提供。Sunny 號依冬季公告按普通列車運行，使用普通車資且無須預約；之後的營運安排請查閱官方公告。"
+            ],
+            "links": [
+              {
+                "label": "Yusuge 號行駛日及乘車規則",
+                "url": "https://www.mt-torokko.com/trolley-train/"
+              },
+              {
+                "label": "Yusuge 號與普通列車時刻",
+                "url": "https://www.mt-torokko.com/information/timetable/"
+              },
+              {
+                "label": "2027 年 Yusuge 號營運公告",
+                "url": "https://www.mt-torokko.com/2026/12/11/8410/"
+              },
+              {
+                "label": "Sunny 號冬季營運公告",
+                "url": "https://www.mt-torokko.com/2026/11/20/8364/"
+              },
+              {
+                "label": "購票與 JR 直通列車官方問答",
+                "url": "https://www.mt-torokko.com/faq/"
+              }
+            ]
+          },
+          {
+            "heading": "路線沿革",
+            "paragraphs": [
+              "立野至高森路段於 1928 年通車，1986 年由南阿蘇鐵道接手營運，並於 2023 年恢復全線行駛。"
+            ],
+            "links": [
+              {
+                "label": "營運方官方沿革",
+                "url": "https://www.mt-torokko.com/history/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "sakurajimaTransportGuide": {
       "name": "櫻島交通指南：市電、渡輪與環島巴士",
