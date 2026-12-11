@@ -168,6 +168,8 @@
     </section>
   </div>
 
+  <TransportGuideDetails v-else-if="transportGuide" :guide="transportGuide" />
+
   <div v-else class="min-h-screen flex flex-col items-center justify-center bg-background px-4">
     <h1 class="mb-4 font-heading text-4xl font-bold text-primary">{{ t('tramDetails.notFound') }}</h1>
     <p class="mb-8 text-lg font-body text-gray-600">{{ t('tramDetails.notFoundDesc') }}</p>
@@ -186,9 +188,14 @@ import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'
 import TramCard from '@/components/TramCard.vue'
 import HeroSection from '@/components/HeroSection.vue'
+import TransportGuideDetails from '@/components/TransportGuideDetails.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import type { BookingType, TramCategory } from '@/types/tram'
-import { getAllTramsWithTranslations, getTramWithTranslations } from '@/utils/tramHelper'
+import {
+  getAllTramsWithTranslations,
+  getTramWithTranslations,
+  getTransportGuideWithTranslations,
+} from '@/utils/tramHelper'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 
 const { locale, t } = useI18n()
@@ -198,6 +205,8 @@ const tram = computed(() => {
   const id = route.params.id as string
   return getTramWithTranslations(id, locale.value)
 })
+
+const transportGuide = computed(() => getTransportGuideWithTranslations(String(route.params.id), locale.value))
 
 const conanDetails = computed(() => {
   if (tram.value?.id !== 'detective-conan-train') return undefined

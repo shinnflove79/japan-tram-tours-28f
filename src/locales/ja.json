@@ -4,6 +4,10 @@
     "gallery": "ギャラリー",
     "about": "について"
   },
+  "transportGuides": {
+    "category": "交通ガイド",
+    "directory": "交通ガイド"
+  },
   "home": {
     "heroTitle": "日本で最も魅力的な観光電車と個性ある列車を探訪する",
     "heroSubtitle": "日本で最も象徴的な電車路線の魅力と優雅さを体験してください。山岳鉄道から歴史的な路面電車まで、各旅は物語を語っています。",
@@ -590,18 +594,68 @@
         "下町いキャラ"
       ]
     },
-    "tokushimaTram": {
-      "name": "徳島市電",
-      "location": "徳島市、四国",
-      "description": "徳島市中心を流う港湾電車。",
-      "route": "市円港海辺路線",
-      "operatingHours": "午前6:00～午後11:30",
-      "history": "1999年開業、一部は近代的に更新。",
-      "highlights": [
-        "最新車両",
-        "都市観光",
-        "地元便利"
-      ]
+    "tokushimaTransportGuide": {
+      "name": "徳島の交通ガイド：JR・路線バス・フェリー乗り場",
+      "location": "四国・徳島県徳島市",
+      "description": "JR徳島駅を起点に、徳島市内の路線バスや利用するフェリー乗り場への行き方を確認できます。",
+      "transportGuide": {
+        "imageNotice": "交通のイメージ図",
+        "aliases": [
+          "徳島駅",
+          "JR四国",
+          "南海フェリー前",
+          "オーシャン東九フェリー",
+          "沖洲マリンターミナル",
+          "Tokushima Station"
+        ],
+        "intro": "JR徳島駅を起点に、市内の路線バスや港への行き方をご案内します。フェリーは会社によって乗り場と接続するバスが異なるため、駅を出る前に利用する会社を確認しましょう。",
+        "sections": [
+          {
+            "heading": "JR徳島駅での乗り換え",
+            "text": "JR四国の駅案内で、鉄道とバスの乗り換えを確認できます。列車の行き先や途中で乗り換えが必要かどうかは、利用する便ごとに確認してください。",
+            "links": [
+              {
+                "label": "JR四国の徳島駅案内",
+                "url": "https://www.jr-shikoku.co.jp/renraku-bus/bus-sta-map/tokushima.html"
+              }
+            ]
+          },
+          {
+            "heading": "徳島駅前からの路線バス",
+            "text": "徳島市の路線図と時刻表で、のりば・行き先・運行日を確認してください。港へ行くときは、利用するフェリーの乗り場に停車する便を選びます。",
+            "links": [
+              {
+                "label": "徳島市のバス路線図・のりば案内",
+                "url": "https://www.city.tokushima.tokushima.jp/bus/route_info/rosen_annnai.html"
+              },
+              {
+                "label": "徳島市のバス時刻表",
+                "url": "https://www.city.tokushima.tokushima.jp/bus/jikokuhyo.html"
+              }
+            ]
+          },
+          {
+            "heading": "和歌山行きの南海フェリー",
+            "text": "南海フェリーは南沖洲の徳島港のりばから発着します。「南海フェリー前」に停車する路線バスを利用できます。バスの時刻はフェリーの出航時刻と別に確認してください。",
+            "links": [
+              {
+                "label": "南海フェリー 徳島港のりば・乗船案内",
+                "url": "https://nankai-ferry.co.jp/tokushima/"
+              }
+            ]
+          },
+          {
+            "heading": "東京・新門司方面のオーシャン東九フェリー",
+            "text": "オーシャン東九フェリーは東沖洲の沖洲マリンターミナルを利用します。徳島駅前からはオーシャンフェリー方面のバスを探し、利用する船との接続や復路を運航会社の案内で確認してください。",
+            "links": [
+              {
+                "label": "オーシャン東九フェリー 徳島（沖洲）のりば・接続バス",
+                "url": "https://www.otf.jp/terminal/newtokushima/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "jrHitachiTokiwa": {
       "name": "ひたち・ときわ",

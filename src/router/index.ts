@@ -20,7 +20,7 @@ import { getPageMetadata } from '@/seo/pageMetadata.mjs'
 import { updateDocumentHead } from '@/seo/documentHead'
 import { updateAnalyticsPage } from '@/utils/pageView'
 import { writePreference } from '@/utils/browserStorage'
-import { getTramWithTranslations } from '@/utils/tramHelper'
+import { getRailContentWithTranslations } from '@/utils/tramHelper'
 import {
   DEFAULT_LOCALE,
   asSupportedLocale,
@@ -167,8 +167,8 @@ router.afterEach((to, _from, failure) => {
 
   let content
   if (to.meta.pageName === 'TramDetails' && typeof to.params.id === 'string') {
-    const tram = getTramWithTranslations(to.params.id, locale)
-    if (tram) content = { title: tram.name, description: tram.description, image: tram.imageUrl }
+    const entry = getRailContentWithTranslations(to.params.id, locale)
+    if (entry) content = { title: entry.name, description: entry.description, image: entry.imageUrl }
   } else if (to.meta.pageName === 'InsightDetail' && typeof to.params.slug === 'string') {
     const insight = getInsightBySlug(to.params.slug, locale)
     if (insight) content = { title: insight.content.title, description: insight.content.excerpt }

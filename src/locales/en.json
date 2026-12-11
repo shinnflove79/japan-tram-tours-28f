@@ -4,6 +4,10 @@
     "gallery": "Gallery",
     "about": "About"
   },
+  "transportGuides": {
+    "category": "Transport Guide",
+    "directory": "Transport Guides"
+  },
   "home": {
     "heroTitle": "Discover Japan's most captivating sightseeing trams and distinctive trains",
     "heroSubtitle": "Experience the charm and elegance of Japan's most iconic tram lines. From mountain railways to historic streetcars, each journey tells a story.",
@@ -590,18 +594,69 @@
         "Local character"
       ]
     },
-    "tokushimaTram": {
-      "name": "Tokushima City Tram",
-      "location": "Tokushima, Shikoku",
-      "description": "A modern tram system serving Shikoku's eastern gateway city.",
-      "route": "City center network",
-      "operatingHours": "6:00 AM - 11:30 PM",
-      "history": "Modernized in 1999 as part of urban transportation improvements.",
-      "highlights": [
-        "Modern comfort",
-        "City exploration",
-        "Local convenience"
-      ]
+    "tokushimaTransportGuide": {
+      "name": "Tokushima Transport Guide: JR, City Buses and Ferry Terminals",
+      "location": "Tokushima City, Shikoku",
+      "description": "Find JR services at Tokushima Station, city bus information and the right connection to your ferry terminal in Tokushima.",
+      "transportGuide": {
+        "imageNotice": "Illustrative transport diagram",
+        "aliases": [
+          "Tokushima Station",
+          "JR Shikoku",
+          "徳島駅",
+          "南海フェリー前",
+          "Nankai Ferry",
+          "Ocean Tokyu Ferry",
+          "Okisu Marine Terminal"
+        ],
+        "intro": "Start at JR Tokushima Station to connect to city buses and the waterfront. Check which ferry company you are travelling with before leaving the station: the two ferry terminals have different bus connections.",
+        "sections": [
+          {
+            "heading": "JR Tokushima Station",
+            "text": "Use JR Shikoku’s station guide to find the railway and bus connections. Check the departure board for the train’s destination and whether you need to change.",
+            "links": [
+              {
+                "label": "JR Shikoku’s Tokushima Station guide",
+                "url": "https://www.jr-shikoku.co.jp/renraku-bus/bus-sta-map/tokushima.html"
+              }
+            ]
+          },
+          {
+            "heading": "City buses from Tokushima Station",
+            "text": "Check Tokushima City’s route map and timetable for the stop, destination and service day. For the port, look for the bus named for your ferry terminal.",
+            "links": [
+              {
+                "label": "Tokushima City bus routes and boarding points",
+                "url": "https://www.city.tokushima.tokushima.jp/bus/route_info/rosen_annnai.html"
+              },
+              {
+                "label": "Tokushima City bus timetables",
+                "url": "https://www.city.tokushima.tokushima.jp/bus/jikokuhyo.html"
+              }
+            ]
+          },
+          {
+            "heading": "Nankai Ferry to Wakayama",
+            "text": "For Nankai Ferry, head to its Tokushima Port terminal in Minami-Okisu. Take the city bus serving Nankai Ferry-mae. It is a regular bus service, so check its timetable separately from your sailing.",
+            "links": [
+              {
+                "label": "Nankai Ferry terminal access and boarding",
+                "url": "https://nankai-ferry.co.jp/tokushima/"
+              }
+            ]
+          },
+          {
+            "heading": "Ocean Tokyu Ferry to Tokyo or Shinmoji",
+            "text": "For Ocean Tokyu Ferry, head to the Okisu Marine Terminal in Higashi-Okisu. From Tokushima Station, find the bus for Ocean Ferry and check the connection for your sailing and the return trip with the operator.",
+            "links": [
+              {
+                "label": "Ocean Tokyu Ferry’s Okisu terminal and connecting bus",
+                "url": "https://www.otf.jp/terminal/newtokushima/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "jrHitachiTokiwa": {
       "name": "HITACHI & TOKIWA",

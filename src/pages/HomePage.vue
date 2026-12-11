@@ -230,7 +230,7 @@
         </div>
 
         <div v-if="currentView === 'location'">
-          <p v-if="Object.keys(tramsByLocation).length === 0" class="text-center text-gray-500 font-body py-8">
+          <p v-if="Object.keys(tramsByLocation).length === 0 && filteredGuides.length === 0" class="text-center text-gray-500 font-body py-8">
             {{ $t('home.filters.noResults') }}
           </p>
           <div v-for="(list, region) in tramsByLocation" :key="region" class="mb-12">
@@ -241,12 +241,31 @@
           </div>
         </div>
         <div v-else>
-          <p v-if="popularTrams.length === 0" class="text-center text-gray-500 font-body py-8">
+          <p v-if="popularTrams.length === 0 && filteredGuides.length === 0" class="text-center text-gray-500 font-body py-8">
             {{ $t('home.filters.noResults') }}
           </p>
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <TramCard v-for="tram in popularTrams" :key="tram.id" :tram="tram" lazy-image />
           </div>
+        </div>
+
+        <div v-if="filteredGuides.length" class="mt-10">
+          <h3 class="mb-6 font-heading text-2xl font-semibold text-primary">{{ t('transportGuides.directory') }}</h3>
+          <ul class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <li v-for="guide in filteredGuides" :key="guide.id">
+              <router-link
+                :to="buildLocalizedRoute(`/tram/${guide.id}`, locale)"
+                class="block h-full overflow-hidden rounded-3xl border border-gray-200"
+              >
+                <img :src="guide.imageUrl" :alt="guide.imageNotice" loading="lazy" class="h-44 w-full object-cover" />
+                <div class="p-5">
+                  <p class="mb-2 text-xs text-gray-600">{{ guide.imageNotice }}</p>
+                  <h4 class="font-heading text-xl font-semibold text-primary">{{ guide.name }}</h4>
+                  <p class="mt-2 font-body text-sm text-gray-700">{{ guide.description }}</p>
+                </div>
+              </router-link>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
@@ -363,7 +382,7 @@ import HeroSection from '@/components/HeroSection.vue'
 import TramCard from '@/components/TramCard.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import type { Tram, TramCategory } from '@/types/tram'
-import { getAllTramsWithTranslations } from '@/utils/tramHelper'
+import { getAllTramsWithTranslations, getAllTransportGuidesWithTranslations } from '@/utils/tramHelper'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 
 interface QuickAccessItem {
@@ -376,10 +395,12 @@ interface QuickAccessItem {
 const { locale, t } = useI18n()
 
 const allTrams = computed(() => getAllTramsWithTranslations(locale.value))
+const allTransportGuides = computed(() => getAllTransportGuidesWithTranslations(locale.value))
 const currentView = ref<'location' | 'popularity'>('location')
 const searchKeyword = ref('')
 const selectedRegion = ref<'all' | string>('all')
-const selectedCategory = ref<'all' | TramCategory>('all')
+type ExplorerCategory = TramCategory | 'transport_guide'
+const selectedCategory = ref<'all' | ExplorerCategory>('all')
 const reservationRequiredOnly = ref(false)
 const isMobile = ref(false)
 const showAllRegions = ref(false)
@@ -414,15 +435,16 @@ const regionOptions = computed(() => {
 })
 
 const categoryOptions = computed(() => {
-  const labels: Record<TramCategory, string> = {
+  const labels: Record<ExplorerCategory, string> = {
     luxury_train: t('home.filters.categories.luxuryTrain'),
     sightseeing_train: t('home.filters.categories.sightseeingTrain'),
     local_railway: t('home.filters.categories.localRailway'),
     streetcar: t('home.filters.categories.streetcar'),
     themed_train: t('home.filters.categories.themedTrain'),
     limited_express: t('home.filters.categories.limitedExpress'),
+    transport_guide: t('transportGuides.category'),
   }
-  return Object.entries(labels).map(([value, label]) => ({ value: value as TramCategory, label }))
+  return Object.entries(labels).map(([value, label]) => ({ value: value as ExplorerCategory, label }))
 })
 
 const guideSectionText = computed(() => {
@@ -473,16 +495,22 @@ const regionDirectoryGroups = computed(() => {
     }))
 })
 
-const filteredTrams = computed(() => {
-  const keyword = searchKeyword.value.trim().toLowerCase()
+const normalizedKeyword = computed(() => searchKeyword.value.trim().toLowerCase())
+const matchesSearch = (fields: string[]) =>
+  !normalizedKeyword.value || fields.some((text) => text.toLowerCase().includes(normalizedKeyword.value))
 
+const filteredGuides = computed(() => {
+  if (reservationRequiredOnly.value || !['all', 'transport_guide'].includes(selectedCategory.value)) return []
+
+  return allTransportGuides.value.filter((guide) =>
+    (selectedRegion.value === 'all' || selectedRegion.value === guide.region) &&
+    matchesSearch([guide.name, guide.location, guide.description, ...guide.aliases]),
+  )
+})
+
+const filteredTrams = computed(() => {
   return allTrams.value.filter((tram) => {
-    const matchesKeyword =
-      !keyword ||
-      tram.name.toLowerCase().includes(keyword) ||
-      tram.nameJa.toLowerCase().includes(keyword) ||
-      tram.location.toLowerCase().includes(keyword) ||
-      tram.description.toLowerCase().includes(keyword)
+    const matchesKeyword = matchesSearch([tram.name, tram.nameJa, tram.location, tram.description])
 
     const matchesRegion = selectedRegion.value === 'all' || tram.region === selectedRegion.value
     const matchesCategory = selectedCategory.value === 'all' || tram.category === selectedCategory.value

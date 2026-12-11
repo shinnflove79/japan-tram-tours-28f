@@ -8,6 +8,24 @@ export type TramCategory =
 
 export type BookingType = 'official_site' | 'jr_site' | 'travel_agency' | 'local_operator' | 'not_required'
 
+export interface TransportGuide {
+  kind: 'transport_guide'
+  id: string
+  name: string
+  location: string
+  description: string
+  imageUrl: string
+  imageNotice: string
+  region: string
+  aliases: string[]
+  intro: string
+  sections: {
+    heading: string
+    text: string
+    links: { label: string; url: string }[]
+  }[]
+}
+
 export interface Tram {
   id: string
   name: string

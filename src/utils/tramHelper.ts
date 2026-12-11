@@ -1,7 +1,7 @@
-import type { Tram } from '@/types/tram'
+import type { Tram, TransportGuide } from '@/types/tram'
 import {
   trams as tramsList,
-  getTramById as getBasicTramById,
+  getRailContentById,
   getTramCategory,
   getTramBookingType,
   getTramBookingUrl,
@@ -45,7 +45,7 @@ const tramKeyMap: Record<string, keyof typeof enMessages['trams']> = {
   'aso-railway': 'asoRailway',
   'sakurajima-railway': 'sakurajimaRailway',
   'kochi-tram': 'kochiTram',
-  'tokushima-tram': 'tokushimaTram',
+  'tokushima-tram': 'tokushimaTransportGuide',
   'jr-hitachi-tokiwa': 'jrHitachiTokiwa',
   'jr-azusa-kaiji-fuji': 'jrAzusaKaijiFuji',
   'jr-nikko-kinugawa': 'jrNikkoKinugawa',
@@ -64,18 +64,26 @@ const tramKeyMap: Record<string, keyof typeof enMessages['trams']> = {
   'berumonta-train': 'berumontaTrain',
 }
 
-export function getTramWithTranslations(id: string, locale: string): Tram | undefined {
-  const basicTram = getBasicTramById(id)
-  if (!basicTram) return undefined
-
-  const messages = tramMessages[locale] || tramMessages['en']
+export function getRailContentWithTranslations(id: string, locale: string): Tram | TransportGuide | undefined {
+  const basicTram = getRailContentById(id)
   const tramKey = tramKeyMap[id]
-  if (!tramKey) return undefined
+  if (!basicTram || !tramKey) return undefined
 
+  const messages = tramMessages[locale] || tramMessages.en
   const tramData = messages.trams[tramKey]
-  const jaTramData = jaMessages.trams[tramKey]
-  if (!tramData) return undefined
+  if (basicTram.kind === 'transport_guide') {
+    if (!('transportGuide' in tramData)) return undefined
+    return {
+      ...basicTram,
+      name: tramData.name,
+      location: tramData.location,
+      description: tramData.description,
+      ...tramData.transportGuide,
+    }
+  }
 
+  if (!('route' in tramData)) return undefined
+  const jaTramData = jaMessages.trams[tramKey]
   const tripGuide = 'tripGuide' in tramData ? tramData.tripGuide : undefined
 
   return {
@@ -99,6 +107,27 @@ export function getTramWithTranslations(id: string, locale: string): Tram | unde
     sourceUrl: tripGuide?.sourceUrl ?? basicTram.sourceUrl,
     tripGuide,
   }
+}
+
+function isTransportGuide(content: Tram | TransportGuide | undefined): content is TransportGuide {
+  return content !== undefined && 'kind' in content && content.kind === 'transport_guide'
+}
+
+export function getTramWithTranslations(id: string, locale: string): Tram | undefined {
+  const content = getRailContentWithTranslations(id, locale)
+  return isTransportGuide(content) ? undefined : content
+}
+
+export function getTransportGuideWithTranslations(id: string, locale: string): TransportGuide | undefined {
+  const content = getRailContentWithTranslations(id, locale)
+  return isTransportGuide(content) ? content : undefined
+}
+
+export function getAllTransportGuidesWithTranslations(locale: string): TransportGuide[] {
+  return tramsList
+    .filter((entry) => entry.kind === 'transport_guide')
+    .map((entry) => getTransportGuideWithTranslations(entry.id, locale))
+    .filter(isTransportGuide)
 }
 
 export function getAllTramsWithTranslations(locale: string): Tram[] {

@@ -47,6 +47,7 @@ export const tramIds = [
 ]
 
 export interface TramBasic {
+  kind?: 'train'
   id: string
   yearEstablished?: number
   currentNameSince?: string
@@ -58,6 +59,10 @@ export interface TramBasic {
   company?: string
   sourceUrl?: string
 }
+
+type RailContentBasic =
+  | TramBasic
+  | (Pick<TramBasic, 'id' | 'imageUrl' | 'region'> & { kind: 'transport_guide' })
 
 const luxuryTrainIds = new Set([
   'izukyu-saphir-odoriko',
@@ -87,7 +92,6 @@ const streetcarIds = new Set([
   'kumamoto-tram',
   'toyohashi-tram',
   'kochi-tram',
-  'tokushima-tram',
   'arashiyama-tram',
 ])
 
@@ -124,7 +128,6 @@ const localOperatorBookingIds = new Set([
   'aso-railway',
   'sakurajima-railway',
   'kochi-tram',
-  'tokushima-tram',
   'sagano-romantic-train',
 ])
 
@@ -158,7 +161,7 @@ export const getTramBookingUrl = (id: string, sourceUrl?: string): string | unde
   return bookingUrlById[id] ?? sourceUrl
 }
 
-export const trams: TramBasic[] = [
+export const trams: RailContentBasic[] = [
   {
     id: 'hakone-tozan',
     yearEstablished: 1921,
@@ -365,11 +368,9 @@ export const trams: TramBasic[] = [
   },
   {
     id: 'tokushima-tram',
-    yearEstablished: 1999,
-    imageUrl: '/images/trams/tokushima-tram.jpg',
+    kind: 'transport_guide',
+    imageUrl: '/images/trams/tokushima-transport-illustration.png',
     region: 'Shikoku',
-    company: 'Tokushima City Transportation',
-    sourceUrl: 'https://www.city.tokushima.tokushima.jp/',
   },
   {
     id: 'jr-hitachi-tokiwa',
@@ -501,7 +502,7 @@ export const trams: TramBasic[] = [
   },
 ]
 
-export const getTramById = (id: string): TramBasic | undefined => {
+export const getRailContentById = (id: string): RailContentBasic | undefined => {
   return trams.find((tram) => tram.id === id)
 }
 

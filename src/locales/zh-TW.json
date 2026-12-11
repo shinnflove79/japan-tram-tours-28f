@@ -4,6 +4,10 @@
     "gallery": "相冊",
     "about": "關於"
   },
+  "transportGuides": {
+    "category": "交通指南",
+    "directory": "交通指南"
+  },
   "home": {
     "heroTitle": "探索日本最具魅力的觀光電車與特色列車",
     "heroSubtitle": "體驗日本最具標誌性的電車線路的魅力和優雅。從山區鐵路到歷史悠久的街頭電車，每次旅程都訴說著一個故事。",
@@ -590,18 +594,69 @@
         "下町特色"
       ]
     },
-    "tokushimaTram": {
-      "name": "德島市電",
-      "location": "德島市、四國",
-      "description": "穿過德島市中心的港灣電車網。",
-      "route": "市內港灣路線",
-      "operatingHours": "上午6:00至晚上11:30",
-      "history": "1999年現代化改造，部分車廂已更新。",
-      "highlights": [
-        "現代車廂",
-        "都市觀光",
-        "地方便利"
-      ]
+    "tokushimaTransportGuide": {
+      "name": "德島交通指南：JR、市區巴士與渡輪碼頭",
+      "location": "四國德島縣德島市",
+      "description": "從 JR 德島站出發，查詢市區巴士與搭乘不同渡輪所需的碼頭接駁。",
+      "transportGuide": {
+        "imageNotice": "交通示意圖",
+        "aliases": [
+          "德島站",
+          "JR 四國",
+          "南海渡輪前",
+          "南海フェリー前",
+          "Ocean Tokyu Ferry",
+          "沖洲海運碼頭",
+          "沖洲マリンターミナル"
+        ],
+        "intro": "從 JR 德島站出發，可以轉乘市區巴士或前往港區。不同渡輪公司使用不同碼頭，也有各自的巴士接駁方式，離開德島站前請先確認船票上的營運公司。",
+        "sections": [
+          {
+            "heading": "JR 德島站轉乘",
+            "text": "請用 JR 四國的車站指南查詢鐵路與巴士轉乘。列車的目的地及是否需要中途換車，請以選定班次為準。",
+            "links": [
+              {
+                "label": "JR 四國德島站指南",
+                "url": "https://www.jr-shikoku.co.jp/renraku-bus/bus-sta-map/tokushima.html"
+              }
+            ]
+          },
+          {
+            "heading": "從德島站前搭市區巴士",
+            "text": "搭車前請查閱德島市官方路線圖及時刻表，核對乘車處、行駛方向和營運日。前往港區時，請確認巴士有停靠你要使用的渡輪碼頭。",
+            "links": [
+              {
+                "label": "德島市巴士路線及乘車處",
+                "url": "https://www.city.tokushima.tokushima.jp/bus/route_info/rosen_annnai.html"
+              },
+              {
+                "label": "德島市巴士時刻表",
+                "url": "https://www.city.tokushima.tokushima.jp/bus/jikokuhyo.html"
+              }
+            ]
+          },
+          {
+            "heading": "前往和歌山的南海渡輪",
+            "text": "南海渡輪使用南沖洲的德島港乘船處。可搭乘停靠「南海フェリー前」的市區巴士。這是一般路線巴士，請另外確認巴士與船班的時間。",
+            "links": [
+              {
+                "label": "南海渡輪德島港交通及乘船指南",
+                "url": "https://nankai-ferry.co.jp/tokushima/"
+              }
+            ]
+          },
+          {
+            "heading": "前往東京或新門司的 Ocean Tokyu Ferry",
+            "text": "Ocean Tokyu Ferry 使用東沖洲的沖洲海運碼頭（沖洲マリンターミナル）。請在德島站前查找往 Ocean Ferry 的巴士，向營運方確認去程與回程接駁是否符合你的船班。",
+            "links": [
+              {
+                "label": "Ocean Tokyu Ferry 德島（沖洲）碼頭及接駁巴士",
+                "url": "https://www.otf.jp/terminal/newtokushima/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "jrHitachiTokiwa": {
       "name": "日立號 · 常磐號",
