@@ -97,7 +97,7 @@ const trams = evaluateLiteral(extractLiteral(tramsSource, 'export const trams:',
 const insights = evaluateLiteral(extractLiteral(insightsSource, 'export const insights:', '[', ']'))
 const tramKeyMap = evaluateLiteral(extractLiteral(tramHelperSource, 'const tramKeyMap', '{', '}'))
 
-const buildHeadMarkup = ({ title, description, canonical, image, alternates, indexable }) => [
+const buildHeadMarkup = ({ title, description, canonical, image, alternates, indexable, structuredData }) => [
   `<title>${escapeHtml(title)}</title>`,
   `<meta name="description" content="${escapeHtml(description)}" />`,
   `<meta name="robots" content="${indexable && !previewBuild ? 'index, follow' : 'noindex, follow'}" />`,
@@ -115,6 +115,9 @@ const buildHeadMarkup = ({ title, description, canonical, image, alternates, ind
   `<meta name="twitter:title" content="${escapeHtml(title)}" />`,
   `<meta name="twitter:description" content="${escapeHtml(description)}" />`,
   `<meta name="twitter:image" content="${escapeHtml(image)}" />`,
+  ...(structuredData
+    ? [`<script id="transport-guide-jsonld" type="application/ld+json">${structuredData}</script>`]
+    : []),
 ].join('\n    ')
 
 const renderPage = (language, headMarkup) => template

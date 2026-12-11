@@ -19,6 +19,17 @@ export function updateDocumentHead(page: PageMetadata | null, locale: SupportedL
   const indexable = page?.indexable && window.location.origin === SITE_URL
   setMeta('name', 'robots', indexable ? 'index, follow' : 'noindex, follow')
 
+  const schema = document.head.querySelector<HTMLScriptElement>('#transport-guide-jsonld')
+  if (page?.structuredData) {
+    const script = schema ?? document.createElement('script')
+    script.id = 'transport-guide-jsonld'
+    script.type = 'application/ld+json'
+    script.textContent = page.structuredData
+    if (!script.isConnected) document.head.appendChild(script)
+  } else {
+    schema?.remove()
+  }
+
   const links = [...document.head.querySelectorAll<HTMLLinkElement>(
     'link[rel="canonical"], link[rel="alternate"][hreflang]',
   )]

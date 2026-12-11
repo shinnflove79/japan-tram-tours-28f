@@ -6,8 +6,6 @@ export const tramIds = [
   'nagasaki-streetcar',
   'hiroshima-electric',
   'matsumoto-tram',
-  // JR East Joyful Trains
-  'jr-east-view-train',
   'jr-east-holiday-express',
   'enoden',
   'eizan-rail',
@@ -201,20 +199,10 @@ export const trams: RailContentBasic[] = [
     sourceUrl: 'https://www.alpico.co.jp/traffic/rail/',
   },
   {
-    id: 'jr-east-view-train',
-    yearEstablished: 2002,
-    imageUrl: '/images/trams/jr-east-view-train.jpg',
-    region: 'Kanto',
-    company: 'JR East',
-    sourceUrl: 'https://www.jreast.co.jp/joyful/',
-  },
-  {
     id: 'jr-east-holiday-express',
-    yearEstablished: 2015,
-    imageUrl: '/images/trams/jr-east-holiday-express.jpg',
+    kind: 'transport_guide',
+    imageUrl: '/images/trams/rail-illustration.png',
     region: 'Kanto',
-    company: 'JR East',
-    sourceUrl: 'https://www.jreast.co.jp/joyful/',
   },
   {
     id: 'enoden',

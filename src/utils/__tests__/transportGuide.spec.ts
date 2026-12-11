@@ -1,3 +1,4 @@
+import { getPageMetadata } from '@/seo/pageMetadata.mjs'
 import { describe, expect, it } from 'vitest'
 import {
   getAllTransportGuidesWithTranslations,
@@ -31,7 +32,7 @@ describe('Tokushima transport guide', () => {
     expect(getTramWithTranslations('tokushima-tram', locale)).toBeUndefined()
     expect(getAllTramsWithTranslations(locale).map(({ id }) => id)).not.toContain('tokushima-tram')
     expect(getAllTransportGuidesWithTranslations(locale).map(({ id }) => id)).toEqual([
-      'sakurajima-railway', 'tokushima-tram',
+      'jr-east-holiday-express', 'sakurajima-railway', 'tokushima-tram',
     ])
     expect(getTramWithTranslations('kagoshima-tram', locale)).toBeDefined()
   })
@@ -61,5 +62,41 @@ describe('Sakurajima transport guide', () => {
     )
     expect(getTramWithTranslations('sakurajima-railway', locale)).toBeUndefined()
     expect(getAllTramsWithTranslations(locale).map(({ id }) => id)).not.toContain('sakurajima-railway')
+  })
+})
+
+describe('JR East catalog disposition', () => {
+  it.each([
+    ['en', 'Ome and Okutama Weekend Rail Guide', 'en', ''],
+    ['ja', '青梅・奥多摩の週末鉄道ガイド', 'ja', '/ja'],
+    ['zh-TW', '青梅與奧多摩週末鐵路交通指南', 'zh-Hant', '/zh-tw'],
+  ] as const)('removes View Train and describes the weekend guide in %s', (locale, title, language, prefix) => {
+    const retired = 'jr-east-view-train'
+    const id = 'jr-east-holiday-express'
+    expect(getTramWithTranslations(retired, locale)).toBeUndefined()
+    expect(getTransportGuideWithTranslations(retired, locale)).toBeUndefined()
+    expect(getTramWithTranslations(id, locale)).toBeUndefined()
+    expect(getAllTramsWithTranslations(locale).map((tram) => tram.id)).not.toContain(retired)
+
+    const guide = getTransportGuideWithTranslations(id, locale)
+    expect(guide).toMatchObject({
+      kind: 'transport_guide',
+      name: title,
+      region: 'Kanto',
+      imageUrl: '/images/trams/rail-illustration.png',
+    })
+    expect(guide?.sections).toHaveLength(3)
+    const canonical = 'https://japanluxtrain.com' + prefix + '/tram/' + id
+    const content = { title, description: guide?.description ?? '', image: guide?.imageUrl ?? '' }
+    const metadata = getPageMetadata('/tram/' + id, locale, content)
+    expect(metadata?.canonical).toBe(canonical)
+    expect(JSON.parse(metadata?.structuredData ?? '{}')).toMatchObject({
+      '@type': 'WebPage',
+      name: title,
+      url: canonical,
+      inLanguage: language,
+    })
+    expect(getPageMetadata('/tram/tokushima-tram', locale, content)?.structuredData).toBeUndefined()
+    expect(getPageMetadata('/tram/' + retired, locale)).toBeNull()
   })
 })

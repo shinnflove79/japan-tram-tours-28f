@@ -114,6 +114,22 @@ it('uses the current localized head for initial, SPA and browser-history page vi
     setAnalyticsChoice('granted')
     expect(pageViews()).toHaveLength(7)
     expect(document.querySelectorAll('script[src*="googletagmanager"]')).toHaveLength(1)
+
+    const guide = '/ja/tram/jr-east-holiday-express'
+    await router.push(guide)
+    expect(pageViews().at(-1)).toMatchObject({
+      page_path: guide,
+      page_title: '青梅・奥多摩の週末鉄道ガイド | Japan Lux Train',
+    })
+    expect(document.querySelectorAll('#transport-guide-jsonld')).toHaveLength(1)
+    await router.push(guide)
+    expect(pageViews()).toHaveLength(8)
+
+    const retired = '/ja/tram/jr-east-view-train'
+    await router.push(retired)
+    expect(canonical()).toBeUndefined()
+    expect(document.querySelector('#transport-guide-jsonld')).toBeNull()
+    expect(pageViews()).toHaveLength(8)
   } finally {
     cleanup?.()
     await new Promise((resolve) => setTimeout(resolve, 0))

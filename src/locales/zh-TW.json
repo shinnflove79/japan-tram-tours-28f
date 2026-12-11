@@ -276,33 +276,63 @@
         ]
       }
     },
-    "jrEastViewTrain": {
-      "name": "JR東日本景觀列車",
-      "location": "主要在關東地區的多條風景路線",
-      "description": "由JR東日本運營的特別觀光列車，擁有全景窗和餐飲服務，可從獨特視角欣賞日本鄉間景色。",
-      "route": "不定期變更的風景路線",
-      "operatingHours": "依班次而定",
-      "history": "作為JR東日本『Joyful Train』車隊的一部分，於2000年代初推出，強調季節性風景。",
-      "highlights": [
-        "全景窗",
-        "季節風景",
-        "車內餐飲",
-        "舒適座椅",
-        "變動路線"
-      ]
-    },
-    "jrEastHolidayExpress": {
-      "name": "JR東日本節日快車",
-      "location": "關東周邊的各個休閒目的地",
-      "description": "一列節日氛圍濃厚的觀光列車，提供假日裝飾和特別活動，適合家庭旅行和季節性慶祝活動。",
-      "route": "特別假期行程",
-      "operatingHours": "季節性運行",
-      "history": "作為JR東日本Joyful Train系列的一部分，旨在為假期期間創造愉快的旅行體驗。",
-      "highlights": [
-        "節日裝飾",
-        "車內特別娛樂",
-        "適合家庭"
-      ]
+    "jrEastHolidayGuide": {
+      "name": "青梅與奧多摩週末鐵路交通指南",
+      "location": "東京都西部",
+      "description": "從東京搭 JR 到青梅與奧多摩，查詢中央線、青梅線、假日快速奧多摩、青梅轉乘及普通車與綠色車廂票務。",
+      "transportGuide": {
+        "imageNotice": "通用列車示意圖",
+        "aliases": [
+          "青梅線",
+          "奧多摩站",
+          "奥多摩",
+          "立川",
+          "假日快速奧多摩",
+          "ホリデー快速おくたま",
+          "Okutama"
+        ],
+        "intro": "週末可搭 JR 東日本中央線快速與青梅線前往東京西部。請查閱乘車日的班次，若要繼續前往奧多摩，記得預留在青梅轉乘的時間。",
+        "sections": [
+          {
+            "heading": "從東京搭一般列車到青梅與奧多摩",
+            "text": "從東京站或新宿站搭中央線快速。若該車不直通青梅，請在立川轉乘青梅線。抵達青梅後，依發車資訊轉搭前往奧多摩的普通列車，並先確認回程接駁。",
+            "links": [
+              {
+                "label": "青梅站時刻表",
+                "url": "https://timetables.jreast.co.jp/timetable/list0303.html"
+              },
+              {
+                "label": "奧多摩町官方交通指南",
+                "url": "https://www.town.okutama.tokyo.jp/gyosei/6/kankojoho/kotsuaccess/1707.html"
+              }
+            ]
+          },
+          {
+            "heading": "假日快速奧多摩與青梅轉乘",
+            "text": "假日快速奧多摩是安排於週六及假日行駛的特別快速。請核對乘車日是否行駛、起站及終點。時刻表列出的東京至青梅班次以青梅為終點；青梅至奧多摩的同名快速是另行安排的班次。若繼續前往奧多摩，請查閱當天可接續的普通列車或其他班次。",
+            "links": [
+              {
+                "label": "JR 東日本青梅與奧多摩交通指南",
+                "url": "https://www.jreast.co.jp/hachioji/ome-itsukaichi/refresh/"
+              },
+              {
+                "label": "JR 東日本青梅線營運資訊",
+                "url": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=1&lineid=omeline"
+              }
+            ]
+          },
+          {
+            "heading": "普通車資、預約與綠色車廂",
+            "text": "上述普通或快速列車的普通車自由席適用一般車資，無須預約。搭乘有綠色車廂的列車時，若要進入綠色車廂，除普通車票外須另購普通列車綠色車廂券。綠色車廂同樣是自由席，車廂券不保留座位。請先確認車廂是否適用於你搭乘的區段。",
+            "links": [
+              {
+                "label": "JR 東日本普通列車綠色車廂說明",
+                "url": "https://www.jreast.co.jp/railway/train/green/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "enoden": {
       "name": "江之島電鐵",

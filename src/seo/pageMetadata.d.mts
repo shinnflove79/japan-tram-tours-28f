@@ -12,6 +12,7 @@ export interface PageMetadata {
   description: string
   image: string
   language: string
+  structuredData?: string
   indexable: boolean
   canonical: string
   alternates: { language: string; href: string }[]

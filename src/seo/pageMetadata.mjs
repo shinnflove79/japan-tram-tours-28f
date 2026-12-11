@@ -128,11 +128,24 @@ export const getPageMetadata = (path, locale, content) => {
   }))
   alternates.push({ language: 'x-default', href: alternates[0].href })
 
+  const language = languageByLocale[locale]
+  const structuredData = content && path === '/tram/jr-east-holiday-express'
+    ? JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: content.title,
+        description: copy.description,
+        url: canonical,
+        inLanguage: language,
+      }).replace(/</g, '\\u003c')
+    : undefined
+
   return {
     title: copy.title,
     description: copy.description,
     image: absoluteUrl(copy.image || DEFAULT_IMAGE),
-    language: languageByLocale[locale],
+    language,
+    structuredData,
     indexable: isIndexablePath(path),
     canonical,
     alternates,

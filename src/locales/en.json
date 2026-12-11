@@ -276,33 +276,62 @@
         ]
       }
     },
-    "jrEastViewTrain": {
-      "name": "JR East View Train",
-      "location": "Various scenic routes, primarily Kanto region",
-      "description": "A special tourist train operated by JR East featuring panoramic windows and dining services, offering unique views of the Japanese countryside.",
-      "route": "Rotating scenic routes",
-      "operatingHours": "Depends on schedule",
-      "history": "Launched in the early 2000s as part of JR East's Joyful Train fleet, the View Train highlights seasonal landscapes.",
-      "highlights": [
-        "Panoramic windows",
-        "Seasonal scenery",
-        "Onboard dining",
-        "Comfortable seating",
-        "Rotating routes"
-      ]
-    },
-    "jrEastHolidayExpress": {
-      "name": "JR East Holiday Express",
-      "location": "Various leisure destinations around Kanto",
-      "description": "A festive excursion train providing holiday-themed decorations and special events, aimed at family trips and seasonal celebrations.",
-      "route": "Special holiday itineraries",
-      "operatingHours": "Seasonal",
-      "history": "Part of JR East's Joyful Train series introduced to create cheerful travel experiences during holidays.",
-      "highlights": [
-        "Holiday decorations",
-        "Special onboard entertainment",
-        "Family-friendly"
-      ]
+    "jrEastHolidayGuide": {
+      "name": "Ome and Okutama Weekend Rail Guide",
+      "location": "Western Tokyo, Kanto",
+      "description": "Plan a weekend rail trip from Tokyo to Ome and Okutama. Find JR connections, the Holiday Rapid Okutama, and when a Green Car ticket is needed.",
+      "transportGuide": {
+        "imageNotice": "Generic train illustration",
+        "aliases": [
+          "Ōme",
+          "Ome Line",
+          "Okutama",
+          "Tachikawa",
+          "Holiday Rapid Okutama",
+          "ホリデー快速おくたま"
+        ],
+        "intro": "Use JR East’s Chuo Rapid Line and Ome Line for a weekend trip to western Tokyo. Check the trains for your date and allow time at Ome if you are continuing to Okutama.",
+        "sections": [
+          {
+            "heading": "Ordinary trains from Tokyo to Ome and Okutama",
+            "text": "From Tokyo or Shinjuku, take a Chuo Rapid train. If it does not go to Ome, change at Tachikawa for the Ome Line. At Ome, check the departure board for a local train toward Okutama, and check the return connection before leaving.",
+            "links": [
+              {
+                "label": "Ome Station timetables",
+                "url": "https://timetables.jreast.co.jp/timetable/list0303.html"
+              },
+              {
+                "label": "Okutama town access guide",
+                "url": "https://www.town.okutama.tokyo.jp/gyosei/6/kankojoho/kotsuaccess/1707.html"
+              }
+            ]
+          },
+          {
+            "heading": "Holiday Rapid Okutama and the change at Ome",
+            "text": "JR East lists Holiday Rapid Okutama as a Special Rapid service on Saturdays and holidays. Check the actual origin, destination and operating date. Published Tokyo–Ome trains end at Ome. On selected dates a separately listed Holiday Rapid runs between Ome and Okutama. When continuing past Ome, check the local or separately listed service for your travel date.",
+            "links": [
+              {
+                "label": "JR East’s Ome and Okutama rail guide",
+                "url": "https://www.jreast.co.jp/hachioji/ome-itsukaichi/refresh/"
+              },
+              {
+                "label": "JR East Ome Line service notices",
+                "url": "https://traininfo.jreast.co.jp/train_info/line.aspx?gid=1&lineid=omeline"
+              }
+            ]
+          },
+          {
+            "heading": "Fares and reservations",
+            "text": "Ordinary non-reserved cars on these local and rapid services require only the regular fare, with no seat reservation. If your train has a non-reserved Green Car, pay the regular fare and buy a separate ordinary-train Green Car ticket. The Green Car ticket does not reserve a seat. Check which section of your trip has Green Cars.",
+            "links": [
+              {
+                "label": "JR East ordinary-train Green Car rules",
+                "url": "https://www.jreast.co.jp/railway/train/green/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "enoden": {
       "name": "Enoshima Electric Railway",
