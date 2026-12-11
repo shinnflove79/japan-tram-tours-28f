@@ -82,6 +82,7 @@ const handleImageError = (event: Event) => {
 const categoryKeyMap: Record<Tram['category'], string> = {
   luxury_train: 'home.filters.categories.luxuryTrain',
   sightseeing_train: 'home.filters.categories.sightseeingTrain',
+  local_railway: 'home.filters.categories.localRailway',
   streetcar: 'home.filters.categories.streetcar',
   themed_train: 'home.filters.categories.themedTrain',
   limited_express: 'home.filters.categories.limitedExpress',

@@ -77,7 +77,6 @@ const themedTrainIds = new Set([
 const streetcarIds = new Set([
   'nagasaki-streetcar',
   'hiroshima-electric',
-  'matsumoto-tram',
   'enoden',
   'kotoden',
   'hakodate-tram',
@@ -109,7 +108,6 @@ const localOperatorBookingIds = new Set([
   'arashiyama-tram',
   'nagasaki-streetcar',
   'hiroshima-electric',
-  'matsumoto-tram',
   'enoden',
   'eizan-rail',
   'kotoden',
@@ -195,11 +193,13 @@ export const trams: TramBasic[] = [
   },
   {
     id: 'matsumoto-tram',
-    yearEstablished: 1961,
-    imageUrl: '/images/trams/matsumoto-tram.jpg',
+    yearEstablished: 1921,
+    imageUrl: '/images/trams/matsumoto-illustration.png',
     region: 'Chubu',
-    company: 'Matsumoto Electric Railway',
-    sourceUrl: 'https://www.alpico.co.jp/',
+    category: 'local_railway',
+    company: 'Alpico Kotsu',
+    bookingType: 'not_required',
+    sourceUrl: 'https://www.alpico.co.jp/traffic/rail/',
   },
   {
     id: 'jr-east-view-train',

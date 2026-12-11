@@ -1,6 +1,7 @@
 export type TramCategory =
   | 'luxury_train'
   | 'sightseeing_train'
+  | 'local_railway'
   | 'streetcar'
   | 'themed_train'
   | 'limited_express'

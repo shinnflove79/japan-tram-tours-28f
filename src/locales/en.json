@@ -29,6 +29,7 @@
       "categories": {
         "luxuryTrain": "Luxury Sightseeing Train",
         "sightseeingTrain": "Sightseeing Train",
+        "localRailway": "Local Railway",
         "streetcar": "Streetcar",
         "themedTrain": "Themed Train",
         "limitedExpress": "Limited Express"
@@ -195,19 +196,50 @@
       ]
     },
     "matsumotoTram": {
-      "name": "Matsumoto City Tram",
+      "name": "Alpico Kamikochi Line",
       "location": "Matsumoto, Nagano Prefecture",
-      "description": "A charming tram line in the castle town of Matsumoto, connecting the iconic Matsumoto Castle with the surrounding neighborhoods and traditional streets.",
-      "route": "Mizuho to Marunouchi",
-      "operatingHours": "6:30 AM - 10:30 PM",
-      "history": "The Matsumoto tram system, established in 1961, provides convenient access to the beautiful castle town and its historic neighborhoods.",
+      "description": "Take Alpico’s Kamikochi Line from Matsumoto to Shin-Shimashima via Hata. Find out how to buy a train ticket and connect to the seasonal bus to Kamikochi.",
+      "route": "Matsumoto (AK-01) → Hata (AK-12) → Shin-Shimashima (AK-14). Other stops are shown on Alpico’s route map.",
+      "operatingHours": "Check Alpico’s rail timetable for departure times and its service updates before travel.",
+      "history": "The first section opened between Matsumoto and Niimura in 1921. The railway was renamed the Kamikochi Line in 1955.",
       "highlights": [
-        "Matsumoto Castle views",
-        "Historic district",
-        "Traditional merchant streets",
-        "Local culture",
-        "Scenic surroundings"
-      ]
+        "Local railway operated by Alpico Kotsu",
+        "Ordinary tickets for regular trains",
+        "Seasonal bus connection to Kamikochi"
+      ],
+      "tripGuide": {
+        "intro": "The Kamikochi Line is a local railway operated by Alpico Kotsu. From JR Matsumoto Station, transfer to the Alpico train for Shin-Shimashima. For Kamikochi, change there to a seasonal bus.",
+        "bookingHeading": "Train tickets and boarding",
+        "bookingNote": "Buy an ordinary train ticket at the machine at Matsumoto, Hata or Shin-Shimashima. Regular trains do not require a seat reservation. At an unstaffed station, board through the centre door and take a numbered ticket if you do not already have a ticket. You cannot tap in or out using a transit IC card on this line.",
+        "bookingLabel": "Alpico train ticket and boarding guide",
+        "bookingUrl": "https://www.alpico.co.jp/traffic/rail/howto/",
+        "scheduleLabel": "Alpico rail timetable and service information",
+        "scheduleUrl": "https://www.alpico.co.jp/traffic/rail/",
+        "sourceUrl": "https://www.alpico.co.jp/traffic/rail/",
+        "imageNotice": "Generic train illustration",
+        "transfersHeading": "Bus connection to Kamikochi",
+        "transfers": [
+          {
+            "label": "Alpico’s seasonal Kamikochi bus",
+            "detail": "Change at Shin-Shimashima. Check the bus operating dates, ticketing and reservation rules separately before travelling.",
+            "url": "https://www.alpico.co.jp/traffic/local/matsumoto/shinshimashima/"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "Line history",
+            "paragraphs": [
+              "The first section opened between Matsumoto and Niimura in 1921. The railway was renamed the Kamikochi Line in 1955."
+            ],
+            "links": [
+              {
+                "label": "Alpico’s history of the Kamikochi Line",
+                "url": "https://www.alpico.co.jp/traffic/lp/kamikouchi-line/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "jrEastViewTrain": {
       "name": "JR East View Train",

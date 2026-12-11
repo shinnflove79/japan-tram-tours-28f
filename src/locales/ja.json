@@ -27,6 +27,7 @@
       "categories": {
         "luxuryTrain": "豪華観光列車",
         "sightseeingTrain": "観光列車",
+        "localRailway": "ローカル鉄道",
         "streetcar": "路面電車",
         "themedTrain": "テーマ列車",
         "limitedExpress": "特急列車"
@@ -195,19 +196,50 @@
       ]
     },
     "matsumotoTram": {
-      "name": "松本市電",
-      "location": "松本、長野県",
-      "description": "城下町松本の魅力的な電車路線。象徴的な松本城と周辺の街並みや伝統的な通りを結んでいます。",
-      "route": "瑞穂町から丸の内へ",
-      "operatingHours": "午前6:30～午後10:30",
-      "history": "1961年に設立された松本電車システムは、美しい城下町とその歴史的な地域へ便利にアクセスできます。",
+      "name": "アルピコ交通 上高地線",
+      "location": "長野県松本市",
+      "description": "アルピコ交通上高地線は松本から波田を経由して新島々まで運行。電車のきっぷの買い方と、上高地方面への季節運行バスの乗り継ぎをご案内します。",
+      "route": "松本（AK-01）→ 波田（AK-12）→ 新島々（AK-14）。途中駅の一覧はアルピコ交通の路線図をご確認ください。",
+      "operatingHours": "出発時刻はアルピコ交通の電車時刻表で確認し、出発前に運行情報もご確認ください。",
+      "history": "1921年に松本〜新村間が開業し、1955年に路線名が上高地線に改称されました。",
       "highlights": [
-        "松本城の景色",
-        "歴史地区",
-        "伝統的な商人街",
-        "地域文化",
-        "景観の優れた環境"
-      ]
+        "アルピコ交通が運行するローカル鉄道",
+        "普通列車は普通乗車券で利用可能",
+        "上高地方面への季節運行バスに接続"
+      ],
+      "tripGuide": {
+        "intro": "上高地線はアルピコ交通が運行するローカル鉄道です。JR松本駅で新島々行きの電車に乗り換えます。上高地へは、終点の新島々駅で季節運行のバスに乗り継ぎます。",
+        "bookingHeading": "電車のきっぷと乗り方",
+        "bookingNote": "松本・波田・新島々の各駅では、券売機で普通乗車券を購入できます。通常の列車は座席予約不要です。無人駅などできっぷをお持ちでない場合は、中央の扉から乗車し、整理券をお取りください。交通系ICカードでのタッチ乗車はできません。",
+        "bookingLabel": "アルピコ交通のきっぷ・乗車案内",
+        "bookingUrl": "https://www.alpico.co.jp/traffic/rail/howto/",
+        "scheduleLabel": "アルピコ交通の電車時刻表・運行案内",
+        "scheduleUrl": "https://www.alpico.co.jp/traffic/rail/",
+        "sourceUrl": "https://www.alpico.co.jp/traffic/rail/",
+        "imageNotice": "車両イメージ（イラスト）",
+        "transfersHeading": "上高地方面へのバス",
+        "transfers": [
+          {
+            "label": "アルピコ交通の上高地方面バス",
+            "detail": "新島々駅でバスに乗り換えます。運行日・乗車券・予約条件はバスの案内で別途ご確認ください。",
+            "url": "https://www.alpico.co.jp/traffic/local/matsumoto/shinshimashima/"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "上高地線の歴史",
+            "paragraphs": [
+              "1921年に松本〜新村間が開業し、1955年に路線名が上高地線に改称されました。"
+            ],
+            "links": [
+              {
+                "label": "アルピコ交通の上高地線沿革",
+                "url": "https://www.alpico.co.jp/traffic/lp/kamikouchi-line/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "jrEastViewTrain": {
       "name": "JR東日本ビュー列車",

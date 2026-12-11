@@ -237,6 +237,7 @@ const relatedTrams = computed(() =>
 const categoryKeyMap: Record<TramCategory, string> = {
   luxury_train: 'home.filters.categories.luxuryTrain',
   sightseeing_train: 'home.filters.categories.sightseeingTrain',
+  local_railway: 'home.filters.categories.localRailway',
   streetcar: 'home.filters.categories.streetcar',
   themed_train: 'home.filters.categories.themedTrain',
   limited_express: 'home.filters.categories.limitedExpress',
@@ -316,6 +317,7 @@ const guideSlugMap: Record<TramCategory, string[]> = {
   luxury_train: ['best-luxury-trains-in-japan', 'best-sightseeing-trains-in-japan'],
   sightseeing_train: ['best-sightseeing-trains-in-japan', 'best-luxury-trains-in-japan'],
   streetcar: ['best-tram-rides-in-japan', 'best-sightseeing-trains-in-japan'],
+  local_railway: [],
   themed_train: ['best-sightseeing-trains-in-japan', 'best-tram-rides-in-japan'],
   limited_express: ['best-luxury-trains-in-japan', 'best-sightseeing-trains-in-japan'],
 }

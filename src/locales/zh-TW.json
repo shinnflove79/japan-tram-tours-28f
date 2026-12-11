@@ -27,6 +27,7 @@
       "categories": {
         "luxuryTrain": "豪華觀光列車",
         "sightseeingTrain": "觀光列車",
+        "localRailway": "地方鐵路",
         "streetcar": "路面電車",
         "themedTrain": "主題列車",
         "limitedExpress": "特急列車"
@@ -195,19 +196,50 @@
       ]
     },
     "matsumotoTram": {
-      "name": "松本市電",
-      "location": "松本，長野縣",
-      "description": "城堡城鎮松本的一條迷人電車線路，連接標誌性的松本城堡與周圍社區和傳統街道。",
-      "route": "瑞寶町到丸之內",
-      "operatingHours": "上午6:30 - 晚上10:30",
-      "history": "松本電車系統成立於1961年，提供方便進入美麗城堡城鎮及其歷史社區的便利。",
+      "name": "Alpico 交通上高地線",
+      "location": "長野縣松本市",
+      "description": "搭乘 Alpico 交通上高地線，從松本經波田到新島島。查詢電車購票方式，以及如何轉乘季節性巴士前往上高地。",
+      "route": "松本（AK-01）→ 波田（AK-12）→ 新島島（新島々，AK-14）。其餘停靠站請查閱 Alpico 交通的路線圖。",
+      "operatingHours": "搭車前請查看 Alpico 交通的電車時刻表與營運公告。",
+      "history": "松本至新村路段於 1921 年開通，1955 年改稱上高地線。",
       "highlights": [
-        "松本城堡景色",
-        "歷史區",
-        "傳統商人街",
-        "當地文化",
-        "風景優美的環境"
-      ]
+        "Alpico 交通營運的地方鐵路",
+        "一般班次使用普通乘車券",
+        "可轉乘季節性巴士前往上高地"
+      ],
+      "tripGuide": {
+        "intro": "上高地線是 Alpico 交通營運的地方鐵路。從 JR 松本站轉搭開往新島島的電車。前往上高地時，在終點新島島站轉乘季節性巴士。",
+        "bookingHeading": "電車購票與乘車方式",
+        "bookingNote": "可在松本、波田或新島島站的售票機購買普通乘車券。一般班次無須預約座位。若在無人車站上車且尚未持票，請從中央車門上車並領取整理券。上高地線無法使用交通 IC 卡感應進出站。",
+        "bookingLabel": "Alpico 交通電車購票與乘車指南",
+        "bookingUrl": "https://www.alpico.co.jp/traffic/rail/howto/",
+        "scheduleLabel": "Alpico 交通電車時刻與營運資訊",
+        "scheduleUrl": "https://www.alpico.co.jp/traffic/rail/",
+        "sourceUrl": "https://www.alpico.co.jp/traffic/rail/",
+        "imageNotice": "通用列車示意圖",
+        "transfersHeading": "前往上高地的巴士",
+        "transfers": [
+          {
+            "label": "Alpico 交通上高地季節性巴士",
+            "detail": "在新島島站轉乘。請另外查詢巴士營運日期、購票方式及預約規則。",
+            "url": "https://www.alpico.co.jp/traffic/local/matsumoto/shinshimashima/"
+          }
+        ],
+        "sections": [
+          {
+            "heading": "上高地線沿革",
+            "paragraphs": [
+              "松本至新村路段於 1921 年開通，1955 年改稱上高地線。"
+            ],
+            "links": [
+              {
+                "label": "Alpico 交通官方沿革",
+                "url": "https://www.alpico.co.jp/traffic/lp/kamikouchi-line/"
+              }
+            ]
+          }
+        ]
+      }
     },
     "jrEastViewTrain": {
       "name": "JR東日本景觀列車",

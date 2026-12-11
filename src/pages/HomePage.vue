@@ -417,6 +417,7 @@ const categoryOptions = computed(() => {
   const labels: Record<TramCategory, string> = {
     luxury_train: t('home.filters.categories.luxuryTrain'),
     sightseeing_train: t('home.filters.categories.sightseeingTrain'),
+    local_railway: t('home.filters.categories.localRailway'),
     streetcar: t('home.filters.categories.streetcar'),
     themed_train: t('home.filters.categories.themedTrain'),
     limited_express: t('home.filters.categories.limitedExpress'),
