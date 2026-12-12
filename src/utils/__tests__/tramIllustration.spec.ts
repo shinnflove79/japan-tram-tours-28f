@@ -2,17 +2,32 @@ import { describe, expect, it } from 'vitest'
 import { getAllTramsWithTranslations } from '@/utils/tramHelper'
 
 const affectedIds = [
+  'berumonta-train',
+  'eizan-rail',
+  'hakodate-tram',
+  'hello-kitty-haruka',
   'hiroshima-electric',
+  'jr-azusa-kaiji-fuji',
   'jr-hitachi-tokiwa',
   'jr-nikko-kinugawa',
+  'jr-sazanami-wakashio',
+  'kagoshima-tram',
+  'kitaro-train',
   'kochi-tram',
   'kotoden',
+  'kumamoto-tram',
+  'okayama-tram',
+  'sagano-romantic-train',
+  'sapporo-streetcar',
   'sl-yamaguchi',
+  'tateyama-kurobe',
   'toden-arakawa',
+  'toyama-chiho',
+  'twilight-express-mizukaze',
   'west-express-ginga',
 ]
 
-describe('illustrations for the first group of misleading train images', () => {
+describe('illustrations for reviewed railway images', () => {
   it.each([
     ['en', 'Generic train illustration · not a photo of this train'],
     ['ja', '列車のイメージ図（実車の写真ではありません）'],
