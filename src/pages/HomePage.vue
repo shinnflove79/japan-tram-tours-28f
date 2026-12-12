@@ -257,9 +257,20 @@
                 :to="buildLocalizedRoute(`/tram/${guide.id}`, locale)"
                 class="block h-full overflow-hidden rounded-3xl border border-gray-200"
               >
-                <img :src="guide.imageUrl" :alt="guide.imageNotice" loading="lazy" class="h-44 w-full object-cover" />
+                <img
+                  :src="guide.photo?.variants.card.src ?? guide.imageUrl"
+                  :alt="guide.photo?.alt ?? guide.imageNotice"
+                  :width="guide.photo?.variants.card.width"
+                  :height="guide.photo?.variants.card.height"
+                  loading="lazy"
+                  class="h-44 w-full"
+                  :class="guide.photo ? 'bg-gray-200 object-contain' : 'object-cover'"
+                />
                 <div class="p-5">
-                  <p class="mb-2 text-xs text-gray-600">{{ guide.imageNotice }}</p>
+                  <p v-if="guide.photo" class="mb-2 text-xs text-gray-700">
+                    {{ guide.photo.caption }} · {{ guide.photo.author }} · {{ guide.photo.licenseName }}
+                  </p>
+                  <p v-else class="mb-2 text-xs text-gray-600">{{ guide.imageNotice }}</p>
                   <h4 class="font-heading text-xl font-semibold text-primary">{{ guide.name }}</h4>
                   <p class="mt-2 font-body text-sm text-gray-700">{{ guide.description }}</p>
                 </div>
@@ -382,6 +393,7 @@ import HeroSection from '@/components/HeroSection.vue'
 import TramCard from '@/components/TramCard.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import type { Tram, TramCategory } from '@/types/tram'
+import { getRailPhoto } from '@/data/railPhotos'
 import { getAllTramsWithTranslations, getAllTransportGuidesWithTranslations } from '@/utils/tramHelper'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 
@@ -395,7 +407,12 @@ interface QuickAccessItem {
 const { locale, t } = useI18n()
 
 const allTrams = computed(() => getAllTramsWithTranslations(locale.value))
-const allTransportGuides = computed(() => getAllTransportGuidesWithTranslations(locale.value))
+const allTransportGuides = computed(() =>
+  getAllTransportGuidesWithTranslations(locale.value).map((guide) => ({
+    ...guide,
+    photo: getRailPhoto(guide.id, locale.value),
+  })),
+)
 const currentView = ref<'location' | 'popularity'>('location')
 const searchKeyword = ref('')
 const selectedRegion = ref<'all' | string>('all')

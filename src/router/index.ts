@@ -11,6 +11,7 @@ import PlaceholderPage from '@/pages/PlaceholderPage.vue'
 import DisclaimerPage from '@/pages/DisclaimerPage.vue'
 import AboutPage from '@/pages/AboutPage.vue'
 import PrivacyPage from '@/pages/PrivacyPage.vue'
+import ImageCreditsPage from '@/pages/ImageCreditsPage.vue'
 import InsightsPage from '@/pages/InsightsPage.vue'
 import InsightDetailPage from '@/pages/InsightDetailPage.vue'
 import NotFoundPage from '@/pages/NotFoundPage.vue'
@@ -78,6 +79,11 @@ const routeDefinitions: RouteDefinition[] = [
     path: '/privacy',
     name: 'Privacy',
     component: PrivacyPage,
+  },
+  {
+    path: '/image-credits',
+    name: 'ImageCredits',
+    component: ImageCreditsPage,
   },
 ]
 

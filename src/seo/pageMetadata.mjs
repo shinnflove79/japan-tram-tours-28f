@@ -1,3 +1,4 @@
+import imageCreditsCopy from '../data/imageCreditsCopy.json' with { type: 'json' }
 import enMessages from '../locales/en.json' with { type: 'json' }
 import jaMessages from '../locales/ja.json' with { type: 'json' }
 import zhTWMessages from '../locales/zh-TW.json' with { type: 'json' }
@@ -6,7 +7,7 @@ export const SITE_NAME = 'Japan Lux Train'
 export const SUPPORTED_LOCALES = ['en', 'ja', 'zh-TW']
 
 export const SITE_URL = 'https://japanluxtrain.com'
-export const STATIC_PAGE_PATHS = ['/', '/about', '/gallery', '/insights', '/disclaimer', '/privacy']
+export const STATIC_PAGE_PATHS = ['/', '/about', '/gallery', '/insights', '/disclaimer', '/privacy', '/image-credits']
 const DEFAULT_IMAGE = '/images/hero-home.jpg'
 const languageByLocale = { en: 'en', ja: 'ja', 'zh-TW': 'zh-Hant' }
 const segmentByLocale = { en: '', ja: '/ja', 'zh-TW': '/zh-tw' }
@@ -18,6 +19,11 @@ const conanByLocale = {
 }
 
 const STATIC_PAGE_META = {
+  'image-credits': Object.fromEntries(
+    Object.entries(imageCreditsCopy).map(([locale, { title, description }]) => [
+      locale, { title: `${title} | ${SITE_NAME}`, description },
+    ]),
+  ),
   privacy: {
     en: { title: `Privacy Policy | ${SITE_NAME}`, description: 'Understand how Japan Lux Train uses analytics, cookies and external services, and how to manage your choice.' },
     ja: { title: `プライバシーポリシー | ${SITE_NAME}`, description: 'Japan Lux Train のアクセス解析、Cookie、外部サービスの利用と設定の変更方法をご案内します。' },
@@ -93,7 +99,7 @@ export const buildLocalizedPath = (path, locale) => {
   return prefix && path === '/' ? prefix : prefix + path
 }
 
-export const isIndexablePath = (path) => path !== '/gallery'
+export const isIndexablePath = (path) => path !== '/gallery' && path !== '/image-credits'
 
 const absoluteUrl = (path) => new URL(path, SITE_URL).href
 

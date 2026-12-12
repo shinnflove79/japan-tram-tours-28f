@@ -1,0 +1,35 @@
+{
+  "en": {
+    "title": "Image Credits",
+    "description": "Photographers, image sources, licenses and edits for photos used on Japan Lux Train.",
+    "source": "Original on Wikimedia Commons",
+    "changes": "Cropped, resized and converted to WebP.",
+    "card": "Card WebP",
+    "detail": "Detail WebP",
+    "photoBy": "Photo by",
+    "medium": "960 px WebP",
+    "frame": "Some sizes include a border to preserve the subject."
+  },
+  "ja": {
+    "title": "写真の出典とライセンス",
+    "description": "Japan Lux Train 掲載写真の撮影者、出典、ライセンスおよび加工内容をご案内します。",
+    "source": "ウィキメディア・コモンズの原典",
+    "changes": "トリミング、サイズ変更、WebPへの変換を行っています。",
+    "card": "カード用 WebP",
+    "detail": "詳細ページ用 WebP",
+    "photoBy": "撮影",
+    "medium": "960 px の WebP",
+    "frame": "被写体を切り落とさないよう、一部のサイズに余白を加えています。"
+  },
+  "zh-TW": {
+    "title": "圖片來源與授權",
+    "description": "查看 Japan Lux Train 刊登照片的攝影者、來源、授權及修改說明。",
+    "source": "維基共享資源原圖",
+    "changes": "已裁切、調整尺寸並轉換為 WebP。",
+    "card": "卡片用 WebP",
+    "detail": "詳情頁用 WebP",
+    "photoBy": "攝影",
+    "medium": "960 px WebP",
+    "frame": "部分尺寸加上留邊，以保留主體。"
+  }
+}

@@ -4,6 +4,7 @@
       :title="conanDetails?.heading ?? tram.name"
       :subtitle="tram.nameJa"
       :imageUrl="tram.imageUrl"
+      :photo="getRailPhoto(tram.id, locale)"
       :imageNotice="conanDetails?.imageNotice ?? tram.tripGuide?.imageNotice"
     />
 
@@ -190,6 +191,7 @@ import TramCard from '@/components/TramCard.vue'
 import HeroSection from '@/components/HeroSection.vue'
 import TransportGuideDetails from '@/components/TransportGuideDetails.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
+import { getRailPhoto } from '@/data/railPhotos'
 import type { BookingType, TramCategory } from '@/types/tram'
 import {
   getAllTramsWithTranslations,

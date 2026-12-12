@@ -66,6 +66,7 @@
       <div class="border-t border-accent/20 pt-8">
         <div class="mb-2 flex flex-wrap items-center justify-center gap-x-4 font-body text-sm">
           <router-link :to="buildLocalizedRoute('/privacy', locale)" class="py-2 underline">{{ privacy.title }}</router-link>
+          <router-link :to="buildLocalizedRoute('/image-credits', locale)" class="py-2 underline">{{ imageCreditsTitle }}</router-link>
           <button
             v-if="analyticsEnabled"
             type="button"
@@ -85,6 +86,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { imageCreditsCopy } from '@/data/railPhotos'
 import { privacyCopy } from '@/data/privacy'
 import { siteContactEmail, siteContactHref } from '@/data/siteContact'
 import { asSupportedLocale, buildLocalizedRoute } from '@/utils/localeRouting'
@@ -96,7 +98,9 @@ defineProps<{ analyticsEnabled?: boolean; settingsOpen?: boolean }>()
 defineEmits<{ openSettings: [event: MouseEvent] }>()
 
 const { t, locale } = useI18n()
-const privacy = computed(() => privacyCopy[asSupportedLocale(locale.value) ?? 'en'])
+const language = computed(() => asSupportedLocale(locale.value) ?? 'en')
+const privacy = computed(() => privacyCopy[language.value])
+const imageCreditsTitle = computed(() => imageCreditsCopy[language.value].title)
 const currentYear = new Date().getFullYear()
 
 const asText = (value: unknown, fallback = ''): string => {

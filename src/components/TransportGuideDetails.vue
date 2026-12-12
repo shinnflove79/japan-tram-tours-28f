@@ -1,6 +1,11 @@
 <template>
   <div class="min-h-screen bg-background">
-    <HeroSection :title="guide.name" :image-url="guide.imageUrl" :image-notice="guide.imageNotice" />
+    <HeroSection
+      :title="guide.name"
+      :image-url="guide.imageUrl"
+      :image-notice="guide.imageNotice"
+      :photo="getRailPhoto(guide.id, locale)"
+    />
     <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16">
       <p class="mb-3 font-body text-sm font-semibold text-primary">{{ t('transportGuides.category') }} · {{ guide.location }}</p>
       <p class="mb-8 font-body leading-7 text-gray-700">{{ guide.intro }}</p>
@@ -33,6 +38,7 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import HeroSection from '@/components/HeroSection.vue'
+import { getRailPhoto } from '@/data/railPhotos'
 import type { TransportGuide } from '@/types/tram'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 
