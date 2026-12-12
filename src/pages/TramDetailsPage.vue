@@ -3,9 +3,9 @@
     <HeroSection
       :title="conanDetails?.heading ?? tram.name"
       :subtitle="tram.nameJa"
-      :imageUrl="tram.imageUrl"
+      :imageUrl="tram.illustration?.src ?? tram.imageUrl"
       :photo="getRailPhoto(tram.id, locale)"
-      :imageNotice="conanDetails?.imageNotice ?? tram.tripGuide?.imageNotice"
+      :imageNotice="tram.illustration?.notice ?? conanDetails?.imageNotice ?? tram.tripGuide?.imageNotice"
     />
 
     <section class="px-4 py-16 sm:px-6 sm:py-24 lg:px-8">

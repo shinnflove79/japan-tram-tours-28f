@@ -36,6 +36,7 @@ export interface Tram {
   yearEstablished?: number
   currentNameSince?: string
   imageUrl: string
+  illustration?: { src: string; notice: string }
   route: string
   operatingHours: string
   highlights: string[]

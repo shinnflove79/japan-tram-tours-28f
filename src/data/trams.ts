@@ -50,6 +50,7 @@ export interface TramBasic {
   yearEstablished?: number
   currentNameSince?: string
   imageUrl: string
+  useIllustration?: true
   region: string
   category?: TramCategory
   bookingType?: BookingType
@@ -184,6 +185,7 @@ export const trams: RailContentBasic[] = [
     id: 'hiroshima-electric',
     yearEstablished: 1912,
     imageUrl: '/images/trams/hiroshima-electric.jpg',
+    useIllustration: true,
     region: 'Chugoku',
     company: 'Hiroshima Electric Railway',
     sourceUrl: 'https://www.hiroden.co.jp/',
@@ -233,6 +235,7 @@ export const trams: RailContentBasic[] = [
     id: 'kotoden',
     yearEstablished: 1948,
     imageUrl: '/images/trams/kotoden.jpg',
+    useIllustration: true,
     region: 'Shikoku',
     company: 'Takamatsu-Kotohira Electric Railroad',
     sourceUrl: 'https://www.kotoden.co.jp/',
@@ -281,6 +284,7 @@ export const trams: RailContentBasic[] = [
     id: 'toden-arakawa',
     yearEstablished: 1913,
     imageUrl: '/images/trams/toden-arakawa.jpg',
+    useIllustration: true,
     region: 'Kanto',
     company: 'Tokyo Metropolitan Bureau of Transportation',
     sourceUrl: 'https://www.kotsu.metro.tokyo.jp/eng/services/rail/arakawa.html',
@@ -349,6 +353,7 @@ export const trams: RailContentBasic[] = [
     id: 'kochi-tram',
     yearEstablished: 1904,
     imageUrl: '/images/trams/kochi-tram.jpg',
+    useIllustration: true,
     region: 'Shikoku',
     company: 'Tosaden (Kochi Transportation)',
     sourceUrl: 'https://www.tosaden.com/',
@@ -363,6 +368,7 @@ export const trams: RailContentBasic[] = [
     id: 'jr-hitachi-tokiwa',
     yearEstablished: 1986,
     imageUrl: '/images/trams/jr-hitachi-tokiwa.jpg',
+    useIllustration: true,
     region: 'Kanto',
     company: 'JR East',
     sourceUrl: 'https://www.jreast.co.jp/en/multi/traininformation/hitachi/',
@@ -379,6 +385,7 @@ export const trams: RailContentBasic[] = [
     id: 'jr-nikko-kinugawa',
     yearEstablished: 1992,
     imageUrl: '/images/trams/jr-nikko-kinugawa.jpg',
+    useIllustration: true,
     region: 'Kanto',
     company: 'JR East',
     sourceUrl: 'https://www.jreast.co.jp/en/multi/traininformation/nikko_kinugawa/',
@@ -435,6 +442,7 @@ export const trams: RailContentBasic[] = [
     id: 'sl-yamaguchi',
     yearEstablished: 1974,
     imageUrl: '/images/trams/sl-yamaguchi.jpg',
+    useIllustration: true,
     region: 'Chugoku',
     company: 'SL YAMAGUCHI',
     sourceUrl: 'https://www.c571.jp/render/index.html',
@@ -459,6 +467,7 @@ export const trams: RailContentBasic[] = [
     id: 'west-express-ginga',
     yearEstablished: 2017,
     imageUrl: '/images/trams/west-express-ginga.jpg',
+    useIllustration: true,
     region: 'Chugoku',
     company: 'JR West',
     sourceUrl: 'https://www.jr-odekake.net/railroad/westexginga/',

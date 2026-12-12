@@ -94,6 +94,9 @@ export function getRailContentWithTranslations(id: string, locale: string): Tram
     yearEstablished: basicTram.yearEstablished,
     currentNameSince: basicTram.currentNameSince,
     imageUrl: basicTram.imageUrl,
+    illustration: basicTram.useIllustration
+      ? { src: '/images/trams/rail-illustration.png', notice: messages.tramDetails.illustrationNotice }
+      : undefined,
     route: tramData.route,
     operatingHours: tramData.operatingHours,
     highlights: tramData.highlights,

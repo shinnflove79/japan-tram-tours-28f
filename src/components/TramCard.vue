@@ -5,7 +5,7 @@
     >
       <div class="relative h-64 overflow-hidden bg-gray-200">
         <img
-          :src="photo?.variants.card.src ?? tram.imageUrl"
+          :src="photo?.variants.card.src ?? tram.illustration?.src ?? tram.imageUrl"
           :alt="photo?.alt ?? imageNotice ?? tram.name"
           :width="photo?.variants.card.width"
           :height="photo?.variants.card.height"
@@ -68,7 +68,8 @@ const { t, locale } = useI18n()
 const photo = computed(() => getRailPhoto(props.tram.id, locale.value))
 const isConan = computed(() => props.tram.id === 'detective-conan-train')
 const imageNotice = computed(() =>
-  isConan.value ? t('trams.detectiveConanTrain.imageNotice') : props.tram.tripGuide?.imageNotice,
+  props.tram.illustration?.notice ??
+  (isConan.value ? t('trams.detectiveConanTrain.imageNotice') : props.tram.tripGuide?.imageNotice),
 )
 const dateLabel = computed(() => {
   if (props.tram.currentNameSince) return 'tramDetails.currentNameSince'
