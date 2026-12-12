@@ -303,5 +303,219 @@
         "height": 720
       }
     }
+  },
+  {
+    "id": "hakone-deyama-103",
+    "entryId": "hakone-tozan",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Kuroc622",
+    "licenseName": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "captured": "2019-04-28",
+    "copy": {
+      "en": {
+        "alt": "Red Hakone Tozan Railway train crossing the green Hayakawa Bridge in a wooded valley",
+        "caption": "Historic Hakone Tozan Railway train crossing Hayakawa Bridge (2019)"
+      },
+      "ja": {
+        "alt": "緑の渓谷に架かる早川橋梁を渡る赤い箱根登山電車",
+        "caption": "早川橋梁を渡る箱根登山電車の旧編成（2019年）"
+      },
+      "zh-TW": {
+        "alt": "紅色箱根登山電車穿越林間的綠色早川橋梁",
+        "caption": "穿越早川橋梁的箱根登山電車舊編組（2019 年）"
+      }
+    },
+    "title": "Hakone tozan railway 103 in Deyama bridge.jpg",
+    "author": "Kuroc622",
+    "source": "https://commons.wikimedia.org/wiki/File:Hakone_tozan_railway_103_in_Deyama_bridge.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1290924480",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/hakone-deyama-103-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/hakone-deyama-103-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/hakone-deyama-103-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "nagasaki-meganebashi",
+    "entryId": "nagasaki-streetcar",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Houjyou-Minori",
+    "licenseName": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "captured": "2018-08-12",
+    "copy": {
+      "en": {
+        "alt": "Green and cream Nagasaki tram beside the Meganebashi stop sign",
+        "caption": "Nagasaki tram at Meganebashi stop (2018)"
+      },
+      "ja": {
+        "alt": "めがね橋停留場の標識のそばに停車する緑とクリーム色の長崎の路面電車",
+        "caption": "めがね橋停留場の長崎電気軌道の路面電車（2018年）"
+      },
+      "zh-TW": {
+        "alt": "停在眼鏡橋站牌旁的綠色與米白色長崎路面電車",
+        "caption": "長崎路面電車停靠眼鏡橋站（2018 年）"
+      }
+    },
+    "title": "Meganebashi Bridge tramstop 20180812.jpg",
+    "author": "Houjyou-Minori",
+    "source": "https://commons.wikimedia.org/wiki/File:Meganebashi_Bridge_tramstop_20180812.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1273057342",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/nagasaki-meganebashi-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/nagasaki-meganebashi-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/nagasaki-meganebashi-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "enoden-kamakurakokomae",
+    "entryId": "enoden",
+    "authorUrl": "https://www.flickr.com/photos/58415659@N00/48132382441/",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "copy": {
+      "en": {
+        "alt": "Green Enoden train on the tracks by Kamakurakōkō-mae Station",
+        "caption": "Enoden train by Kamakurakōkō-mae Station"
+      },
+      "ja": {
+        "alt": "鎌倉高校前駅付近の線路を走る緑色の江ノ電",
+        "caption": "鎌倉高校前駅付近を走る江ノ電"
+      },
+      "zh-TW": {
+        "alt": "行駛在鎌倉高校前站附近的綠色江之電列車",
+        "caption": "鎌倉高校前站附近的江之電"
+      }
+    },
+    "title": "Enoden car 2013 of 1990 Kamakurakoko mae station.jpg",
+    "author": "Steve Knight from Halstead, United Kingdom",
+    "source": "https://commons.wikimedia.org/wiki/File:Enoden_car_2013_of_1990_Kamakurakoko_mae_station.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1230494084",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/enoden-kamakurakokomae-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/enoden-kamakurakokomae-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/enoden-kamakurakokomae-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "kushimoto-hashiguiiwa",
+    "entryId": "panda-kuroshio",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:663highland",
+    "licenseName": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "captured": "2018-04-29",
+    "copy": {
+      "en": {
+        "alt": "A line of offshore rock formations at Hashigui-iwa in Kushimoto, Wakayama",
+        "caption": "Hashigui-iwa, coastal scenery in Kushimoto along the Kuroshio route (2018)"
+      },
+      "ja": {
+        "alt": "和歌山県串本町の沖に連なる橋杭岩",
+        "caption": "くろしお沿線の風景、串本の橋杭岩（2018年）"
+      },
+      "zh-TW": {
+        "alt": "和歌山縣串本町海岸旁一列形狀各異的橋杭岩",
+        "caption": "黑潮號沿線風景：串本町橋杭岩（2018 年）"
+      }
+    },
+    "title": "180429 Hashiguiiwa Kushimoto Wakayama pref Japan11bs.jpg",
+    "author": "663highland",
+    "source": "https://commons.wikimedia.org/wiki/File:180429_Hashiguiiwa_Kushimoto_Wakayama_pref_Japan11bs.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/947990749",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/kushimoto-hashiguiiwa-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/kushimoto-hashiguiiwa-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/kushimoto-hashiguiiwa-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "inaho-kinshoji",
+    "entryId": "jr-inaho-shirayuki",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:%E6%8E%AC%E8%8C%B6",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2018-06-17",
+    "copy": {
+      "en": {
+        "alt": "White and yellow Inaho limited express crossing the Taihei River with Mount Kinshōji behind it",
+        "caption": "Inaho No. 5 crossing the Taihei River (2018)"
+      },
+      "ja": {
+        "alt": "金照寺山を背に太平川の橋を渡る白と黄色の特急いなほ",
+        "caption": "太平川を渡る特急いなほ5号（2018年）"
+      },
+      "zh-TW": {
+        "alt": "白黃車身的稻穗號特急越過太平川，後方是金照寺山",
+        "caption": "跨越太平川的稻穗號特急 5 號（2018 年）"
+      }
+    },
+    "title": "Inaho Limited express and Mt.Kinshoji.jpg",
+    "author": "掬茶",
+    "source": "https://commons.wikimedia.org/wiki/File:Inaho_Limited_express_and_Mt.Kinshoji.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1305427542",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/inaho-kinshoji-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/inaho-kinshoji-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/inaho-kinshoji-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
   }
 ]
