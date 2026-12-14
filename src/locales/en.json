@@ -143,17 +143,28 @@
     "hakoneTozanRailway": {
       "name": "Hakone Tozan Railway",
       "location": "Hakone, Kanagawa Prefecture",
-      "description": "An iconic mountain railway featuring scenic views of Mount Fuji and Lake Ashi. The cable car and scenic train offer breathtaking views of the Hakone caldera throughout the year.",
-      "route": "Hakone-Yumoto to Gora",
-      "operatingHours": "8:00 AM - 7:00 PM (seasonal variations)",
-      "history": "The Hakone Tozan Railway was established in 1921 as a scenic mountain railway. It features a unique switchback railway system and cable car designed to navigate steep mountain terrain.",
+      "description": "The mountain section between Hakone-Yumoto and Gora opened in 1919. Change at Hakone-Yumoto for Gora and at Gora for the separate cable car toward Sounzan.",
+      "route": "Hakone-Yumoto ↔ Gora on the mountain railway. Transfer at Gora for the cable car to Sounzan.",
+      "operatingHours": "Check the official station timetable for your travel day.",
+      "history": "The mountain section between Hakone-Yumoto and Gora opened in 1919. Change at Hakone-Yumoto for Gora and at Gora for the separate cable car toward Sounzan.",
       "highlights": [
         "Views of Mount Fuji on clear days",
         "Lake Ashi aerial ropeway",
         "Steaming sulfur vents",
         "Alpine scenery",
         "Traditional cable car experience"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "The mountain section between Hakone-Yumoto and Gora opened in 1919. Change at Hakone-Yumoto for Gora and at Gora for the separate cable car toward Sounzan.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "For the mountain train, check ordinary rail fares and available passes on Hakone Navi. Odakyu Romancecar limited express tickets are separate from the mountain train fare.",
+        "bookingLabel": "Official Hakone tickets and passes",
+        "bookingUrl": "https://www.hakonenavi.jp/transportation/ticket/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.hakonenavi.jp/transportation/station/hakone-yumoto/?status=timetable",
+        "sourceUrl": "https://www.hakonenavi.jp/hakone-tozan/",
+        "imageNotice": ""
+      }
     },
     "arashiyamaTram": {
       "name": "Randen: Kyoto Arashiyama Tram",
@@ -205,8 +216,8 @@
       "name": "Nagasaki Streetcar",
       "location": "Nagasaki City, Nagasaki Prefecture",
       "description": "Explore Nagasaki by streetcar. Nagasaki Electric Tramway was founded in 1914 and began running streetcars in 1915.",
-      "route": "Multiple lines covering the city",
-      "operatingHours": "6:00 AM - 11:00 PM",
+      "route": "Check the line and destination for stops including Nagasaki Station, Peace Park, Atomic Bomb Museum and Shinchi Chinatown.",
+      "operatingHours": "Check the operator’s timetable for your stop and direction.",
       "history": "Nagasaki Electric Tramway was founded on August 2, 1914. Streetcar service began on November 16, 1915.",
       "highlights": [
         "Historic streetcar design",
@@ -217,20 +228,22 @@
       ],
       "tripGuide": {
         "intro": "Nagasaki Electric Tramway was founded on August 2, 1914. Streetcar service began on November 16, 1915.",
-        "bookingLabel": "Nagasaki Electric Tramway website",
-        "bookingUrl": "https://www.naga-den.com/",
-        "scheduleLabel": "Official routes and timetables",
+        "bookingLabel": "Official streetcar boarding guide",
+        "bookingUrl": "https://www.naga-den.com/pages/816/",
+        "scheduleLabel": "Official timetable or operating dates",
         "scheduleUrl": "https://www.naga-den.com/pages/9/",
         "sourceUrl": "https://www.naga-den.com/relays/download/24/143/23/?file=%2Ffiles%2Flibs%2F671%2F202106251253344078.pdf#page=2",
-        "imageNotice": ""
+        "imageNotice": "",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Ordinary trams do not require a reservation. Check the service and destination, normally board at the rear, and pay or tap out at the front on exit. Follow the operator’s IC-card instructions."
       }
     },
     "hiroshimaElectric": {
       "name": "Hiroshima Electric Railway",
       "location": "Hiroshima City, Hiroshima Prefecture",
-      "description": "A comprehensive tram network connecting the Peace Memorial Park, local neighborhoods, and historic sites throughout modern Hiroshima.",
-      "route": "Multiple lines across the city",
-      "operatingHours": "6:00 AM - 11:30 PM",
+      "description": "Hiroden runs city tram services, including the loop, and services toward Hiroden-miyajima-guchi via the Miyajima Line.",
+      "route": "Check the current city tram map, including the loop. For the Miyajima Line take a service toward Hiroden-miyajima-guchi.",
+      "operatingHours": "Use the current Hiroden route map and timetable.",
       "history": "The Hiroshima Electric Railway has been serving the city since 1912, continuing its mission to connect communities and preserve the city's transportation heritage.",
       "highlights": [
         "Peace Memorial Park",
@@ -238,7 +251,18 @@
         "Historic neighborhoods",
         "Modern city connections",
         "Cultural landmarks"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Hiroden runs city tram services, including the loop, and services toward Hiroden-miyajima-guchi via the Miyajima Line.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Ordinary trams do not require a reservation. Check the route number and destination before boarding. If your trip needs a change, use Hiroden’s transfer instructions for the chosen route and payment method.",
+        "bookingLabel": "Official Hiroden boarding instructions",
+        "bookingUrl": "https://www.hiroden.co.jp/train/use/index.html",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.hiroden.co.jp/train/route-guide/route-all.html",
+        "sourceUrl": "https://www.hiroden.co.jp/train/route-guide/route-all.html",
+        "imageNotice": ""
+      }
     },
     "matsumotoTram": {
       "name": "Alpico Kamikochi Line",
@@ -345,16 +369,27 @@
     },
     "enoden": {
       "name": "Enoshima Electric Railway",
-      "location": "Enoshima to Kamakura",
-      "description": "A scenic coastal tram line famous for ocean views and access to historic temples.",
-      "route": "Enoshima – Kamakura",
-      "operatingHours": "5:00 AM - 11:00 PM",
+      "location": "Fujisawa ↔ Kamakura",
+      "description": "Enoden connects Fujisawa and Kamakura. Enoshima is an intermediate station.",
+      "route": "Fujisawa ↔ Kamakura via Enoshima.",
+      "operatingHours": "Look up your boarding station and direction.",
       "history": "Operating since 1902, Enoden has been a beloved symbol of the Shonan coast.",
       "highlights": [
         "Coastal scenery",
         "Historic temple access",
         "Colorful retro cars"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Enoden connects Fujisawa and Kamakura. Enoshima is an intermediate station.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "An ordinary train fare applies and regular trains do not require a seat reservation. Check the official fare and any day-pass conditions before you travel.",
+        "bookingLabel": "Official Enoden fares",
+        "bookingUrl": "https://www.enoden.co.jp/train/fare/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.enoden.co.jp/train/time-table/",
+        "sourceUrl": "https://www.enoden.co.jp/",
+        "imageNotice": ""
+      }
     },
     "eizanRail": {
       "name": "Eizan Electric Railway",
@@ -454,10 +489,10 @@
     "hakodateTram": {
       "name": "Hakodate Tram",
       "location": "Hakodate, Hokkaido",
-      "description": "A charming city tram system winding through historic Hakodate.",
+      "description": "Hakodate’s electric streetcar opened on June 29, 1913, following the earlier horse tramway.",
       "route": "Various city streets",
       "operatingHours": "6:00 AM - 11:00 PM",
-      "history": "Operating since 1910, it's one of Hokkaido's oldest urban trams.",
+      "history": "Hakodate’s electric streetcar opened on June 29, 1913, following the earlier horse tramway.",
       "highlights": [
         "Historic district",
         "Night view cars",
@@ -467,10 +502,10 @@
     "sapporoStreetcar": {
       "name": "Sapporo Streetcar",
       "location": "Sapporo, Hokkaido",
-      "description": "A modern streetcar loop running through central Sapporo.",
+      "description": "Sapporo’s horse tramway began in 1909. Electric streetcar operation started in 1918.",
       "route": "Circular city loop",
       "operatingHours": "5:30 AM - 12:00 AM",
-      "history": "Opened in 1909 and later modernized to a low-floor network.",
+      "history": "Sapporo’s horse tramway began in 1909. Electric streetcar operation started in 1918.",
       "highlights": [
         "City landmarks",
         "Snow festival service",
@@ -480,28 +515,50 @@
     "kagoshimaTram": {
       "name": "Kagoshima City Tram",
       "location": "Kagoshima, Kyushu",
-      "description": "A resilient tram network surviving through wars and volcanic eruptions.",
-      "route": "Five lines across the city",
-      "operatingHours": "5:30 AM - 11:30 PM",
+      "description": "Kagoshima’s city tram has two regular services. Service 1 runs from Kagoshima-Ekimae to Taniyama. Service 2 runs to Korimoto via Kagoshima-Chuo-Ekimae.",
+      "route": "Service 1: Kagoshima-Ekimae ↔ Taniyama. Service 2: Kagoshima-Ekimae ↔ Korimoto via Kagoshima-Chuo-Ekimae.",
+      "operatingHours": "Use the official timetable to check the direction and stop.",
       "history": "Operating since 1912 and famed for its durability.",
       "highlights": [
         "Sakurajima views",
         "Historic cars",
         "City heart"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Kagoshima’s city tram has two regular services. Service 1 runs from Kagoshima-Ekimae to Taniyama. Service 2 runs to Korimoto via Kagoshima-Chuo-Ekimae.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Regular city trams do not require a reservation. Check the current fare and payment options on the transport bureau site.",
+        "bookingLabel": "Official tram fares and payment",
+        "bookingUrl": "https://www.kotsu-city-kagoshima.jp/kensaku/service/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.kotsu-city-kagoshima.jp/wp/timesearch/rosen_list.php?syubetuId=1",
+        "sourceUrl": "https://www.kotsu-city-kagoshima.jp/wp/timesearch/rosen_list.php?syubetuId=1",
+        "imageNotice": ""
+      }
     },
     "okayamaTram": {
       "name": "Okayama Electric Tramway",
       "location": "Okayama, Chugoku",
-      "description": "Known locally as 'Okaden', it serves as the backbone of Okayama city transport.",
-      "route": "Multiple urban lines",
-      "operatingHours": "5:00 AM - 12:00 AM",
-      "history": "Started in 1928 and still uses some classic vehicles.",
+      "description": "Okayama Electric Tramway was founded in 1910 and began running trams on May 5, 1912. The Higashiyama and Seikibashi routes run from Okayama-Ekimae.",
+      "route": "Okayama-Ekimae ↔ Higashiyama or Seikibashi. Check your car’s destination.",
+      "operatingHours": "Check the operator’s map and timetable.",
+      "history": "Okayama Electric Tramway was founded in 1910 and began running trams on May 5, 1912. The Higashiyama and Seikibashi routes run from Okayama-Ekimae.",
       "highlights": [
         "Castle views",
         "Classic trams",
         "Downtown access"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Okayama Electric Tramway was founded in 1910 and began running trams on May 5, 1912. The Higashiyama and Seikibashi routes run from Okayama-Ekimae.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Regular streetcars do not require a reservation. Check the destination sign and whether your journey qualifies for the operator’s transfer fare.",
+        "bookingLabel": "Official boarding and payment instructions",
+        "bookingUrl": "https://okayama-kido.co.jp/tram/how-to-use/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://okayama-kido.co.jp/tram/route-map/",
+        "sourceUrl": "https://okayama-kido.co.jp/tram/route-map/",
+        "imageNotice": ""
+      }
     },
     "todenArakawa": {
       "name": "Toden Arakawa Line",
@@ -519,15 +576,26 @@
     "kumamotoTram": {
       "name": "Kumamoto City Tram",
       "location": "Kumamoto, Kyushu",
-      "description": "A historic network serving Kumamoto with five lines and nostalgic cars.",
-      "route": "Citywide routes",
-      "operatingHours": "5:00 AM - 11:00 PM",
-      "history": "Opened in 1912 and known for its resilience through earthquakes.",
+      "description": "Kumamoto’s streetcar opened on August 1, 1924. The A service connects Tasakibashi and Kengunmachi via Kumamoto Station. The B service connects Kami-Kumamoto and Kengunmachi.",
+      "route": "A: Tasakibashi ↔ Kengunmachi via Kumamoto Station. B: Kami-Kumamoto ↔ Kengunmachi. Change at Karashimacho between the western branches.",
+      "operatingHours": "Check the official map and timetable for A and B services.",
+      "history": "Kumamoto’s streetcar opened on August 1, 1924. The A service connects Tasakibashi and Kengunmachi via Kumamoto Station. The B service connects Kami-Kumamoto and Kengunmachi.",
       "highlights": [
         "Castle city",
         "Historic vehicles",
         "Resilience"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Kumamoto’s streetcar opened on August 1, 1924. The A service connects Tasakibashi and Kengunmachi via Kumamoto Station. The B service connects Kami-Kumamoto and Kengunmachi.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "No reservation is needed for regular trams. For a trip between Kami-Kumamoto and Tasakibashi, change at Karashimacho. Check the operator’s boarding and transfer instructions before paying.",
+        "bookingLabel": "Official boarding and transfer instructions",
+        "bookingUrl": "https://www.kotsu-kumamoto.jp/14ga030111/one_html3/pub/Default.aspx?c_id=64",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.kotsu-kumamoto.jp/",
+        "sourceUrl": "https://www.city.kumamoto.jp/kiji00345462/index.html",
+        "imageNotice": ""
+      }
     },
     "toyohashiTram": {
       "name": "Toyohashi Tram",
@@ -697,7 +765,18 @@
         "Alpine peaks",
         "Snow walls",
         "Multiple transport types"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "The Alpine Route uses several modes of transport. Check the latest season notice before planning a through trip.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Use the official WEB Ticket guide to select a product and direction. For timed tickets, follow the boarding time on your ticket and the transfer instructions for each leg. Group booking is handled separately.",
+        "bookingLabel": "Official WEB Ticket guide",
+        "bookingUrl": "https://www.alpen-route.com/information/web_ticket.html",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.alpen-route.com/_wp/information/154483",
+        "sourceUrl": "https://www.alpen-route.com/en/",
+        "imageNotice": ""
+      }
     },
     "asoRailway": {
       "name": "Minamiaso Railway Takamori Line",
@@ -827,15 +906,26 @@
     "kochiTram": {
       "name": "Kochi Tram (Tosaden)",
       "location": "Kochi, Shikoku",
-      "description": "One of Japan's oldest electric tram networks, featuring charming vintage cars.",
-      "route": "Multiple city lines",
-      "operatingHours": "5:30 AM - 11:30 PM",
+      "description": "Tosaden Traffic runs east–west services toward Gomen and Ino and a north–south route between Kochi Station and Sambashi.",
+      "route": "East–west: Gomen and Ino directions. North–south: Kochi Station and Sambashi direction. Check signposted transfer stops.",
+      "operatingHours": "Use the official map and stop timetables for your direction.",
       "history": "Operating since 1904, it has witnessed over a century of Kochi's development.",
       "highlights": [
         "Historic vehicles",
         "Castle proximity",
         "Local character"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Tosaden Traffic runs east–west services toward Gomen and Ino and a north–south route between Kochi Station and Sambashi.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Ordinary streetcars do not require a reservation. For transfers between the two corridors, check Tosaden’s transfer-ticket rules and the applicable stop before changing cars.",
+        "bookingLabel": "Official boarding and transfer instructions",
+        "bookingUrl": "https://www.tosaden.co.jp/train/annai.php",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.tosaden.co.jp/train/rosen/",
+        "sourceUrl": "https://www.tosaden.co.jp/train/pdf/routemap.pdf",
+        "imageNotice": ""
+      }
     },
     "tokushimaTransportGuide": {
       "name": "Tokushima Transport Guide: JR, City Buses and Ferry Terminals",
@@ -904,15 +994,26 @@
     "jrHitachiTokiwa": {
       "name": "HITACHI & TOKIWA",
       "location": "Tokyo ⇔ Mito, Sendai",
-      "description": "High-speed limited express trains connecting Tokyo with destinations in Ibaraki and Tohoku.",
-      "route": "Multiple routes to eastern regions",
-      "operatingHours": "Regular daytime and evening service",
+      "description": "HITACHI and TOKIWA are JR East limited expresses on the Joban corridor. Check each train’s destination: some HITACHI services continue to Sendai.",
+      "route": "Shinagawa / Tokyo / Ueno ↔ Mito and onward along the Joban corridor. Only selected HITACHI trains reach Sendai.",
+      "operatingHours": "Check your train’s stops and destination in the JR East timetable.",
       "history": "Modern comfortable trains representing JR East's state-of-the-art service.",
       "highlights": [
         "High-speed comfort",
         "Business travel",
         "Regional connectivity"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "HITACHI and TOKIWA are JR East limited expresses on the Joban corridor. Check each train’s destination: some HITACHI services continue to Sendai.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Pay the base fare and buy the applicable limited express ticket. Ordinary cars use reserved seating. A seat-unspecified limited express ticket does not assign a seat. If you use a vacant ordinary seat, give it up to its reservation holder.",
+        "bookingLabel": "JR East limited express tickets and reservations",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/guide/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://timetables.jreast.co.jp/en/",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/traininformation/hitachi/",
+        "imageNotice": ""
+      }
     },
     "jrAzusaKaijiFuji": {
       "name": "Azusa, Kaiji & Fuji",
@@ -931,14 +1032,25 @@
       "name": "Nikko & Kinugawa",
       "location": "Shinjuku ⇔ Tōbu-Nikkō, Kinugawa Onsen",
       "description": "Scenic trains to Nikko's temples and mountain onsen (hot springs).",
-      "route": "Northern scenic routes",
-      "operatingHours": "Daily service with seasonal variations",
-      "history": "Popular trains for visiting UNESCO World Heritage sites.",
+      "route": "Shinjuku ↔ Tobu-Nikko or Kinugawa Onsen, depending on the service.",
+      "operatingHours": "Check the current timetable for your destination and boarding station.",
+      "history": "JR East and Tobu introduced their direct limited express services in 2006. Check whether your train serves Tobu-Nikko or Kinugawa Onsen.",
       "highlights": [
         "Temple access",
         "Mountain scenery",
         "Onsen resorts"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "JR East and Tobu introduced their direct limited express services in 2006. Check whether your train serves Tobu-Nikko or Kinugawa Onsen.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "These JR–Tobu through services use reserved seating. Get the base fare for the journey and the reserved limited express ticket covering the through service. Check the conditions separately if using a rail pass.",
+        "bookingLabel": "JR East limited express ticket guidance",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://timetables.jreast.co.jp/en/",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/traininformation/nikko_kinugawa/",
+        "imageNotice": ""
+      }
     },
     "jrOdoriko": {
       "name": "Odoriko",
@@ -1055,13 +1167,24 @@
       "location": "Torokko Saga ↔ Torokko Kameoka, Kyoto",
       "description": "Ride Kyoto’s Sagano Romantic Train from Torokko Saga to Torokko Kameoka through the Hozu River gorge. The sightseeing railway opened in 1991.",
       "route": "Torokko Saga ↔ Torokko Arashiyama ↔ Torokko Hozukyo ↔ Torokko Kameoka. These are the sightseeing railway’s own stations.",
-      "operatingHours": "Check the Sagano Scenic Railway’s timetable and operating calendar for your travel date.",
+      "operatingHours": "Check the official timetable and operating calendar for your travel date.",
       "history": "The Sagano Scenic Railway began passenger service on April 27, 1991.",
       "highlights": [
         "Hozu River gorge",
         "Sightseeing railway",
         "Seasonal scenery"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "The Sagano Romantic Train uses assigned seats.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Buy the sightseeing train’s own ticket. Booking ahead is recommended. Same-day tickets are limited; if reserved seats sell out, a limited number of standing tickets may be sold at stations other than Torokko Hozukyo.",
+        "bookingLabel": "Official tickets and purchase instructions",
+        "bookingUrl": "https://www.sagano-kanko.co.jp/ticket/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.sagano-kanko.co.jp/train-info/",
+        "sourceUrl": "https://www.sagano-kanko.co.jp/faq/faq_category/reservation/",
+        "imageNotice": ""
+      }
     },
     "pandaKuroshio": {
       "name": "Panda Kuroshio",
@@ -1080,14 +1203,25 @@
       "name": "SL Yamaguchi (Steam Locomotive)",
       "location": "Shin-Yamaguchi to Tsuwano",
       "description": "A nostalgic steam train journey through rural Yamaguchi.",
-      "route": "Mountain scenic route",
-      "operatingHours": "Seasonal weekend service",
-      "history": "Historic steam locomotive service operating since 1974.",
+      "route": "Shin-Yamaguchi ↔ Tsuwano via the Yamaguchi Line, with selected stops including Yuda Onsen and Yamaguchi.",
+      "operatingHours": "Check the official timetable and operating notices for your day.",
+      "history": "The sightseeing steam service returned to the Yamaguchi Line in 1979. SL Yamaguchi runs between Shin-Yamaguchi and Tsuwano on announced dates.",
       "highlights": [
         "Steam locomotive",
         "Rural scenery",
         "Nostalgic experience"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "The sightseeing steam service returned to the Yamaguchi Line in 1979. SL Yamaguchi runs between Shin-Yamaguchi and Tsuwano on announced dates.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Buy a base-fare ticket and the designated seat ticket for the train. Green Car seats have their own charge. Check the calendar for operating dates and any locomotive or service changes.",
+        "bookingLabel": "Official fares, seats and ticket instructions",
+        "bookingUrl": "https://www.c571.jp/schedule/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.c571.jp/schedule/",
+        "sourceUrl": "https://www.c571.jp/schedule/",
+        "imageNotice": ""
+      }
     },
     "detectiveConanTrain": {
       "name": "Detective Conan Train",
@@ -1117,7 +1251,7 @@
       "description": "Kitaro-themed trains run on JR West’s Sakai Line between Yonago and Sakaiminato in Tottori. Check the timetable for your travel date.",
       "route": "JR Sakai Line: Yonago ↔ Sakaiminato via Yonago Airport. Kitaro is a themed train design on this line.",
       "operatingHours": "Use JR West’s Sakai Line timetable for your day of travel. The timetable alone does not guarantee a particular themed train.",
-      "history": "Themed train celebrating local Yokai folklore.",
+      "history": "JR West has operated Kitaro-themed trains on the Sakai Line since 1993.",
       "highlights": [
         "Yokai theme",
         "Cultural heritage",
@@ -1130,7 +1264,7 @@
       "description": "JR West’s WEST EXPRESS GINGA runs on routes announced for each travel period. Check the official dates, boarding stations and destination.",
       "route": "Routes vary by travel period. JR West lists Kyoto ↔ Shimonoseki for the Sanyo service from October 2026 through March 2027.",
       "operatingHours": "Check JR West’s latest route announcement and operating calendar before planning your trip.",
-      "history": "Modern luxury sleeper train launched in 2017.",
+      "history": "WEST EXPRESS GINGA began running on September 11, 2020.",
       "highlights": [
         "Routes vary by travel period",
         "Check boarding stations on the official site"
@@ -1142,38 +1276,71 @@
       "description": "Explore western Japan on JR West’s TWILIGHT EXPRESS MIZUKAZE. Sanyo, Sanin and round-trip itineraries vary by travel period.",
       "route": "JR West offers Sanyo, Sanin and round-trip rail journeys in western Japan. Boarding and arrival stations depend on the itinerary.",
       "operatingHours": "Check the official travel plans and application dates for the current series of departures.",
-      "history": "Modern successor to classic Twilight Express, launched 2021.",
+      "history": "JR West first ran MIZUKAZE on June 17, 2017.",
       "highlights": [
         "Sanyo and Sanin itineraries",
         "Overnight rail journeys",
         "Advance application for travel packages"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "JR West first ran MIZUKAZE on June 17, 2017.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Apply for a travel package on the official site. Boarding stations, dates, room options and prices depend on the package. Check whether applications are open for your departure.",
+        "bookingLabel": "Official travel package applications",
+        "bookingUrl": "https://www.twilightexpress-mizukaze.jp/application/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.twilightexpress-mizukaze.jp/en/",
+        "sourceUrl": "https://www.westjr.co.jp/press/article/2017/06/page_10623.html",
+        "imageNotice": ""
+      }
     },
     "helloKittyHaruka": {
       "name": "Hello Kitty HARUKA",
       "location": "Kansai Airport ⇔ Kyoto",
-      "description": "A cute Hello Kitty-themed express train connecting airport to Kyoto.",
-      "route": "Airport express",
-      "operatingHours": "Regular daily service",
-      "history": "Kawaii-themed train launched in 2008.",
+      "description": "The first Hello Kitty-wrapped HARUKA entered service on January 29, 2019. Only some Kansai-airport limited express HARUKA trainsets carry this design.",
+      "route": "Kansai-airport ↔ Kyoto on the HARUKA service. Check the stops and final station for your train.",
+      "operatingHours": "See JR West for service updates. The Hello Kitty wraps are due to be phased out by around summer 2027, subject to operator updates.",
+      "history": "The first Hello Kitty-wrapped HARUKA entered service on January 29, 2019. Only some Kansai-airport limited express HARUKA trainsets carry this design.",
       "highlights": [
         "Character design",
         "Airport access",
         "Cute experience"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "The first Hello Kitty-wrapped HARUKA entered service on January 29, 2019. Only some Kansai-airport limited express HARUKA trainsets carry this design.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Buy the base fare and a HARUKA limited express ticket, or find an eligible official package that covers both. Check reserved and non-reserved options before purchase. A ticket does not guarantee a Hello Kitty trainset.",
+        "bookingLabel": "JR West airport rail and ticket guide",
+        "bookingUrl": "https://www.westjr.co.jp/global/en/travel/shopping/access/train.html",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://global.trafficinfo.westjr.co.jp/en/express/",
+        "sourceUrl": "https://www.westjr.co.jp/press/article/2019/01/page_13666.html",
+        "imageNotice": ""
+      }
     },
     "berumontaTrain": {
       "name": "Belles montagnes et mer",
       "location": "Toyama (North Alpine Region)",
-      "description": "A scenic luxury train showcasing Toyama's mountains and coastal views.",
-      "route": "Regional scenic route",
-      "operatingHours": "Seasonal limited service",
+      "description": "Berumonta is a JR West sightseeing rapid train on the Johana and Himi lines. The route depends on the operating date.",
+      "route": "Johana Line: Takaoka / Shin-Takaoka ↔ Johana. Himi Line services run toward Himi via Takaoka on their published dates.",
+      "operatingHours": "Use JR West’s calendar to check the route and stops for your date.",
       "history": "French-named luxury train launched in 2015.",
       "highlights": [
         "Luxury experience",
         "Mountain scenery",
         "Coastal views"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Berumonta is a JR West sightseeing rapid train on the Johana and Himi lines. The route depends on the operating date.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "All seats are reserved. Buy a base-fare ticket and a reserved-seat ticket through JR West’s e5489 or a JR ticket office. Food orders are separate from seat reservations.",
+        "bookingLabel": "Official Berumonta reservations",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/reservation/",
+        "scheduleLabel": "Official timetable or operating dates",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
+        "imageNotice": ""
+      }
     }
   }
 }

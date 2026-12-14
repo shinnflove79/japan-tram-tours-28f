@@ -158,11 +158,11 @@ export const getTramBookingUrl = (id: string, sourceUrl?: string): string | unde
 export const trams: RailContentBasic[] = [
   {
     id: 'hakone-tozan',
-    yearEstablished: 1921,
+    yearEstablished: 1919,
     imageUrl: '/images/trams/hakone-tozan.jpg',
     region: 'Kanto',
-    company: 'Hakone Tozan Railway',
-    sourceUrl: 'https://www.hakone-tozan.co.jp/',
+    company: 'Odakyu Hakone',
+    sourceUrl: 'https://www.hakonenavi.jp/hakone-tozan/',
   },
   {
     id: 'arashiyama-tram',
@@ -180,6 +180,7 @@ export const trams: RailContentBasic[] = [
     region: 'Kyushu',
     company: 'Nagasaki Electric Tramway',
     sourceUrl: 'https://www.naga-den.com/',
+    bookingType: 'not_required',
   },
   {
     id: 'hiroshima-electric',
@@ -188,7 +189,8 @@ export const trams: RailContentBasic[] = [
     useIllustration: true,
     region: 'Chugoku',
     company: 'Hiroshima Electric Railway',
-    sourceUrl: 'https://www.hiroden.co.jp/',
+    sourceUrl: 'https://www.hiroden.co.jp/train/route-guide/route-all.html',
+    bookingType: 'not_required',
   },
   {
     id: 'matsumoto-tram',
@@ -213,6 +215,7 @@ export const trams: RailContentBasic[] = [
     region: 'Kanto',
     company: 'Enoshima Electric Railway',
     sourceUrl: 'https://www.enoden.co.jp/',
+    bookingType: 'not_required',
   },
   {
     id: 'eizan-rail',
@@ -252,7 +255,7 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'hakodate-tram',
-    yearEstablished: 1910,
+    yearEstablished: 1913,
     imageUrl: '/images/trams/hakodate-tram.jpg',
     useIllustration: true,
     region: 'Hokkaido',
@@ -261,7 +264,7 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'sapporo-streetcar',
-    yearEstablished: 1909,
+    yearEstablished: 1918,
     imageUrl: '/images/trams/sapporo-streetcar.jpg',
     useIllustration: true,
     region: 'Hokkaido',
@@ -275,16 +278,18 @@ export const trams: RailContentBasic[] = [
     useIllustration: true,
     region: 'Kyushu',
     company: 'Kagoshima City Transportation Bureau',
-    sourceUrl: 'https://www.city.kagoshima.lg.jp/',
+    sourceUrl: 'https://www.kotsu-city-kagoshima.jp/wp/timesearch/rosen_list.php?syubetuId=1',
+    bookingType: 'not_required',
   },
   {
     id: 'okayama-tram',
-    yearEstablished: 1928,
+    yearEstablished: 1912,
     imageUrl: '/images/trams/okayama-tram.jpg',
     useIllustration: true,
     region: 'Chugoku',
     company: 'Okayama Electric Tramway',
-    sourceUrl: 'https://www.okayama-kido.co.jp/',
+    sourceUrl: 'https://okayama-kido.co.jp/tram/route-map/',
+    bookingType: 'not_required',
   },
   {
     id: 'toden-arakawa',
@@ -297,12 +302,13 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'kumamoto-tram',
-    yearEstablished: 1912,
+    yearEstablished: 1924,
     imageUrl: '/images/trams/kumamoto-tram.jpg',
     useIllustration: true,
     region: 'Kyushu',
     company: 'Kumamoto City Transportation Bureau',
-    sourceUrl: 'https://www.city.kumamoto.jp/common/UploadFileDsp.aspx?c_id=5&id=14495',
+    sourceUrl: 'https://www.kotsu-kumamoto.jp/',
+    bookingType: 'not_required',
   },
   {
     id: 'toyohashi-tram',
@@ -340,6 +346,7 @@ export const trams: RailContentBasic[] = [
     region: 'Hokuriku',
     company: 'Tateyama Kurobe Alpine Route',
     sourceUrl: 'https://www.alpen-route.com/en/',
+    bookingType: 'local_operator',
   },
   {
     id: 'aso-railway',
@@ -363,8 +370,9 @@ export const trams: RailContentBasic[] = [
     imageUrl: '/images/trams/kochi-tram.jpg',
     useIllustration: true,
     region: 'Shikoku',
-    company: 'Tosaden (Kochi Transportation)',
-    sourceUrl: 'https://www.tosaden.com/',
+    company: 'Tosaden Traffic',
+    sourceUrl: 'https://www.tosaden.co.jp/train/rosen/',
+    bookingType: 'not_required',
   },
   {
     id: 'tokushima-tram',
@@ -380,6 +388,7 @@ export const trams: RailContentBasic[] = [
     region: 'Kanto',
     company: 'JR East',
     sourceUrl: 'https://www.jreast.co.jp/en/multi/traininformation/hitachi/',
+    bookingType: 'jr_site',
   },
   {
     id: 'jr-azusa-kaiji-fuji',
@@ -392,12 +401,13 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'jr-nikko-kinugawa',
-    yearEstablished: 1992,
+    yearEstablished: 2006,
     imageUrl: '/images/trams/jr-nikko-kinugawa.jpg',
     useIllustration: true,
     region: 'Kanto',
     company: 'JR East',
     sourceUrl: 'https://www.jreast.co.jp/en/multi/traininformation/nikko_kinugawa/',
+    bookingType: 'jr_site',
   },
   {
     id: 'jr-odoriko',
@@ -441,6 +451,7 @@ export const trams: RailContentBasic[] = [
     company: 'Sagano Scenic Railway',
     bookingUrl: 'https://www.sagano-kanko.co.jp/ticket/',
     sourceUrl: 'https://www.sagano-kanko.co.jp/en/',
+    bookingType: 'local_operator',
   },
   {
     id: 'panda-kuroshio',
@@ -452,12 +463,13 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'sl-yamaguchi',
-    yearEstablished: 1974,
+    yearEstablished: 1979,
     imageUrl: '/images/trams/sl-yamaguchi.jpg',
     useIllustration: true,
     region: 'Chugoku',
     company: 'SL YAMAGUCHI',
     sourceUrl: 'https://www.c571.jp/render/index.html',
+    bookingType: 'jr_site',
   },
   {
     id: 'detective-conan-train',
@@ -469,7 +481,7 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'kitaro-train',
-    yearEstablished: 2008,
+    yearEstablished: 1993,
     imageUrl: '/images/trams/kitaro-train.jpg',
     useIllustration: true,
     region: 'Chugoku',
@@ -478,7 +490,7 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'west-express-ginga',
-    yearEstablished: 2017,
+    yearEstablished: 2020,
     imageUrl: '/images/trams/west-express-ginga.jpg',
     useIllustration: true,
     region: 'Chugoku',
@@ -487,21 +499,23 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'twilight-express-mizukaze',
-    yearEstablished: 2021,
+    yearEstablished: 2017,
     imageUrl: '/images/trams/twilight-express-mizukaze.jpg',
     useIllustration: true,
     region: 'Chugoku',
     company: 'JR West',
     sourceUrl: 'https://www.twilightexpress-mizukaze.jp/en/',
+    bookingType: 'travel_agency',
   },
   {
     id: 'hello-kitty-haruka',
-    yearEstablished: 2008,
+    yearEstablished: 2019,
     imageUrl: '/images/trams/hello-kitty-haruka.jpg',
     useIllustration: true,
     region: 'Kansai',
     company: 'JR West',
-    sourceUrl: 'https://www.jr-hellokittyharuka.jp/',
+    sourceUrl: 'https://www.westjr.co.jp/global/en/travel/shopping/access/train.html',
+    bookingType: 'jr_site',
   },
   {
     id: 'berumonta-train',
@@ -511,6 +525,7 @@ export const trams: RailContentBasic[] = [
     region: 'Hokuriku',
     company: 'JR West',
     sourceUrl: 'https://www.westjr.co.jp/global/tc/train/berumonta/',
+    bookingType: 'jr_site',
   },
 ]
 

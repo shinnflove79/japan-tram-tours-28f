@@ -143,17 +143,28 @@
     "hakoneTozanRailway": {
       "name": "箱根登山鐵道",
       "location": "箱根，神奈川縣",
-      "description": "一條標誌性的山區鐵路，提供富士山和蘆之湖的景色。纜車和景觀列車全年提供箱根火山口的壯麗景色。",
-      "route": "箱根湯本到強羅",
-      "operatingHours": "上午8:00 - 下午7:00（季節性變化）",
-      "history": "箱根登山鐵道成立於1921年，是一條景觀山區鐵路。它具有獨特的折返鐵路系統和纜車，設計用於在陡峭的山地上行駛。",
+      "description": "箱根湯本至強羅的登山路段於 1919 年開通。前往強羅須在箱根湯本轉乘，往早雲山則在強羅轉乘另一條登山纜車。",
+      "route": "箱根登山電車：箱根湯本至強羅；往早雲山須在強羅轉搭登山纜車。",
+      "operatingHours": "請查閱乘車日的官方車站時刻表。",
+      "history": "箱根湯本至強羅的登山路段於 1919 年開通。前往強羅須在箱根湯本轉乘，往早雲山則在強羅轉乘另一條登山纜車。",
       "highlights": [
         "晴天時富士山的景色",
         "蘆之湖空中纜車",
         "冒著蒸汽的硫磺噴口",
         "高山風景",
         "傳統纜車體驗"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "箱根湯本至強羅的登山路段於 1919 年開通。前往強羅須在箱根湯本轉乘，往早雲山則在強羅轉乘另一條登山纜車。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "請至箱根 Navi 查詢登山電車普通運費及適用周遊券。小田急浪漫特快的特急券與登山電車車資分開。",
+        "bookingLabel": "箱根官方車票與周遊券",
+        "bookingUrl": "https://www.hakonenavi.jp/transportation/ticket/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.hakonenavi.jp/transportation/station/hakone-yumoto/?status=timetable",
+        "sourceUrl": "https://www.hakonenavi.jp/hakone-tozan/",
+        "imageNotice": ""
+      }
     },
     "arashiyamaTram": {
       "name": "京都嵐電（京福電車）",
@@ -205,8 +216,8 @@
       "name": "長崎路面電車",
       "location": "長崎市，長崎縣",
       "description": "搭乘路面電車探索長崎。長崎電氣軌道於 1914 年創立，並於 1915 年開始經營路面電車。",
-      "route": "多條線路覆蓋全市",
-      "operatingHours": "上午6:00 - 晚上11:00",
+      "route": "前往長崎站前、平和公園、原爆資料館及新地中華街等電停，請核對行車系統與目的地。",
+      "operatingHours": "請依上車站及行車方向查閱官方時刻表。",
       "history": "長崎電氣軌道於 1914 年 8 月 2 日創立，路面電車於 1915 年 11 月 16 日開始營業。",
       "highlights": [
         "歷史悠久的有軌電車設計",
@@ -217,20 +228,22 @@
       ],
       "tripGuide": {
         "intro": "長崎電氣軌道於 1914 年 8 月 2 日創立，路面電車於 1915 年 11 月 16 日開始營業。",
-        "bookingLabel": "長崎電氣軌道官網",
-        "bookingUrl": "https://www.naga-den.com/",
-        "scheduleLabel": "官方路線與時刻表",
+        "bookingLabel": "官方路面電車乘車說明（英文）",
+        "bookingUrl": "https://www.naga-den.com/pages/816/",
+        "scheduleLabel": "官方時刻及行駛日期",
         "scheduleUrl": "https://www.naga-den.com/pages/9/",
         "sourceUrl": "https://www.naga-den.com/relays/download/24/143/23/?file=%2Ffiles%2Flibs%2F671%2F202106251253344078.pdf#page=2",
-        "imageNotice": ""
+        "imageNotice": "",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "一般路面電車無須預約。確認系統及行車方向後，通常從後門上車，從前門下車時付款或感應交通卡。IC 卡用法請以官方指引為準。"
       }
     },
     "hiroshimaElectric": {
       "name": "廣島電鐵",
       "location": "廣島市，廣島縣",
-      "description": "一個全面的電車網絡，連接和平紀念公園、當地社區和整個現代廣島的歷史遺跡。",
-      "route": "多條線路遍及全市",
-      "operatingHours": "上午6:00 - 晚上11:30",
+      "description": "廣島電鐵營運包含循環線在內的市內路面電車，也有經宮島線前往廣電宮島口的班次。",
+      "route": "請查閱含循環線的最新市內路線圖；宮島線請搭往廣電宮島口方向的班次。",
+      "operatingHours": "請查閱廣電最新運行系統與時刻表。",
       "history": "廣島電鐵自1912年以來一直為城市服務，繼續承擔著連接社區和保護城市運輸遺產的使命。",
       "highlights": [
         "和平紀念公園",
@@ -238,7 +251,18 @@
         "歷史社區",
         "現代城市連接",
         "文化地標"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "廣島電鐵營運包含循環線在內的市內路面電車，也有經宮島線前往廣電宮島口的班次。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "一般電車無須預約。上車前請確認系統編號及目的地。如須轉乘，請依系統及付款方式查閱廣電的轉乘說明。",
+        "bookingLabel": "廣島電鐵官方乘車說明",
+        "bookingUrl": "https://www.hiroden.co.jp/train/use/index.html",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.hiroden.co.jp/train/route-guide/route-all.html",
+        "sourceUrl": "https://www.hiroden.co.jp/train/route-guide/route-all.html",
+        "imageNotice": ""
+      }
     },
     "matsumotoTram": {
       "name": "Alpico 交通上高地線",
@@ -346,16 +370,27 @@
     },
     "enoden": {
       "name": "江之島電鐵",
-      "location": "江之島－鎌倉",
-      "description": "以海景和古寺著稱的風光明媚路面電車。",
-      "route": "江之島到鎌倉",
-      "operatingHours": "上午5:00至晚上11:00",
+      "location": "藤澤至鎌倉",
+      "description": "江之電往返藤澤與鎌倉，江之島為中途站。",
+      "route": "藤澤經江之島至鎌倉。",
+      "operatingHours": "請依上車站與行車方向查閱時刻表。",
       "history": "自1902年以來一直是湘南地區的象徵。",
       "highlights": [
         "海岸風景",
         "古寺參拜",
         "復古列車"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "江之電往返藤澤與鎌倉，江之島為中途站。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "一般列車須支付普通車資，無須預訂座位。請查閱官方運費及一日券條件。",
+        "bookingLabel": "江之電官方運費說明",
+        "bookingUrl": "https://www.enoden.co.jp/train/fare/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.enoden.co.jp/train/time-table/",
+        "sourceUrl": "https://www.enoden.co.jp/",
+        "imageNotice": ""
+      }
     },
     "eizanRail": {
       "name": "叡山電鐵",
@@ -455,10 +490,10 @@
     "hakodateTram": {
       "name": "函館市電",
       "location": "北海道函館市",
-      "description": "穿梭於歷史城市的可愛市電。",
+      "description": "函館原有馬車鐵道經電氣化後，路面電車於 1913 年 6 月 29 日開通。",
       "route": "市內各條街道",
       "operatingHours": "上午6:00至晚上11:00",
-      "history": "自1910年運行，是北海道最古老的城市電車之一。",
+      "history": "函館原有馬車鐵道經電氣化後，路面電車於 1913 年 6 月 29 日開通。",
       "highlights": [
         "歷史區",
         "夜景車廂",
@@ -468,10 +503,10 @@
     "sapporoStreetcar": {
       "name": "札幌市電",
       "location": "北海道札幌市",
-      "description": "環繞札幌市中心的現代路面電車。",
+      "description": "札幌馬車鐵道於 1909 年開通，路面電車於 1918 年開始營運。",
       "route": "市內循環線",
       "operatingHours": "上午5:30至午夜",
-      "history": "1909年開業，後來改為低地板車。",
+      "history": "札幌馬車鐵道於 1909 年開通，路面電車於 1918 年開始營運。",
       "highlights": [
         "市內地標",
         "雪祭運行",
@@ -481,28 +516,50 @@
     "kagoshimaTram": {
       "name": "鹿兒島市電",
       "location": "九州鹿兒島市",
-      "description": "經歷戰爭與火山噴發仍屹立不倒的電車網。",
-      "route": "市內五條線",
-      "operatingHours": "上午5:30至晚上11:30",
+      "description": "鹿兒島市電有兩個常規系統。1 系統行駛鹿兒島站前至谷山，2 系統由鹿兒島站前經鹿兒島中央站前至郡元。",
+      "route": "1 系統：鹿兒島站前至谷山。2 系統：鹿兒島站前經鹿兒島中央站前至郡元。",
+      "operatingHours": "請依電停與行車方向查閱官方時刻表。",
       "history": "自1912年運行，以堅韌著稱。",
       "highlights": [
         "櫻島景觀",
         "歷史車輛",
         "市中心"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "鹿兒島市電有兩個常規系統。1 系統行駛鹿兒島站前至谷山，2 系統由鹿兒島站前經鹿兒島中央站前至郡元。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "一般市電無須預約。請至交通局網站確認當期車資和付款方式。",
+        "bookingLabel": "官方市電運費及付款說明",
+        "bookingUrl": "https://www.kotsu-city-kagoshima.jp/kensaku/service/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.kotsu-city-kagoshima.jp/wp/timesearch/rosen_list.php?syubetuId=1",
+        "sourceUrl": "https://www.kotsu-city-kagoshima.jp/wp/timesearch/rosen_list.php?syubetuId=1",
+        "imageNotice": ""
+      }
     },
     "okayamaTram": {
       "name": "岡山電氣軌道",
       "location": "山口市，中國地方",
-      "description": "被稱為‘おかでん’，是岡山市交通的核心。",
-      "route": "市內多條路線",
-      "operatingHours": "上午5:00至午夜",
-      "history": "1928年開業，部分古董車仍在運行。",
+      "description": "岡山電氣軌道成立於 1910 年，1912 年 5 月 5 日開始經營市電。岡山站前可搭東山線及清輝橋線。",
+      "route": "岡山站前至東山或清輝橋，請確認車輛目的地。",
+      "operatingHours": "請查閱營運方的路線圖及時刻表。",
+      "history": "岡山電氣軌道成立於 1910 年，1912 年 5 月 5 日開始經營市電。岡山站前可搭東山線及清輝橋線。",
       "highlights": [
         "城堡景觀",
         "經典車輛",
         "市中心通勤"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "岡山電氣軌道成立於 1910 年，1912 年 5 月 5 日開始經營市電。岡山站前可搭東山線及清輝橋線。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "一般路面電車無須預約。請確認車頭目的地，以及是否符合營運方的轉乘車資條件。",
+        "bookingLabel": "官方乘車及付款說明",
+        "bookingUrl": "https://okayama-kido.co.jp/tram/how-to-use/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://okayama-kido.co.jp/tram/route-map/",
+        "sourceUrl": "https://okayama-kido.co.jp/tram/route-map/",
+        "imageNotice": ""
+      }
     },
     "todenArakawa": {
       "name": "都電荒川線",
@@ -520,15 +577,26 @@
     "kumamotoTram": {
       "name": "熊本市電",
       "location": "九州熊本市",
-      "description": "擁有五條路線及懷舊車輛的歷史電車網。",
-      "route": "市內全域路線",
-      "operatingHours": "上午5:00至晚上11:00",
-      "history": "1912年開業，以抗震能力著稱。",
+      "description": "熊本市電於 1924 年 8 月 1 日開通。A 系統為田崎橋經熊本站前至健軍町，B 系統為上熊本至健軍町。",
+      "route": "A 系統：田崎橋經熊本站前至健軍町。B 系統：上熊本至健軍町。田崎橋、上熊本方向間在辛島町轉乘。",
+      "operatingHours": "請查閱官方 A、B 系統路線圖及時刻表。",
+      "history": "熊本市電於 1924 年 8 月 1 日開通。A 系統為田崎橋經熊本站前至健軍町，B 系統為上熊本至健軍町。",
       "highlights": [
         "城下町",
         "歷史車輛",
         "抗震堅韌"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "熊本市電於 1924 年 8 月 1 日開通。A 系統為田崎橋經熊本站前至健軍町，B 系統為上熊本至健軍町。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "一般市電無須預約。往返上熊本及田崎橋方向須在辛島町轉乘，請查閱交通局的付款與轉乘說明。",
+        "bookingLabel": "交通局乘車及轉乘說明",
+        "bookingUrl": "https://www.kotsu-kumamoto.jp/14ga030111/one_html3/pub/Default.aspx?c_id=64",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.kotsu-kumamoto.jp/",
+        "sourceUrl": "https://www.city.kumamoto.jp/kiji00345462/index.html",
+        "imageNotice": ""
+      }
     },
     "toyohashiTram": {
       "name": "豐橋路面電車（豐橋鐵道市內線）",
@@ -698,7 +766,18 @@
         "阿爾卑斯山峰",
         "雪壁景觀",
         "多種交通工具"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "立山黑部須分段轉乘不同交通工具。規劃穿越全線前，請先查當季營運公告。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "請透過官方 WEB 車票指南選擇票種及行車方向。持有指定時間的車票時，請依票面所列乘車時間及各段轉乘指示搭乘。團體須循獨立管道預約。",
+        "bookingLabel": "官方 WEB 車票使用指南",
+        "bookingUrl": "https://www.alpen-route.com/information/web_ticket.html",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.alpen-route.com/_wp/information/154483",
+        "sourceUrl": "https://www.alpen-route.com/en/",
+        "imageNotice": ""
+      }
     },
     "asoRailway": {
       "name": "南阿蘇鐵道高森線",
@@ -827,15 +906,26 @@
     "kochiTram": {
       "name": "土佐電氣軌道",
       "location": "土佐市、四國",
-      "description": "日本最古老的電氣軌道之一，擁有懷舊車廂。",
-      "route": "市內多條路線",
-      "operatingHours": "上午5:30至晚上11:30",
+      "description": "土佐電交通營運後免、伊野方向的東西線，以及高知站前至棧橋方向的南北線。",
+      "route": "東西線往後免與伊野，南北線往高知站前與棧橋。轉乘電停請查官方指引。",
+      "operatingHours": "請依行車方向查閱官方路線圖及各站時刻表。",
       "history": "1904年開業，超過百年歷史。",
       "highlights": [
         "歷史車廂",
         "城下町風情",
         "下町特色"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "土佐電交通營運後免、伊野方向的東西線，以及高知站前至棧橋方向的南北線。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "一般路面電車無須預約。東西線與南北線互轉時，請先查閱營運方的轉乘券條件及適用車站。",
+        "bookingLabel": "官方乘車及轉乘說明",
+        "bookingUrl": "https://www.tosaden.co.jp/train/annai.php",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.tosaden.co.jp/train/rosen/",
+        "sourceUrl": "https://www.tosaden.co.jp/train/pdf/routemap.pdf",
+        "imageNotice": ""
+      }
     },
     "tokushimaTransportGuide": {
       "name": "德島交通指南：JR、市區巴士與渡輪碼頭",
@@ -904,15 +994,26 @@
     "jrHitachiTokiwa": {
       "name": "日立號 · 常磐號",
       "location": "東京 ⇔ 水戶、磐城、仙台",
-      "description": "連接東京與茨城及東北方向的高速快車列車。",
-      "route": "東部地域多線路",
-      "operatingHours": "白天及夜間定期運行",
+      "description": "日立號與常磐號是 JR 東日本的常磐線特急。僅部分日立號直通仙台。",
+      "route": "由品川、東京或上野往水戶方向，部分日立號直通仙台。",
+      "operatingHours": "請依 JR 東日本時刻表查閱所搭班次的停靠站及終點。",
       "history": "代表JR東日本最新式舒適列車的典範。",
       "highlights": [
         "高速舒適",
         "商務出差",
         "區域連結"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "日立號與常磐號是 JR 東日本的常磐線特急。僅部分日立號直通仙台。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "須持普通乘車券與適用的特急券。普通車為全車指定席；持座席未指定特急券不會獲分配座位，可使用空位，持該座位指定席券的旅客到場時須讓座。",
+        "bookingLabel": "JR 東日本特急券與座位說明",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/guide/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://timetables.jreast.co.jp/en/",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/traininformation/hitachi/",
+        "imageNotice": ""
+      }
     },
     "jrAzusaKaijiFuji": {
       "name": "梓號 · 甲斐號 · 富士號",
@@ -931,14 +1032,25 @@
       "name": "日光號 · 鬼怒川號",
       "location": "新宿 ⇔ 東武日光·鬼怒川溫泉",
       "description": "前往日光寺院群與鬼怒川溫泉鄉的風光快車。",
-      "route": "北部觀光路線",
-      "operatingHours": "全日運行（季節性調整）",
-      "history": "前往世界遺產群與溫泉的人氣列車。",
+      "route": "由新宿前往東武日光或鬼怒川溫泉，依班次而異。",
+      "operatingHours": "請透過最新時刻表確認乘車站及終點。",
+      "history": "JR 東日本與東武鐵道於 2006 年開行直通特急。請辨別班次開往東武日光或鬼怒川溫泉。",
       "highlights": [
         "寺院巡禮",
         "山岳風景",
         "溫泉存取"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "JR 東日本與東武鐵道於 2006 年開行直通特急。請辨別班次開往東武日光或鬼怒川溫泉。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "JR 與東武直通特急採全車指定席。請購買適用整段旅程的乘車券及該直通班次的指定席特急券。鐵路周遊券的適用條件須另行確認。",
+        "bookingLabel": "JR 東日本特急券說明",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://timetables.jreast.co.jp/en/",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/traininformation/nikko_kinugawa/",
+        "imageNotice": ""
+      }
     },
     "jrOdoriko": {
       "name": "舞女號",
@@ -1055,13 +1167,24 @@
       "location": "京都・小火車嵯峨至小火車龜岡",
       "description": "嵯峨野小火車於 1991 年開始營運，沿保津川溪谷行駛，往返小火車嵯峨站與小火車龜岡站。",
       "route": "小火車嵯峨站－小火車嵐山站－小火車保津峽站－小火車龜岡站。四站均為嵯峨野觀光鐵道的車站。",
-      "operatingHours": "請透過嵯峨野觀光鐵道官網查閱乘車日的運行日曆與時刻表。",
+      "operatingHours": "請查閱乘車日的運行日曆與時刻表。",
       "history": "嵯峨野觀光鐵道於 1991 年 4 月 27 日開始載客營運。",
       "highlights": [
         "保津川溪谷",
         "觀光鐵道",
         "四季景色"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "嵯峨野小火車採全車指定席。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "建議提前購買小火車專用車票。指定席售完時，除小火車保津峽站外，各站可能於當天販售少量站票。",
+        "bookingLabel": "官方票價與購票說明",
+        "bookingUrl": "https://www.sagano-kanko.co.jp/ticket/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.sagano-kanko.co.jp/train-info/",
+        "sourceUrl": "https://www.sagano-kanko.co.jp/faq/faq_category/reservation/",
+        "imageNotice": ""
+      }
     },
     "pandaKuroshio": {
       "name": "熊貓黑潮號",
@@ -1080,14 +1203,25 @@
       "name": "SL山口號（蒸汽機車）",
       "location": "新山口至津和野",
       "description": "穿過山口鄉村的懷舊蒸汽列車之旅。",
-      "route": "山岳風景路線",
-      "operatingHours": "季節限定週末運行",
-      "history": "1974年迄今運行的歷史蒸汽機車。",
+      "route": "行駛山口線新山口至津和野，停靠湯田溫泉、山口等站。",
+      "operatingHours": "請依官方時刻及公告確認當日班次。",
+      "history": "山口線於 1979 年恢復蒸汽列車營運。SL 山口號在公告日期行駛新山口至津和野。",
       "highlights": [
         "蒸汽機車",
         "鄉村風景",
         "懷舊體驗"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "山口線於 1979 年恢復蒸汽列車營運。SL 山口號在公告日期行駛新山口至津和野。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "除乘車券外，須購買對應的指定席券，綠色車廂另有費用。請查看官方公告確認乘車日及是否調整牽引車輛。",
+        "bookingLabel": "官方票價、座位與購票說明",
+        "bookingUrl": "https://www.c571.jp/schedule/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.c571.jp/schedule/",
+        "sourceUrl": "https://www.c571.jp/schedule/",
+        "imageNotice": ""
+      }
     },
     "detectiveConanTrain": {
       "name": "名偵探柯南列車",
@@ -1117,7 +1251,7 @@
       "description": "鬼太郎列車是 JR 西日本境線的主題彩繪列車，行駛於鳥取縣的米子與境港之間。請查閱乘車日的時刻表。",
       "route": "JR 境線：米子至境港，途經米子空港。鬼太郎列車是行駛於這條路線的主題彩繪車輛。",
       "operatingHours": "請查閱 JR 西日本的境線時刻表。僅憑時刻表無法保證搭到特定彩繪車輛。",
-      "history": "慶祝當地妖怪民俗的主題列車。",
+      "history": "JR 西日本自 1993 年起在境線行駛鬼太郎主題彩繪列車。",
       "highlights": [
         "妖怪主題",
         "文化遺產",
@@ -1130,7 +1264,7 @@
       "description": "JR 西日本的 WEST EXPRESS 銀河依期別公布行車路線。出發前請查閱官方公告，確認乘車日期、上車站及目的地。",
       "route": "行車區間依期別而異。JR 西日本公告的山陽路線於 2026 年 10 月至 2027 年 3 月行駛京都至下關。",
       "operatingHours": "規劃旅程前，請查閱 JR 西日本最新公布的路線及行駛日期。",
-      "history": "2017年推出的現代豪華夜間列車。",
+      "history": "WEST EXPRESS 銀河於 2020 年 9 月 11 日開始營運。",
       "highlights": [
         "路線依期別調整",
         "透過官網確認上車站"
@@ -1142,38 +1276,71 @@
       "description": "搭乘 JR 西日本的「暮光特快瑞風號」遊覽日本西部。山陽、山陰及環遊行程依出發期別而異。",
       "route": "JR 西日本推出行經山陽、山陰及環遊路線的鐵道旅行。各行程的上下車站不同。",
       "operatingHours": "請至官方網站確認最新行程、出發日期及申請期間。",
-      "history": "經典暮光特快的現代繼承者，2021年開業。",
+      "history": "瑞風號於 2017 年 6 月 17 日開始營運。",
       "highlights": [
         "山陽與山陰行程",
         "過夜鐵道旅行",
         "事先申請套裝行程"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "瑞風號於 2017 年 6 月 17 日開始營運。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "請從官網申請套裝行程。上車站、出發日、客房與費用依方案而異，請先確認所選行程是否仍受理申請。",
+        "bookingLabel": "官方套裝行程申請",
+        "bookingUrl": "https://www.twilightexpress-mizukaze.jp/application/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.twilightexpress-mizukaze.jp/en/",
+        "sourceUrl": "https://www.westjr.co.jp/press/article/2017/06/page_10623.html",
+        "imageNotice": ""
+      }
     },
     "helloKittyHaruka": {
       "name": "Hello Kitty HARUKA",
       "location": "關西空港 ⇔ 京都",
-      "description": "連接機場與京都的可愛Hello Kitty主題列車。",
-      "route": "機場快速",
-      "operatingHours": "全日常規運行",
-      "history": "2008年推出的可愛主題列車。",
+      "description": "Hello Kitty HARUKA 於 2019 年 1 月 29 日開始營運，只有部分關空特急 HARUKA 編組採用這款彩繪。",
+      "route": "關西機場至京都方向。請核對所搭 HARUKA 班次的停靠站和終點。",
+      "operatingHours": "最新運行資訊以 JR 西日本為準。彩繪編組預計於 2027 年夏季前後陸續結束營運。",
+      "history": "Hello Kitty HARUKA 於 2019 年 1 月 29 日開始營運，只有部分關空特急 HARUKA 編組採用這款彩繪。",
       "highlights": [
         "角色設計",
         "機場交通",
         "可愛體驗"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Hello Kitty HARUKA 於 2019 年 1 月 29 日開始營運，只有部分關空特急 HARUKA 編組採用這款彩繪。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "請購買乘車券與 HARUKA 特急券，或選擇符合資格且包含兩者的官方票券。購票前請查閱指定席及自由席條件，車票不保證搭到 Hello Kitty 彩繪編組。",
+        "bookingLabel": "JR 西日本關西機場鐵路及購票指南",
+        "bookingUrl": "https://www.westjr.co.jp/global/en/travel/shopping/access/train.html",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://global.trafficinfo.westjr.co.jp/en/express/",
+        "sourceUrl": "https://www.westjr.co.jp/press/article/2019/01/page_13666.html",
+        "imageNotice": ""
+      }
     },
     "berumontaTrain": {
       "name": "美麗的山與海",
       "location": "富山（北阿爾卑斯地區）",
-      "description": "展示富山山景與海岸景色的豪華觀光列車。",
-      "route": "地域風景路線",
-      "operatingHours": "季節限定運行",
+      "description": "べるもんた是 JR 西日本觀光快速列車，依行駛日期行經城端線或冰見線。",
+      "route": "城端線：高岡、新高岡至城端。冰見線在公布日期經高岡開往冰見。",
+      "operatingHours": "請從官方行駛日曆確認當日路線和停靠站。",
       "history": "法文名稱的豪華列車，2015年開業。",
       "highlights": [
         "豪華體驗",
         "山岳景色",
         "海岸景色"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "べるもんた是 JR 西日本觀光快速列車，依行駛日期行經城端線或冰見線。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "全車採指定席。請透過 JR 西日本 e5489 或 JR 車站售票窗口購買乘車券與指定席券。車上餐點須與座位分開預約。",
+        "bookingLabel": "べるもんた官方預約",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/reservation/",
+        "scheduleLabel": "官方時刻及行駛日期",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
+        "imageNotice": ""
+      }
     }
   }
 }
