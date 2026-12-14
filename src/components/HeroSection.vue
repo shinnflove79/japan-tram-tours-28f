@@ -2,7 +2,7 @@
   <section
     class="relative w-full overflow-hidden bg-cover bg-center"
     :class="photo ? 'aspect-video min-h-[320px] max-h-[600px]' : 'h-96 sm:h-500 lg:h-600'"
-    :style="photo ? undefined : heroBackgroundStyle"
+    :style="photo || mobileBackground ? undefined : heroBackgroundStyle"
   >
     <template v-if="photo">
       <img
@@ -17,6 +17,20 @@
         class="absolute inset-0 h-full w-full bg-primary-dark object-contain"
       />
       <div aria-hidden="true" class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/85 to-transparent"></div>
+    </template>
+    <template v-else-if="mobileBackground">
+      <picture class="absolute inset-0 bg-primary-dark">
+        <source :media="mobileBackground.media" :srcset="mobileBackground.src" />
+        <img
+          :src="imageUrl"
+          alt=""
+          width="1600"
+          height="900"
+          fetchpriority="high"
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+      </picture>
+      <div aria-hidden="true" class="absolute inset-0" :style="{ backgroundImage: heroOverlay }"></div>
     </template>
     <div
       class="absolute inset-0 flex flex-col items-center px-4 text-center"
@@ -56,6 +70,7 @@ interface Props {
   title: string
   subtitle?: string
   imageUrl: string
+  mobileBackground?: { src: string; media: string }
   imageNotice?: string
   photo?: RailPhoto
   ctaText?: string
@@ -72,10 +87,11 @@ const photoSrcset = computed(() => props.photo && Object.values(props.photo.vari
   .map(({ src, width }) => src + ' ' + width + 'w').join(', '))
 
 const fallbackHeroImage = '/images/hero-placeholder.svg'
+const heroOverlay = 'linear-gradient(rgba(15, 15, 15, 0.5), rgba(15, 15, 15, 0.6))'
 
 const heroBackgroundStyle = computed(() => ({
   backgroundImage:
-    `linear-gradient(rgba(15, 15, 15, 0.5), rgba(15, 15, 15, 0.6)), ` +
+    `${heroOverlay}, ` +
     `url('${props.imageUrl}'), ` +
     `url('${fallbackHeroImage}')`,
 }))

@@ -6,15 +6,6 @@ import {
   type RouteRecordSingleView,
 } from 'vue-router'
 import HomePage from '@/pages/HomePage.vue'
-import TramDetailsPage from '@/pages/TramDetailsPage.vue'
-import PlaceholderPage from '@/pages/PlaceholderPage.vue'
-import DisclaimerPage from '@/pages/DisclaimerPage.vue'
-import AboutPage from '@/pages/AboutPage.vue'
-import PrivacyPage from '@/pages/PrivacyPage.vue'
-import ImageCreditsPage from '@/pages/ImageCreditsPage.vue'
-import InsightsPage from '@/pages/InsightsPage.vue'
-import InsightDetailPage from '@/pages/InsightDetailPage.vue'
-import NotFoundPage from '@/pages/NotFoundPage.vue'
 import i18n from '@/i18n'
 import { getInsightBySlug } from '@/data/insights'
 import { getPageMetadata } from '@/seo/pageMetadata.mjs'
@@ -47,43 +38,43 @@ const routeDefinitions: RouteDefinition[] = [
   {
     path: '/tram/:id',
     name: 'TramDetails',
-    component: TramDetailsPage,
+    component: () => import('@/pages/TramDetailsPage.vue'),
   },
   {
     path: '/about',
     name: 'About',
-    component: AboutPage,
+    component: () => import('@/pages/AboutPage.vue'),
   },
   {
     path: '/gallery',
     name: 'Gallery',
-    component: PlaceholderPage,
+    component: () => import('@/pages/PlaceholderPage.vue'),
     props: { title: 'Gallery', description: 'Explore our complete photo collection' },
   },
   {
     path: '/insights',
     name: 'Insights',
-    component: InsightsPage,
+    component: () => import('@/pages/InsightsPage.vue'),
   },
   {
     path: '/insights/:slug',
     name: 'InsightDetail',
-    component: InsightDetailPage,
+    component: () => import('@/pages/InsightDetailPage.vue'),
   },
   {
     path: '/disclaimer',
     name: 'Disclaimer',
-    component: DisclaimerPage,
+    component: () => import('@/pages/DisclaimerPage.vue'),
   },
   {
     path: '/privacy',
     name: 'Privacy',
-    component: PrivacyPage,
+    component: () => import('@/pages/PrivacyPage.vue'),
   },
   {
     path: '/image-credits',
     name: 'ImageCredits',
-    component: ImageCreditsPage,
+    component: () => import('@/pages/ImageCreditsPage.vue'),
   },
 ]
 
@@ -119,7 +110,7 @@ export const routes: RouteRecordRaw[] = [
       }
     },
   },
-  { path: '/:pathMatch(.*)*', component: NotFoundPage },
+  { path: '/:pathMatch(.*)*', component: () => import('@/pages/NotFoundPage.vue') },
 ]
 
 const router = createRouter({

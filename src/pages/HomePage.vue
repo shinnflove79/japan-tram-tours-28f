@@ -3,7 +3,8 @@
     <HeroSection
       :title="$t('home.heroTitle')"
       :subtitle="$t('home.heroSubtitle')"
-      imageUrl="/images/hero-home.jpg"
+      :image-url="HOME_HERO_IMAGE"
+      :mobile-background="{ src: HOME_HERO_MOBILE_IMAGE, media: HOME_HERO_MOBILE_MEDIA }"
     />
 
     <section class="border-y border-gray-200 bg-white px-4 py-12 sm:px-6 lg:px-8">
@@ -394,6 +395,7 @@ import TramCard from '@/components/TramCard.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import type { Tram, TramCategory } from '@/types/tram'
 import { getRailPhoto } from '@/data/railPhotos'
+import { HOME_HERO_IMAGE, HOME_HERO_MOBILE_IMAGE, HOME_HERO_MOBILE_MEDIA } from '@/seo/pageMetadata.mjs'
 import { getAllTramsWithTranslations, getAllTransportGuidesWithTranslations } from '@/utils/tramHelper'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 

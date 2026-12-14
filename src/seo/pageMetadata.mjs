@@ -8,7 +8,10 @@ export const SUPPORTED_LOCALES = ['en', 'ja', 'zh-TW']
 
 export const SITE_URL = 'https://japanluxtrain.com'
 export const STATIC_PAGE_PATHS = ['/', '/about', '/gallery', '/insights', '/disclaimer', '/privacy', '/image-credits']
-const DEFAULT_IMAGE = '/images/hero-home.jpg'
+export const HOME_HERO_IMAGE = '/images/hero-home.jpg'
+export const HOME_HERO_MOBILE_IMAGE = '/images/hero-home-1280.webp'
+export const HOME_HERO_MOBILE_MEDIA = '(width < 640px)'
+const DEFAULT_IMAGE = HOME_HERO_IMAGE
 const languageByLocale = { en: 'en', ja: 'ja', 'zh-TW': 'zh-Hant' }
 const segmentByLocale = { en: '', ja: '/ja', 'zh-TW': '/zh-tw' }
 const homeByLocale = { en: enMessages.home, ja: jaMessages.home, 'zh-TW': zhTWMessages.home }
