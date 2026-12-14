@@ -204,17 +204,26 @@
     "nagasakiStreetcar": {
       "name": "Nagasaki Streetcar",
       "location": "Nagasaki City, Nagasaki Prefecture",
-      "description": "Historic streetcars that have served the city since the early 20th century, offering an authentic way to experience local life and wartime history sites.",
+      "description": "Explore Nagasaki by streetcar. Nagasaki Electric Tramway was founded in 1914 and began running streetcars in 1915.",
       "route": "Multiple lines covering the city",
       "operatingHours": "6:00 AM - 11:00 PM",
-      "history": "The Nagasaki streetcar system, established in 1912, is the oldest continuously operating tram system in Japan. It offers authentic vintage charm with fully restored cars.",
+      "history": "Nagasaki Electric Tramway was founded on August 2, 1914. Streetcar service began on November 16, 1915.",
       "highlights": [
         "Historic streetcar design",
         "Peace Memorial Park access",
         "Local neighborhoods",
         "Affordable transportation",
         "Charming vintage atmosphere"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Nagasaki Electric Tramway was founded on August 2, 1914. Streetcar service began on November 16, 1915.",
+        "bookingLabel": "Nagasaki Electric Tramway website",
+        "bookingUrl": "https://www.naga-den.com/",
+        "scheduleLabel": "Official routes and timetables",
+        "scheduleUrl": "https://www.naga-den.com/pages/9/",
+        "sourceUrl": "https://www.naga-den.com/relays/download/24/143/23/?file=%2Ffiles%2Flibs%2F671%2F202106251253344078.pdf#page=2",
+        "imageNotice": ""
+      }
     },
     "hiroshimaElectric": {
       "name": "Hiroshima Electric Railway",
@@ -350,9 +359,9 @@
     "eizanRail": {
       "name": "Eizan Electric Railway",
       "location": "Kyoto northern hills",
-      "description": "A mountain tram providing access to sacred sites with lush forest scenery.",
-      "route": "Demachiyanagi – Kibune",
-      "operatingHours": "6:00 AM - 6:00 PM",
+      "description": "Explore northern Kyoto on Eizan Electric Railway. The Eizan Main Line goes to Yase-Hieizanguchi, while the Kurama Line goes via Kibuneguchi to Kurama.",
+      "route": "Eizan Main Line: Demachiyanagi ↔ Yase-Hieizanguchi. Kurama Line: Takaragaike ↔ Kurama. Kibuneguchi is a stop on the Kurama Line, before Kurama.",
+      "operatingHours": "Check Eizan Electric Railway’s timetable for your boarding station and direction.",
       "history": "Since 1925, Eizan has connected Kyoto with its spiritual countryside.",
       "highlights": [
         "Forest landscapes",
@@ -680,9 +689,9 @@
     "tateyamaKurobe": {
       "name": "Tateyama Kurobe Alpine Route",
       "location": "Toyama/Nagano, Hokuriku",
-      "description": "A cable car, ropeway, and trolleybus system through the Japanese Alps.",
-      "route": "Tateyama – Kurobe",
-      "operatingHours": "Seasonal (typically April-November)",
+      "description": "Cross the Japanese Alps between Toyama and Nagano by cable car, ropeway and bus. The Tateyama Tunnel has used electric buses since the 2025 season.",
+      "route": "Tateyama (Toyama) ↔ Ogizawa (Nagano), with transfers along the route. An electric bus connects Murodo and Daikanbo from the 2025 season. The former Tateyama Tunnel trolleybus retired on November 30, 2024.",
+      "operatingHours": "Seasonal operation. Check the Alpine Route’s published opening dates and service updates before travel.",
       "history": "Completed in 1971, it's one of Japan's most scenic mountain journeys.",
       "highlights": [
         "Alpine peaks",
@@ -1030,9 +1039,9 @@
     },
     "jrInahoShirayuki": {
       "name": "Inaho & Shirayuki",
-      "location": "Niigata ⇔ Sakata, Akita",
-      "description": "Limited express trains connecting Niigata with Akita region.",
-      "route": "Northern regional routes",
+      "location": "Niigata ↔ Sakata / Akita or Joetsumyoko / Arai",
+      "description": "Compare JR East’s Inaho from Niigata toward Sakata and Akita with Shirayuki toward Joetsumyoko and Arai. Check your train’s destination before boarding.",
+      "route": "Inaho: Niigata ↔ Sakata or Akita via the Hakushin and Uetsu Main lines. Shirayuki: Niigata ↔ Joetsumyoko or Arai via the Shinetsu Main Line. Check the destination of your specific train.",
       "operatingHours": "Daily service",
       "history": "Important connections for Japan's northern regions.",
       "highlights": [
@@ -1043,15 +1052,15 @@
     },
     "saganoRomanticTrain": {
       "name": "Sagano Romantic Train",
-      "location": "Kyoto to Arashiyama",
-      "description": "A vintage-style sightseeing train traveling through scenic bamboo groves and valleys.",
-      "route": "Sagano Scenic Railway",
-      "operatingHours": "Limited daily service",
-      "history": "Opened in 2007 to showcase Kyoto's natural beauty.",
+      "location": "Torokko Saga ↔ Torokko Kameoka, Kyoto",
+      "description": "Ride Kyoto’s Sagano Romantic Train from Torokko Saga to Torokko Kameoka through the Hozu River gorge. The sightseeing railway opened in 1991.",
+      "route": "Torokko Saga ↔ Torokko Arashiyama ↔ Torokko Hozukyo ↔ Torokko Kameoka. These are the sightseeing railway’s own stations.",
+      "operatingHours": "Check the Sagano Scenic Railway’s timetable and operating calendar for your travel date.",
+      "history": "The Sagano Scenic Railway began passenger service on April 27, 1991.",
       "highlights": [
-        "Bamboo forest views",
-        "Vintage charm",
-        "Nature scenery"
+        "Hozu River gorge",
+        "Sightseeing railway",
+        "Seasonal scenery"
       ]
     },
     "pandaKuroshio": {
@@ -1104,10 +1113,10 @@
     },
     "kitaroTrain": {
       "name": "Kitaro Train",
-      "location": "Yonago to Kurayoshi",
-      "description": "A train themed with Gegege no Kitaro characters and folklore.",
-      "route": "Local scenic route",
-      "operatingHours": "Regular service",
+      "location": "Yonago ↔ Sakaiminato, Tottori",
+      "description": "Kitaro-themed trains run on JR West’s Sakai Line between Yonago and Sakaiminato in Tottori. Check the timetable for your travel date.",
+      "route": "JR Sakai Line: Yonago ↔ Sakaiminato via Yonago Airport. Kitaro is a themed train design on this line.",
+      "operatingHours": "Use JR West’s Sakai Line timetable for your day of travel. The timetable alone does not guarantee a particular themed train.",
       "history": "Themed train celebrating local Yokai folklore.",
       "highlights": [
         "Yokai theme",
@@ -1117,28 +1126,27 @@
     },
     "westExpressGinga": {
       "name": "WEST EXPRESS GINGA",
-      "location": "Osaka ⇔ Izushi, Kinosaki",
-      "description": "A luxury sleeper express train with premium accommodations.",
-      "route": "Night express routes",
-      "operatingHours": "Limited night service",
+      "location": "Western Japan · routes vary by season",
+      "description": "JR West’s WEST EXPRESS GINGA runs on routes announced for each travel period. Check the official dates, boarding stations and destination.",
+      "route": "Routes vary by travel period. JR West lists Kyoto ↔ Shimonoseki for the Sanyo service from October 2026 through March 2027.",
+      "operatingHours": "Check JR West’s latest route announcement and operating calendar before planning your trip.",
       "history": "Modern luxury sleeper train launched in 2017.",
       "highlights": [
-        "Luxury sleeper",
-        "Night travel",
-        "Premium service"
+        "Routes vary by travel period",
+        "Check boarding stations on the official site"
       ]
     },
     "twilightExpressMizukaze": {
       "name": "Twilight Express MIZUKAZE",
-      "location": "Osaka ⇔ Aomori, Sapporo",
-      "description": "A premium overnight express train with elegant accommodations.",
-      "route": "Long-distance sleeper route",
-      "operatingHours": "Scheduled overnight service",
+      "location": "Western Japan · Sanyo and Sanin",
+      "description": "Explore western Japan on JR West’s TWILIGHT EXPRESS MIZUKAZE. Sanyo, Sanin and round-trip itineraries vary by travel period.",
+      "route": "JR West offers Sanyo, Sanin and round-trip rail journeys in western Japan. Boarding and arrival stations depend on the itinerary.",
+      "operatingHours": "Check the official travel plans and application dates for the current series of departures.",
       "history": "Modern successor to classic Twilight Express, launched 2021.",
       "highlights": [
-        "Premium sleeper",
-        "Long-distance travel",
-        "Elegant design"
+        "Sanyo and Sanin itineraries",
+        "Overnight rail journeys",
+        "Advance application for travel packages"
       ]
     },
     "helloKittyHaruka": {

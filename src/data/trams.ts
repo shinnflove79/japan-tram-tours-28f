@@ -148,7 +148,7 @@ const bookingUrlById: Partial<Record<string, string>> = {
   'jr-sazanami-wakashio': 'https://www.eki-net.com/',
   'jr-inaho-shirayuki': 'https://www.eki-net.com/',
   'west-express-ginga': 'https://www.jr-odekake.net/',
-  'twilight-express-mizukaze': 'https://www.twilightexpress-mizukaze.jp/en/',
+  'twilight-express-mizukaze': 'https://www.twilightexpress-mizukaze.jp/application/',
 }
 
 export const getTramBookingUrl = (id: string, sourceUrl?: string): string | undefined => {
@@ -175,7 +175,7 @@ export const trams: RailContentBasic[] = [
   },
   {
     id: 'nagasaki-streetcar',
-    yearEstablished: 1912,
+    yearEstablished: 1915,
     imageUrl: '/images/trams/nagasaki-streetcar.jpg',
     region: 'Kyushu',
     company: 'Nagasaki Electric Tramway',
@@ -430,15 +430,16 @@ export const trams: RailContentBasic[] = [
     imageUrl: '/images/trams/jr-inaho-shirayuki.jpg',
     region: 'Hokuriku',
     company: 'JR East',
-    sourceUrl: 'https://www.jreast.co.jp/en/multi/traininformation/inaho/',
+    sourceUrl: 'https://www.jreast.co.jp/en/train/express/inaho_shirayuki.html',
   },
   {
     id: 'sagano-romantic-train',
-    yearEstablished: 2007,
+    yearEstablished: 1991,
     imageUrl: '/images/trams/sagano-romantic-train.jpg',
     useIllustration: true,
     region: 'Kansai',
     company: 'Sagano Scenic Railway',
+    bookingUrl: 'https://www.sagano-kanko.co.jp/ticket/',
     sourceUrl: 'https://www.sagano-kanko.co.jp/en/',
   },
   {
