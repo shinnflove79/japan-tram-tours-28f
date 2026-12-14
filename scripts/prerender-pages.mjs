@@ -14,6 +14,7 @@ import {
   buildLocalizedPath,
   getNotFoundMetadata,
   getPageMetadata,
+  shareImageAttributes,
 } from '../src/seo/pageMetadata.mjs'
 
 const LOCALE_MESSAGES = { en: enMessages, ja: jaMessages, 'zh-TW': zhTWMessages }
@@ -100,28 +101,34 @@ const trams = evaluateLiteral(extractLiteral(tramsSource, 'export const trams:',
 const insights = evaluateLiteral(extractLiteral(insightsSource, 'export const insights:', '[', ']'))
 const tramKeyMap = evaluateLiteral(extractLiteral(tramHelperSource, 'const tramKeyMap', '{', '}'))
 
-const buildHeadMarkup = ({ title, description, canonical, image, alternates, indexable, structuredData }) => [
-  `<title>${escapeHtml(title)}</title>`,
-  `<meta name="description" content="${escapeHtml(description)}" />`,
-  `<meta name="robots" content="${indexable && !previewBuild ? 'index, follow' : 'noindex, follow'}" />`,
-  `<link rel="canonical" href="${canonical}" />`,
-  ...alternates.map(
-    ({ language, href }) => `<link rel="alternate" hreflang="${language}" href="${href}" />`,
-  ),
-  '<meta property="og:type" content="website" />',
-  `<meta property="og:site_name" content="${SITE_NAME}" />`,
-  `<meta property="og:title" content="${escapeHtml(title)}" />`,
-  `<meta property="og:description" content="${escapeHtml(description)}" />`,
-  `<meta property="og:url" content="${canonical}" />`,
-  `<meta property="og:image" content="${escapeHtml(image)}" />`,
-  '<meta name="twitter:card" content="summary_large_image" />',
-  `<meta name="twitter:title" content="${escapeHtml(title)}" />`,
-  `<meta name="twitter:description" content="${escapeHtml(description)}" />`,
-  `<meta name="twitter:image" content="${escapeHtml(image)}" />`,
-  ...(structuredData
-    ? [`<script id="transport-guide-jsonld" type="application/ld+json">${structuredData}</script>`]
-    : []),
-].join('\n    ')
+const buildHeadMarkup = (metadata) => {
+  const { title, description, canonical, image, alternates, indexable, structuredData } = metadata
+  return [
+    `<title>${escapeHtml(title)}</title>`,
+    `<meta name="description" content="${escapeHtml(description)}" />`,
+    `<meta name="robots" content="${indexable && !previewBuild ? 'index, follow' : 'noindex, follow'}" />`,
+    `<link rel="canonical" href="${canonical}" />`,
+    ...alternates.map(
+      ({ language, href }) => `<link rel="alternate" hreflang="${language}" href="${href}" />`,
+    ),
+    '<meta property="og:type" content="website" />',
+    `<meta property="og:site_name" content="${SITE_NAME}" />`,
+    `<meta property="og:title" content="${escapeHtml(title)}" />`,
+    `<meta property="og:description" content="${escapeHtml(description)}" />`,
+    `<meta property="og:url" content="${canonical}" />`,
+    `<meta property="og:image" content="${escapeHtml(image)}" />`,
+    ...shareImageAttributes(metadata)
+      .filter(([, , value]) => value !== undefined)
+      .map(([key, name, value]) => `<meta ${key}="${name}" content="${escapeHtml(value)}" />`),
+    '<meta name="twitter:card" content="summary_large_image" />',
+    `<meta name="twitter:title" content="${escapeHtml(title)}" />`,
+    `<meta name="twitter:description" content="${escapeHtml(description)}" />`,
+    `<meta name="twitter:image" content="${escapeHtml(image)}" />`,
+    ...(structuredData
+      ? [`<script id="transport-guide-jsonld" type="application/ld+json">${structuredData}</script>`]
+      : []),
+  ].join('\n    ')
+}
 
 const renderPage = (language, headMarkup) => template
   .replace(/<html lang="[^"]+">/, `<html lang="${language}">`)

@@ -1,5 +1,5 @@
 import imageCreditsCopy from './imageCreditsCopy.json' with { type: 'json' }
-import railPhotos from './railPhotos.json'
+import railPhotos from './railPhotos.json' with { type: 'json' }
 import { asSupportedLocale } from '@/utils/localeRouting'
 
 export { imageCreditsCopy, railPhotos }

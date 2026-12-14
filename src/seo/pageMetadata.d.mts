@@ -14,12 +14,15 @@ export interface PageMetadata {
   title: string
   description: string
   image: string
+  shareImage?: { path: string; alt: string }
   language: string
   structuredData?: string
   indexable: boolean
   canonical: string
   alternates: { language: string; href: string }[]
 }
+
+export function shareImageAttributes(page: PageMetadata): ['name' | 'property', string, string | undefined][]
 
 export function getPageMetadata(
   path: string,

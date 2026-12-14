@@ -1,4 +1,4 @@
-import { SITE_NAME, SITE_URL, getNotFoundMetadata, type PageMetadata } from './pageMetadata.mjs'
+import { SITE_NAME, SITE_URL, getNotFoundMetadata, shareImageAttributes, type PageMetadata } from './pageMetadata.mjs'
 import type { SupportedLocale } from '@/utils/localeRouting'
 
 function setMeta(key: 'name' | 'property', value: string, content: string) {
@@ -64,4 +64,8 @@ export function updateDocumentHead(page: PageMetadata | null, locale: SupportedL
   setMeta('name', 'twitter:title', page.title)
   setMeta('name', 'twitter:description', page.description)
   setMeta('name', 'twitter:image', page.image)
+  for (const [key, name, value] of shareImageAttributes(page)) {
+    if (value === undefined) document.head.querySelector(`meta[${key}="${name}"]`)?.remove()
+    else setMeta(key, name, value)
+  }
 }

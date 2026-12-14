@@ -1,3 +1,5 @@
+import railPhotos from '../data/railPhotos.json' with { type: 'json' }
+import shareImages from '../data/shareImages.json' with { type: 'json' }
 import imageCreditsCopy from '../data/imageCreditsCopy.json' with { type: 'json' }
 import enMessages from '../locales/en.json' with { type: 'json' }
 import jaMessages from '../locales/ja.json' with { type: 'json' }
@@ -112,6 +114,36 @@ export const getNotFoundMetadata = (locale) => ({
   language: languageByLocale[locale],
 })
 
+const getRailShareImage = (path, locale) => {
+  if (!path.startsWith('/tram/')) return undefined
+
+  const id = path.slice('/tram/'.length)
+  const localeSegment = locale.toLowerCase()
+  if (shareImages.illustrationIds.includes(id)) {
+    return {
+      path: `/images/share/rail-illustration-${localeSegment}-v1.jpg`,
+      alt: shareImages.illustrationAlt[locale],
+    }
+  }
+
+  const photoId = shareImages.photoIds[id]
+  const photo = railPhotos.find((entry) => entry.id === photoId && entry.entryId === id)
+  if (!photo) return undefined
+
+  return {
+    path: `/images/share/${photo.id}-${localeSegment}-v1.jpg`,
+    alt: `${photo.copy[locale].caption} · ${photo.author} · ${photo.licenseName}`,
+  }
+}
+
+export const shareImageAttributes = (page) => [
+  ['property', 'og:image:type', page.shareImage ? 'image/jpeg' : undefined],
+  ['property', 'og:image:width', page.shareImage ? '1200' : undefined],
+  ['property', 'og:image:height', page.shareImage ? '630' : undefined],
+  ['property', 'og:image:alt', page.shareImage?.alt],
+  ['name', 'twitter:image:alt', page.shareImage?.alt],
+]
+
 export const getPageMetadata = (path, locale, content) => {
   let copy
   if (path === '/') {
@@ -149,10 +181,13 @@ export const getPageMetadata = (path, locale, content) => {
       }).replace(/</g, '\\u003c')
     : undefined
 
+  const shareImage = getRailShareImage(path, locale)
+
   return {
     title: copy.title,
     description: copy.description,
-    image: absoluteUrl(copy.image || DEFAULT_IMAGE),
+    image: absoluteUrl(shareImage?.path || copy.image || DEFAULT_IMAGE),
+    shareImage,
     language,
     structuredData,
     indexable: isIndexablePath(path),
