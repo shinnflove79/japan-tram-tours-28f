@@ -143,10 +143,10 @@ const writePage = async (path, locale, content) => {
   if (path === '/') {
     const preload = [
       [HOME_HERO_MOBILE_IMAGE, HOME_HERO_MOBILE_MEDIA],
-      [HOME_HERO_IMAGE, `not ${HOME_HERO_MOBILE_MEDIA}`],
+      [HOME_HERO_IMAGE, '(width >= 640px)'],
     ].map(([src, media]) => `<link rel="preload" as="image" href="${escapeHtml(src)}" media="${escapeHtml(media)}" fetchpriority="high" />`)
       .join('\n    ')
-    html = html.replace('<head>', `<head>\n    ${preload}`)
+    html = html.replace(/<meta name="viewport"[^>]*>/, markup => `${markup}\n    ${preload}`)
   }
 
   const body = await renderStaticPage(localizedPath)
