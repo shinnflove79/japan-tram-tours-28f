@@ -1,8 +1,10 @@
 <template>
   <p class="break-words text-sm">
-    {{ copy.photoBy }} <a class="underline" :href="photo.authorUrl">{{ photo.author }}</a>
-    · <a class="underline" rel="license" :href="photo.licenseUrl">{{ photo.licenseName }}</a>
-    · <a class="underline" :href="photo.source">{{ copy.source }}</a>.
+    <span :class="compact ? 'block' : undefined">
+      {{ copy.photoBy }} <a class="underline" :href="photo.authorUrl">{{ photo.author }}</a>
+      · <a class="underline" rel="license" :href="photo.licenseUrl">{{ photo.licenseName }}</a>
+      · <a class="underline" :href="photo.source">{{ compact ? sourceLabel : copy.source }}</a>.
+    </span>
     {{ copy.changes }}
     <span v-if="'framed' in photo && photo.framed">{{ copy.frame }}</span>
   </p>
@@ -14,8 +16,10 @@ import { useI18n } from 'vue-i18n'
 import { imageCreditsCopy, type RailPhoto } from '@/data/railPhotos'
 import { asSupportedLocale } from '@/utils/localeRouting'
 
-defineProps<{ photo: RailPhoto }>()
+defineProps<{ photo: RailPhoto; compact?: boolean }>()
 
 const { locale } = useI18n()
+const compactSource = { en: 'Original', ja: '原典', 'zh-TW': '原作' }
+const sourceLabel = computed(() => compactSource[asSupportedLocale(locale.value) ?? 'en'])
 const copy = computed(() => imageCreditsCopy[asSupportedLocale(locale.value) ?? 'en'])
 </script>

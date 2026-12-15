@@ -1,24 +1,40 @@
 ﻿<template>
+  <template v-if="photo || imageNotice">
+    <section class="bg-primary-dark text-white">
+      <div class="mx-auto max-w-5xl px-4 py-5 text-center sm:py-7">
+        <h1 class="font-heading text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">{{ title }}</h1>
+        <p v-if="subtitle" class="mt-2 font-body text-lg text-gray-200 sm:text-xl">{{ subtitle }}</p>
+      </div>
+      <div class="mx-auto aspect-video max-w-[1067px] bg-[#203545]">
+        <img
+          v-if="photo"
+          :src="photo.variants.detail.src"
+          :srcset="photoSrcset"
+          sizes="(min-width: 1067px) 1067px, 100vw"
+          :alt="photo.alt"
+          :width="photo.variants.detail.width"
+          :height="photo.variants.detail.height"
+          loading="eager"
+          fetchpriority="high"
+          class="h-full w-full object-contain"
+        />
+        <img v-else :src="imageUrl" :alt="imageNotice" class="h-full w-full object-contain" @error="handleIllustrationError" />
+      </div>
+    </section>
+    <div class="mx-auto max-w-[1067px] px-4 py-3 text-center text-gray-700">
+      <template v-if="photo">
+        <p class="mb-1 text-sm font-semibold">{{ photo.caption }}</p>
+        <ImageCredit :photo="photo" />
+      </template>
+      <p v-else class="mx-auto w-fit rounded bg-slate-100 px-2 py-1 text-sm leading-snug text-slate-700">{{ imageNotice }}</p>
+    </div>
+  </template>
   <section
-    class="relative w-full overflow-hidden bg-cover bg-center"
-    :class="photo ? 'aspect-video min-h-[320px] max-h-[600px]' : 'h-96 sm:h-500 lg:h-600'"
-    :style="photo || mobileBackground ? undefined : heroBackgroundStyle"
+    v-else
+    class="relative h-96 w-full overflow-hidden bg-cover bg-center sm:h-500 lg:h-600"
+    :style="mobileBackground ? undefined : heroBackgroundStyle"
   >
-    <template v-if="photo">
-      <img
-        :src="photo.variants.detail.src"
-        :srcset="photoSrcset"
-        sizes="(min-width: 1067px) 1067px, 100vw"
-        :alt="photo.alt"
-        :width="photo.variants.detail.width"
-        :height="photo.variants.detail.height"
-        loading="eager"
-        fetchpriority="high"
-        class="absolute inset-0 h-full w-full bg-primary-dark object-contain"
-      />
-      <div aria-hidden="true" class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/85 to-transparent"></div>
-    </template>
-    <template v-else-if="mobileBackground">
+    <template v-if="mobileBackground">
       <picture class="absolute inset-0 bg-primary-dark">
         <source :media="mobileBackground.media" :srcset="mobileBackground.src" />
         <img
@@ -33,8 +49,7 @@
       <div aria-hidden="true" class="absolute inset-0" :style="{ backgroundImage: heroOverlay }"></div>
     </template>
     <div
-      class="absolute inset-0 flex flex-col items-center px-4 text-center"
-      :class="photo ? 'justify-start bg-black/10 pt-5 sm:pt-8' : 'justify-center'"
+      class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center"
     >
       <h1 class="mb-4 font-heading text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
         {{ title }}
@@ -50,14 +65,7 @@
         {{ ctaText }}
       </button>
     </div>
-    <p v-if="imageNotice && !photo" class="absolute bottom-3 left-3 rounded bg-black/75 px-2 py-1 text-xs text-white">
-      {{ imageNotice }}
-    </p>
   </section>
-  <div v-if="photo" class="px-4 py-3 text-center text-gray-700">
-    <p class="mb-1 text-sm font-semibold">{{ photo.caption }}</p>
-    <ImageCredit :photo="photo" />
-  </div>
 </template>
 
 <script setup lang="ts">
@@ -95,6 +103,11 @@ const heroBackgroundStyle = computed(() => ({
     `url('${props.imageUrl}'), ` +
     `url('${fallbackHeroImage}')`,
 }))
+
+const handleIllustrationError = (event: Event) => {
+  const image = event.target as HTMLImageElement
+  if (image.getAttribute('src') !== fallbackHeroImage) image.src = fallbackHeroImage
+}
 
 const router = useRouter()
 

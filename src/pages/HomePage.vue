@@ -109,28 +109,7 @@
               <h3 class="mb-6 font-heading text-2xl font-semibold text-primary">{{ t('transportGuides.directory') }}</h3>
               <ul class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
                 <li v-for="guide in filteredGuides" :key="guide.id">
-                  <router-link
-                    :to="buildLocalizedRoute(`/tram/${guide.id}`, locale)"
-                    class="block h-full overflow-hidden rounded-3xl border border-gray-200"
-                  >
-                    <img
-                      :src="guide.photo?.variants.card.src ?? guide.imageUrl"
-                      :alt="guide.photo?.alt ?? guide.imageNotice"
-                      :width="guide.photo?.variants.card.width"
-                      :height="guide.photo?.variants.card.height"
-                      loading="lazy"
-                      class="h-44 w-full"
-                      :class="guide.photo ? 'bg-gray-200 object-contain' : 'object-cover'"
-                    />
-                    <div class="p-5">
-                      <p v-if="guide.photo" class="mb-2 text-xs text-gray-700">
-                        {{ guide.photo.caption }} · {{ guide.photo.author }} · {{ guide.photo.licenseName }}
-                      </p>
-                      <p v-else class="mb-2 text-xs text-gray-600">{{ guide.imageNotice }}</p>
-                      <h4 class="font-heading text-xl font-semibold text-primary">{{ guide.name }}</h4>
-                      <p class="mt-2 font-body text-sm text-gray-700">{{ guide.description }}</p>
-                    </div>
-                  </router-link>
+                  <TramCard :tram="guide" lazy-image />
                 </li>
               </ul>
             </div>
@@ -410,7 +389,6 @@ import TramCard from '@/components/TramCard.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import type { Tram } from '@/types/tram'
 import { matchesReservationPolicy, reservationPolicies } from '@/data/reservationPolicies'
-import { getRailPhoto } from '@/data/railPhotos'
 import { HOME_HERO_IMAGE, HOME_HERO_MOBILE_IMAGE, HOME_HERO_MOBILE_MEDIA } from '@/seo/pageMetadata.mjs'
 import { getAllTramsWithTranslations, getAllTransportGuidesWithTranslations } from '@/utils/tramHelper'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
@@ -425,12 +403,7 @@ interface QuickAccessItem {
 const { locale, t } = useI18n()
 
 const allTrams = computed(() => getAllTramsWithTranslations(locale.value))
-const allTransportGuides = computed(() =>
-  getAllTransportGuidesWithTranslations(locale.value).map((guide) => ({
-    ...guide,
-    photo: getRailPhoto(guide.id, locale.value),
-  })),
-)
+const allTransportGuides = computed(() => getAllTransportGuidesWithTranslations(locale.value))
 const currentView = ref<'location' | 'all'>('location')
 const searchKeyword = ref('')
 const selectedRegion = ref<'all' | string>('all')

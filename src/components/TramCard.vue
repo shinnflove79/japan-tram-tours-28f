@@ -1,78 +1,75 @@
 ﻿<template>
-  <router-link :to="buildLocalizedRoute(`/tram/${tram.id}`, locale)" class="group block h-full" @click="trackTramDetailClick">
-    <div
-      class="flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+  <article class="group flex h-full min-w-0 flex-col overflow-hidden rounded-3xl bg-white shadow-md transition-shadow duration-300 hover:shadow-xl">
+    <router-link
+      :to="buildLocalizedRoute(`/tram/${tram.id}`, locale)"
+      class="block flex-1 focus-visible:outline focus-visible:-outline-offset-2 focus-visible:outline-primary"
+      @click="trackTramDetailClick"
     >
-      <div class="relative h-64 overflow-hidden bg-gray-200">
+      <div class="aspect-video overflow-hidden bg-[#203545]">
         <img
-          :src="photo?.variants.card.src ?? tram.illustration?.src ?? tram.imageUrl"
+          :src="photo?.variants.card.src ?? illustration?.src ?? tram.imageUrl"
           :alt="photo?.alt ?? imageNotice ?? tram.name"
           :width="photo?.variants.card.width"
           :height="photo?.variants.card.height"
           :loading="lazyImage ? 'lazy' : undefined"
+          class="h-full w-full object-contain"
           @error="handleImageError"
-          class="h-full w-full transition-transform duration-300"
-          :class="photo ? 'object-contain' : 'object-cover group-hover:scale-110'"
         />
-        <div
-          class="absolute inset-0 flex items-end bg-gradient-to-t from-black/60 to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-        >
-          <p class="text-sm font-body text-white">{{ t('tramCard.learnMore') }}</p>
-        </div>
-        <p v-if="imageNotice && !photo" class="absolute left-2 top-2 rounded bg-black/75 px-2 py-1 text-xs text-white">
-          {{ imageNotice }}
-        </p>
       </div>
 
-      <div class="flex flex-grow flex-col p-6">
-        <h3 class="mb-1 font-heading text-xl font-bold text-primary transition-colors group-hover:text-accent">
+      <div class="space-y-2 px-4 pb-4 pt-4 sm:px-5">
+        <component :is="railway ? 'h3' : 'h4'" class="break-words font-heading text-xl font-bold leading-snug text-primary group-hover:text-accent">
           {{ tram.name }}
-        </h3>
-        <p class="mb-3 text-sm font-body font-semibold text-accent">{{ tram.nameJa }}</p>
-        <p class="mb-2 text-xs font-body text-primary/80">{{ categoryLabel }}</p>
-        <p v-if="photo" class="mb-2 text-xs text-gray-700">
-          {{ photo.caption }} · {{ photo.author }} · {{ photo.licenseName }}
+        </component>
+        <p v-if="railway" class="break-words font-body text-sm font-semibold text-accent">{{ railway.nameJa }}</p>
+        <p v-if="categoryLabel" class="font-body text-sm text-primary/80">{{ categoryLabel }}</p>
+        <p v-if="railway" class="break-words font-body text-sm text-gray-600">{{ t('tramDetails.location') }}: {{ tram.location }}</p>
+        <p class="break-words font-body text-sm leading-relaxed text-gray-700">{{ tram.description }}</p>
+        <p v-if="imageNotice && !photo" class="w-fit rounded bg-slate-100 px-2 py-1 text-sm leading-snug text-slate-700">
+          {{ imageNotice }}
         </p>
-        <p class="mb-4 text-sm font-body text-gray-600">Location: {{ tram.location }}</p>
-        <p class="mb-4 flex-grow line-clamp-3 text-sm font-body text-gray-700">
-          {{ tram.description }}
-        </p>
-        <div class="flex items-center justify-between border-t border-gray-200 pt-4">
-          <span class="text-xs font-body text-gray-500">
-            {{ t(dateLabel) }} {{ tram.currentNameSince ?? tram.yearEstablished }}
+        <div v-if="railway" class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-t border-gray-200 pt-3">
+          <span v-if="railway.currentNameSince || railway.yearEstablished" class="font-body text-sm text-gray-600">
+            {{ t(dateLabel) }} {{ railway.currentNameSince ?? railway.yearEstablished }}
           </span>
-          <span class="text-sm font-heading font-bold text-accent transition-colors group-hover:text-accent-light">
-            {{ t('tramCard.learnMore') }}
-          </span>
+          <span class="font-heading text-sm font-bold text-accent">{{ t('tramCard.learnMore') }}</span>
         </div>
       </div>
+    </router-link>
+    <div v-if="photo" class="space-y-1 border-t border-gray-200 bg-slate-50 px-4 py-3 leading-snug text-slate-700 sm:px-5">
+      <p class="break-words text-sm font-semibold">{{ photo.caption }}</p>
+      <ImageCredit :photo="photo" compact />
     </div>
-  </router-link>
+  </article>
 </template>
 
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import ImageCredit from '@/components/ImageCredit.vue'
 import { getRailPhoto } from '@/data/railPhotos'
-import type { Tram } from '@/types/tram'
+import type { Tram, TransportGuide } from '@/types/tram'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 import { trackTramCard } from '@/utils/pageView'
 
 interface Props {
-  tram: Tram
+  tram: Tram | TransportGuide
   lazyImage?: boolean
 }
 
 const props = defineProps<Props>()
 const { t, locale } = useI18n()
 const photo = computed(() => getRailPhoto(props.tram.id, locale.value))
+const railway = computed(() => 'category' in props.tram ? props.tram : undefined)
+const illustration = computed(() => railway.value?.illustration)
 const isConan = computed(() => props.tram.id === 'detective-conan-train')
 const imageNotice = computed(() =>
-  props.tram.illustration?.notice ??
-  (isConan.value ? t('trams.detectiveConanTrain.imageNotice') : props.tram.tripGuide?.imageNotice),
+  illustration.value?.notice ??
+  (isConan.value ? t('trams.detectiveConanTrain.imageNotice') : railway.value?.tripGuide?.imageNotice) ??
+  ('kind' in props.tram ? props.tram.imageNotice : undefined),
 )
 const dateLabel = computed(() => {
-  if (props.tram.currentNameSince) return 'tramDetails.currentNameSince'
+  if (railway.value?.currentNameSince) return 'tramDetails.currentNameSince'
   return isConan.value ? 'trams.detectiveConanTrain.themeLaunchLabel' : 'tramDetails.established'
 })
 
@@ -97,14 +94,16 @@ const categoryKeyMap: Record<Tram['category'], string> = {
   limited_express: 'home.filters.categories.limitedExpress',
 }
 
-const categoryLabel = computed(() => t(categoryKeyMap[props.tram.category]))
+const categoryLabel = computed(() => railway.value && t(categoryKeyMap[railway.value.category]))
 
 const trackTramDetailClick = () => {
+  if (!railway.value) return
+
   trackTramCard({
     tram_id: props.tram.id,
     tram_name: props.tram.name,
-    tram_name_ja: props.tram.nameJa,
-    tram_category: props.tram.category,
+    tram_name_ja: railway.value.nameJa,
+    tram_category: railway.value.category,
     locale: locale.value,
     target_path: `/tram/${props.tram.id}`,
   })
