@@ -12,22 +12,37 @@
     "heroTitle": "Discover Japan's most captivating sightseeing trams and distinctive trains",
     "heroSubtitle": "Experience the charm and elegance of Japan's most iconic tram lines. From mountain railways to historic streetcars, each journey tells a story.",
     "heroButton": "Explore Now",
-    "featuredTitle": "Featured Tram Lines",
-    "featuredDescription": "Explore our curated selection of Japan's most beautiful and historic sightseeing trams.",
+    "featuredTitle": "Featured Rail Trips",
+    "featuredDescription": "Seven trips selected for their scenery, local connections, or distinctive railway experiences.",
     "galleryTitle": "Gallery Highlights",
     "galleryDescription": "Beautiful moments captured from Japan's iconic tram lines",
     "galleryButton": "View Full Gallery",
-    "byLocationTitle": "Find Your Route",
+    "byLocationTitle": "Find a rail route",
     "byLocationDescription": "Switch between regional browsing and editor-picked recommendations.",
     "tabLocation": "By Region",
-    "tabPopularity": "Recommended",
+    "tabAll": "All routes",
     "tabLocationHint": "Browse lines by area such as Kanto, Kansai, and Kyushu.",
-    "tabPopularityHint": "A curated recommendation list to help you discover routes quickly.",
+    "tabAllHint": "View matching trains and transport guides together.",
     "filters": {
       "searchPlaceholder": "Search trains, locations, or keywords",
       "allRegions": "All Regions",
       "allCategories": "All Categories",
-      "reservationOnly": "Reservation required only",
+      "searchLabel": "Search routes",
+      "regionLabel": "Region",
+      "categoryLabel": "Train or guide type",
+      "reservationLabel": "Reservation policy",
+      "reservationHelp": "For individual travelers. Rules can vary by train, seat, and date. Sagano recommends booking ahead, with limited same-day tickets.",
+      "browseAll": "Browse all 41 routes and guides",
+      "results": "{count} matching routes and guides",
+      "reservations": {
+        "all": "Any reservation policy",
+        "required": "Booking or reserved-seat ticket required",
+        "recommended": "Advance booking recommended",
+        "optional": "Reservations available, optional",
+        "none": "No reservation needed",
+        "varies": "Rules vary by service",
+        "unknown": "Reservation rules unconfirmed"
+      },
       "clearFilters": "Clear Filters",
       "noResults": "No matching routes found",
       "categories": {
@@ -47,7 +62,7 @@
     "infoCard3Desc": "Every tram journey is a window into Japanese culture, connecting travelers with local communities and historical landmarks.",
     "seo": {
       "introTitle": "Japan Scenic Trains and Trams Guide",
-      "introBody": "Explore sightseeing trains, streetcars, and rail routes across Japan with region-based directories, practical route planning notes, and curated articles for first-time and returning travelers.",
+      "introBody": "Use Japan Lux Train to compare sightseeing trains, streetcars, and local railways across Japan. Browse by region or train type to plan your next ride.",
       "quickLinksTitle": "Start With Search Intent",
       "quickLinksDesc": "Pick your preferred intent first: region browsing, route type, or planning knowledge.",
       "openSection": "Open section",
@@ -60,7 +75,7 @@
       "quick4Title": "Understand This Site",
       "quick4Desc": "Review coverage scope and editorial direction before diving into route detail pages.",
       "regionDirTitle": "Regional Route Directory",
-      "regionDirDesc": "Use this region-first index to jump directly to route detail pages and spread internal link equity.",
+      "regionDirDesc": "Explore routes by region to find rail trips near your destination.",
       "showMoreRegions": "Show more regions",
       "showFewerRegions": "Show fewer regions",
       "readTitle": "Read Before You Ride",
@@ -133,11 +148,11 @@
     "Other": "Other"
   },
   "footer": {
-    "brand": "Japan Trams",
+    "brand": "Japan Lux Train",
     "brandDesc": "Discover the charm and history of Japan's iconic sightseeing tram lines",
     "quickLinks": "Quick Links",
     "followUs": "Contact Us",
-    "copyright": "© 2024 Japan Trams. All rights reserved. Celebrating Japan's sightseeing heritage."
+    "copyright": "© {year} Japan Lux Train. All rights reserved."
   },
   "trams": {
     "hakoneTozanRailway": {

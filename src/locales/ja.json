@@ -12,20 +12,35 @@
     "heroTitle": "日本で最も魅力的な観光電車と個性ある列車を探訪する",
     "heroSubtitle": "日本で最も象徴的な電車路線の魅力と優雅さを体験してください。山岳鉄道から歴史的な路面電車まで、各旅は物語を語っています。",
     "heroButton": "今すぐ探索",
-    "featuredTitle": "おすすめの電車路線",
-    "featuredDescription": "日本で最も美しく、歴史的な観光電車を厳選しました。",
+    "featuredTitle": "編集部が選んだ鉄道の旅",
+    "featuredDescription": "車窓の風景や沿線へのアクセス、個性ある車両を楽しめる7つの路線を選びました。",
     "galleryTitle": "ギャラリーハイライト",
     "galleryDescription": "日本の象徴的な電車路線から撮られた美しい瞬間",
     "galleryButton": "フルギャラリーを表示",
-    "byLocationTitle": "ルート探索",
+    "byLocationTitle": "列車・路線を探す",
     "byLocationDescription": "「地域別」と「おすすめ表示」を切り替えて、目的に合う路線を探せます。",
     "tabLocation": "地域別",
-    "tabPopularity": "おすすめ",
+    "tabAll": "すべての路線",
     "filters": {
       "searchPlaceholder": "列車名・場所・キーワードで検索",
       "allRegions": "全地域",
       "allCategories": "全タイプ",
-      "reservationOnly": "要予約のみ表示",
+      "searchLabel": "列車・路線を検索",
+      "regionLabel": "地域",
+      "categoryLabel": "列車・ガイドの種類",
+      "reservationLabel": "予約条件",
+      "reservationHelp": "個人利用の目安です。列車・座席・乗車日で条件が異なる場合があります。嵯峨野トロッコ列車は事前予約がおすすめで、当日券には限りがあります。",
+      "browseAll": "全41件の路線・ガイドを見る",
+      "results": "条件に合う路線・ガイド：{count}件",
+      "reservations": {
+        "all": "予約条件を指定しない",
+        "required": "予約または指定席券が必要",
+        "recommended": "事前予約を推奨",
+        "optional": "予約可・任意",
+        "none": "予約不要",
+        "varies": "列車・交通手段により異なる",
+        "unknown": "予約条件は未確認"
+      },
       "clearFilters": "フィルターをクリア",
       "noResults": "条件に一致する路線がありません",
       "categories": {
@@ -44,10 +59,10 @@
     "infoCard3Title": "文化体験",
     "infoCard3Desc": "電車での旅はすべて日本文化への窓であり、旅行者を地域コミュニティと歴史的なランドマークに結びつけています。",
     "tabLocationHint": "関東・関西・九州など、エリア別に路線を探せます。",
-    "tabPopularityHint": "現在は編集部のおすすめ順で表示しています。",
+    "tabAllHint": "条件に合う列車と交通ガイドをまとめて表示します。",
     "seo": {
       "introTitle": "日本の観光電車・観光列車ルートガイド",
-      "introBody": "地域別ディレクトリ、実用的なルート計画の要点、厳選記事を通して、日本各地の観光電車・路面電車・列車ルートを分かりやすく比較できます。",
+      "introBody": "Japan Lux Train では、日本各地の観光列車、路面電車、ローカル線を紹介しています。地域や列車の種類から、旅に合う路線を探せます。",
       "quickLinksTitle": "目的から先に探す",
       "quickLinksDesc": "地域・車両タイプ・旅行知識のどこからでも、目的に合わせてすぐに探せます。",
       "openSection": "セクションを見る",
@@ -60,7 +75,7 @@
       "quick4Title": "サイト方針を確認",
       "quick4Desc": "掲載範囲と編集方針を理解してから、詳細ページへ進めます。",
       "regionDirTitle": "地域別ルート目次",
-      "regionDirDesc": "地域から主要ルートへ直接移動できる内部リンク集です。比較検討の起点として使えます。",
+      "regionDirDesc": "旅先の近くで乗れる鉄道を、地域別に探せます。",
       "showMoreRegions": "地域をもっと見る",
       "showFewerRegions": "表示を減らす",
       "readTitle": "乗る前に読む",
@@ -133,11 +148,11 @@
     "Other": "その他"
   },
   "footer": {
-    "brand": "日本の電車",
+    "brand": "Japan Lux Train",
     "brandDesc": "日本の象徴的な電車路線の魅力と歴史を発見してください",
     "quickLinks": "クイックリンク",
     "followUs": "お問い合わせ",
-    "copyright": "©2024 日本の電車。著作権所有。日本の観光遺産を祝う。"
+    "copyright": "© {year} Japan Lux Train. All rights reserved."
   },
   "trams": {
     "hakoneTozanRailway": {

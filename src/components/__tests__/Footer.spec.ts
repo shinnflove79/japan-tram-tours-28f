@@ -5,11 +5,11 @@ import { ref } from 'vue'
 import Footer from '@/components/Footer.vue'
 
 const messages: Record<string, string> = {
-  'footer.brand': 'Japan Trams',
+  'footer.brand': 'Japan Lux Train',
   'footer.brandDesc': 'Brand description',
   'footer.quickLinks': 'Quick Links',
   'footer.followUs': 'Contact Us',
-  'footer.copyright': '© 2024 Japan Trams. All rights reserved.',
+  'footer.copyright': '© 2024 Japan Lux Train. All rights reserved.',
   'nav.home': 'Home',
   'nav.about': 'About',
 }

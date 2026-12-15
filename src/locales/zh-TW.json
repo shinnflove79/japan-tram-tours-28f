@@ -12,20 +12,35 @@
     "heroTitle": "探索日本最具魅力的觀光電車與特色列車",
     "heroSubtitle": "體驗日本最具標誌性的電車線路的魅力和優雅。從山區鐵路到歷史悠久的街頭電車，每次旅程都訴說著一個故事。",
     "heroButton": "立即探索",
-    "featuredTitle": "精選電車線路",
-    "featuredDescription": "探索我們精心挑選的日本最美麗和最歷史悠久的觀光電車。",
+    "featuredTitle": "編輯精選鐵道之旅",
+    "featuredDescription": "從沿線風景、旅遊接駁與搭乘特色出發，挑選了七個值得探索的路線。",
     "galleryTitle": "相冊亮點",
     "galleryDescription": "從日本標誌性電車線路拍攝的美麗時刻",
     "galleryButton": "查看完整相冊",
-    "byLocationTitle": "路線探索",
+    "byLocationTitle": "搜尋列車與路線",
     "byLocationDescription": "可切換「地區分類」與「推薦瀏覽」，更快找到想搭的路線。",
     "tabLocation": "地區分類",
-    "tabPopularity": "推薦瀏覽",
+    "tabAll": "全部路線",
     "filters": {
       "searchPlaceholder": "搜尋列車、地點或關鍵字",
       "allRegions": "全部地區",
       "allCategories": "全部類型",
-      "reservationOnly": "僅顯示需預約",
+      "searchLabel": "搜尋列車與路線",
+      "regionLabel": "地區",
+      "categoryLabel": "列車或指南類型",
+      "reservationLabel": "預約條件",
+      "reservationHelp": "適用於個人旅客。規則可能依列車、席別和乘車日期而異。嵯峨野小火車建議提前預約，當日票數量有限。",
+      "browseAll": "瀏覽全部 41 個路線與指南",
+      "results": "符合條件的路線與指南：{count} 個",
+      "reservations": {
+        "all": "不限預約條件",
+        "required": "須預約或購買指定席券",
+        "recommended": "建議提前預約",
+        "optional": "可預約，非必要",
+        "none": "無須預約",
+        "varies": "依班次或交通方式而異",
+        "unknown": "預約條件未確認"
+      },
       "clearFilters": "清除篩選",
       "noResults": "沒有符合條件的路線",
       "categories": {
@@ -44,10 +59,10 @@
     "infoCard3Title": "文化體驗",
     "infoCard3Desc": "每次電車之旅都是日本文化的一個窗口，將旅行者與當地社區和歷史地標相連。",
     "tabLocationHint": "依關東、關西、九州等地區分類瀏覽路線。",
-    "tabPopularityHint": "目前為編輯精選推薦，協助你快速挑選值得體驗的電車路線。",
+    "tabAllHint": "一併查看符合條件的列車與交通指南。",
     "seo": {
       "introTitle": "日本觀光電車與列車路線指南",
-      "introBody": "透過地區目錄、實用規劃重點與精選文章，快速比較日本各地的路面電車、觀光列車與鐵道路線。",
+      "introBody": "在 Japan Lux Train 比較日本各地的觀光列車、路面電車與地方鐵路，依地區或列車類型規劃行程。",
       "quickLinksTitle": "先從搜尋意圖開始",
       "quickLinksDesc": "可先依地區、列車類型或旅行知識切入，更快找到適合你的路線。",
       "openSection": "查看區塊",
@@ -60,7 +75,7 @@
       "quick4Title": "了解本站定位",
       "quick4Desc": "先看收錄範圍與編輯方向，再深入各路線詳情頁。",
       "regionDirTitle": "地區路線目錄",
-      "regionDirDesc": "以地區為起點，直接進入路線詳情頁，提升比較效率與站內導航體驗。",
+      "regionDirDesc": "依地區查找旅遊目的地附近的鐵道路線。",
       "showMoreRegions": "顯示更多地區",
       "showFewerRegions": "收合地區",
       "readTitle": "搭乘前先閱讀",
@@ -133,11 +148,11 @@
     "Other": "其他"
   },
   "footer": {
-    "brand": "日本電車",
+    "brand": "Japan Lux Train",
     "brandDesc": "發現日本標誌性電車線路的魅力和歷史",
     "quickLinks": "快速鏈接",
     "followUs": "聯絡我們",
-    "copyright": "©2024 日本電車。版權所有。慶祝日本觀光遺產。"
+    "copyright": "© {year} Japan Lux Train. All rights reserved."
   },
   "trams": {
     "hakoneTozanRailway": {

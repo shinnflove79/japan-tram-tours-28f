@@ -7,6 +7,138 @@
       :mobile-background="{ src: HOME_HERO_MOBILE_IMAGE, media: HOME_HERO_MOBILE_MEDIA }"
     />
 
+    <section id="route-explorer" class="border-y border-gray-200 bg-white px-4 py-6 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <h2 class="font-heading text-2xl font-bold text-primary sm:text-3xl">{{ $t('home.byLocationTitle') }}</h2>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5" role="search" :aria-label="$t('home.byLocationTitle')">
+          <input
+            v-model="searchKeyword"
+            type="search"
+            :aria-label="$t('home.filters.searchLabel')"
+            :placeholder="$t('home.filters.searchPlaceholder')"
+            class="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm lg:col-span-2"
+          />
+          <select v-model="selectedRegion" :aria-label="$t('home.filters.regionLabel')" class="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm">
+            <option value="all">{{ $t('home.filters.allRegions') }}</option>
+            <option v-for="region in regionOptions.filter((r) => r !== 'all')" :key="region" :value="region">
+              {{ $t(`regions.${region}`) }}
+            </option>
+          </select>
+          <select v-model="selectedCategory" :aria-label="$t('home.filters.categoryLabel')" class="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm">
+            <option value="all">{{ $t('home.filters.allCategories') }}</option>
+            <option v-for="category in categoryOptions" :key="category.value" :value="category.value">
+              {{ category.label }}
+            </option>
+          </select>
+          <select
+            v-model="selectedReservation"
+            :aria-label="$t('home.filters.reservationLabel')"
+            aria-describedby="reservation-filter-help"
+            class="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm"
+          >
+            <option value="all">{{ $t('home.filters.reservations.all') }}</option>
+            <option v-for="option in reservationPolicies" :key="option" :value="option">
+              {{ $t(`home.filters.reservations.${option}`) }}
+            </option>
+          </select>
+        </div>
+        <div class="mt-3 flex flex-wrap items-start justify-between gap-2">
+          <p id="reservation-filter-help" class="max-w-3xl text-sm text-gray-600">{{ $t('home.filters.reservationHelp') }}</p>
+          <button type="button" class="rounded px-1 text-sm text-primary underline disabled:cursor-default disabled:text-gray-500" :disabled="!hasFilters" @click="resetFilters">
+            {{ $t('home.filters.clearFilters') }}
+          </button>
+        </div>
+
+        <details :open="directoryOpen" class="mt-4" @toggle="onDirectoryToggle">
+          <summary class="cursor-pointer rounded-lg bg-slate-50 px-4 py-3 font-semibold text-primary">
+            {{ hasFilters ? $t('home.filters.results', { count: filteredTrams.length + filteredGuides.length }) : $t('home.filters.browseAll') }}
+          </summary>
+          <div class="mt-6">
+            <div class="flex flex-wrap justify-center gap-2 mb-3" role="group" :aria-label="$t('home.byLocationTitle')">
+              <button
+                :aria-pressed="currentView === 'location'"
+                :class="[
+                  'whitespace-nowrap px-6 py-2 transition-colors',
+                  currentView === 'location'
+                    ? 'border-b-2 border-primary font-semibold text-primary'
+                    : 'text-gray-600 hover:text-primary',
+                ]"
+                @click="currentView = 'location'"
+              >
+                {{ $t('home.tabLocation') }}
+              </button>
+              <button
+                :aria-pressed="currentView === 'all'"
+                :class="[
+                  'whitespace-nowrap px-6 py-2 transition-colors',
+                  currentView === 'all'
+                    ? 'border-b-2 border-primary font-semibold text-primary'
+                    : 'text-gray-600 hover:text-primary',
+                ]"
+                @click="currentView = 'all'"
+              >
+                {{ $t('home.tabAll') }}
+              </button>
+            </div>
+            <p class="mb-8 text-center font-body text-sm text-gray-500">
+              {{
+                currentView === 'location' ? $t('home.tabLocationHint') : $t('home.tabAllHint')
+              }}
+            </p>
+            <div v-if="currentView === 'location'">
+              <p v-if="Object.keys(tramsByLocation).length === 0 && filteredGuides.length === 0" class="text-center text-gray-500 font-body py-8" role="status">
+                {{ $t('home.filters.noResults') }}
+              </p>
+              <div v-for="(list, region) in tramsByLocation" :key="region" class="mb-12">
+                <h3 class="font-heading text-2xl font-semibold text-primary mb-6">{{ $t(`regions.${region}`) }}</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                  <TramCard v-for="tram in list" :key="tram.id" :tram="tram" lazy-image />
+                </div>
+              </div>
+            </div>
+            <div v-else>
+              <p v-if="filteredTrams.length === 0 && filteredGuides.length === 0" class="text-center text-gray-500 font-body py-8" role="status">
+                {{ $t('home.filters.noResults') }}
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <TramCard v-for="tram in filteredTrams" :key="tram.id" :tram="tram" lazy-image />
+              </div>
+            </div>
+
+            <div v-if="filteredGuides.length" class="mt-10">
+              <h3 class="mb-6 font-heading text-2xl font-semibold text-primary">{{ t('transportGuides.directory') }}</h3>
+              <ul class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+                <li v-for="guide in filteredGuides" :key="guide.id">
+                  <router-link
+                    :to="buildLocalizedRoute(`/tram/${guide.id}`, locale)"
+                    class="block h-full overflow-hidden rounded-3xl border border-gray-200"
+                  >
+                    <img
+                      :src="guide.photo?.variants.card.src ?? guide.imageUrl"
+                      :alt="guide.photo?.alt ?? guide.imageNotice"
+                      :width="guide.photo?.variants.card.width"
+                      :height="guide.photo?.variants.card.height"
+                      loading="lazy"
+                      class="h-44 w-full"
+                      :class="guide.photo ? 'bg-gray-200 object-contain' : 'object-cover'"
+                    />
+                    <div class="p-5">
+                      <p v-if="guide.photo" class="mb-2 text-xs text-gray-700">
+                        {{ guide.photo.caption }} · {{ guide.photo.author }} · {{ guide.photo.licenseName }}
+                      </p>
+                      <p v-else class="mb-2 text-xs text-gray-600">{{ guide.imageNotice }}</p>
+                      <h4 class="font-heading text-xl font-semibold text-primary">{{ guide.name }}</h4>
+                      <p class="mt-2 font-body text-sm text-gray-700">{{ guide.description }}</p>
+                    </div>
+                  </router-link>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
     <section class="border-y border-gray-200 bg-white px-4 py-12 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-7xl">
         <h2 class="font-heading text-3xl font-bold text-primary sm:text-4xl">{{ $t('home.seo.introTitle') }}</h2>
@@ -130,7 +262,7 @@
       </div>
     </section>
 
-    <section class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <section id="featured-routes" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto">
         <div class="text-center mb-12">
           <h2 class="font-heading text-4xl sm:text-5xl font-bold text-primary mb-4">{{ $t('home.featuredTitle') }}</h2>
@@ -141,143 +273,11 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <TramCard
-            v-for="(tram, index) in featuredTrams"
+            v-for="tram in featuredTrams"
             :key="tram.id"
             :tram="tram"
-            :class="index >= 3 ? 'hidden md:block' : undefined"
             lazy-image
           />
-        </div>
-      </div>
-    </section>
-
-    <section id="route-explorer" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white">
-      <div class="max-w-7xl mx-auto">
-        <div class="text-center mb-12">
-          <h2 class="font-heading text-4xl sm:text-5xl font-bold text-primary mb-4">{{ $t('home.byLocationTitle') }}</h2>
-          <p class="font-body text-lg text-gray-600 max-w-2xl mx-auto">
-            {{ $t('home.byLocationDescription') }}
-          </p>
-        </div>
-
-        <div class="flex justify-center mb-8 space-x-4" role="tablist" :aria-label="$t('home.byLocationTitle')">
-          <button
-            role="tab"
-            :aria-selected="currentView === 'location'"
-            :class="[
-              'whitespace-nowrap px-6 py-2 transition-colors',
-              currentView === 'location'
-                ? 'border-b-2 border-primary font-semibold text-primary'
-                : 'text-gray-600 hover:text-primary',
-            ]"
-            @click="currentView = 'location'"
-          >
-            {{ $t('home.tabLocation') }}
-          </button>
-          <button
-            role="tab"
-            :aria-selected="currentView === 'popularity'"
-            :class="[
-              'whitespace-nowrap px-6 py-2 transition-colors',
-              currentView === 'popularity'
-                ? 'border-b-2 border-primary font-semibold text-primary'
-                : 'text-gray-600 hover:text-primary',
-            ]"
-            @click="currentView = 'popularity'"
-          >
-            {{ $t('home.tabPopularity') }}
-          </button>
-        </div>
-        <p class="mb-8 text-center font-body text-sm text-gray-500">
-          {{
-            currentView === 'location' ? $t('home.tabLocationHint') : $t('home.tabPopularityHint')
-          }}
-        </p>
-
-        <div class="mb-8 grid grid-cols-1 gap-3 md:grid-cols-4">
-          <input
-            v-model="searchKeyword"
-            type="text"
-            :placeholder="$t('home.filters.searchPlaceholder')"
-            class="w-full rounded-lg border border-gray-300 px-4 py-2 font-body text-sm outline-none transition-colors focus:border-primary"
-          />
-          <select
-            v-model="selectedRegion"
-            class="w-full rounded-lg border border-gray-300 px-4 py-2 font-body text-sm outline-none transition-colors focus:border-primary"
-          >
-            <option value="all">{{ $t('home.filters.allRegions') }}</option>
-            <option v-for="region in regionOptions.filter((r) => r !== 'all')" :key="region" :value="region">
-              {{ $t(`regions.${region}`) }}
-            </option>
-          </select>
-          <select
-            v-model="selectedCategory"
-            class="w-full rounded-lg border border-gray-300 px-4 py-2 font-body text-sm outline-none transition-colors focus:border-primary"
-          >
-            <option value="all">{{ $t('home.filters.allCategories') }}</option>
-            <option v-for="category in categoryOptions" :key="category.value" :value="category.value">
-              {{ category.label }}
-            </option>
-          </select>
-          <div class="flex items-center justify-between rounded-lg border border-gray-300 px-4 py-2">
-            <label class="inline-flex items-center gap-2 text-sm text-gray-700">
-              <input v-model="reservationRequiredOnly" type="checkbox" class="h-4 w-4 accent-primary" />
-              {{ $t('home.filters.reservationOnly') }}
-            </label>
-            <button class="text-xs text-primary hover:underline" @click="resetFilters">
-              {{ $t('home.filters.clearFilters') }}
-            </button>
-          </div>
-        </div>
-
-        <div v-if="currentView === 'location'">
-          <p v-if="Object.keys(tramsByLocation).length === 0 && filteredGuides.length === 0" class="text-center text-gray-500 font-body py-8">
-            {{ $t('home.filters.noResults') }}
-          </p>
-          <div v-for="(list, region) in tramsByLocation" :key="region" class="mb-12">
-            <h3 class="font-heading text-2xl font-semibold text-primary mb-6">{{ $t(`regions.${region}`) }}</h3>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <TramCard v-for="tram in list" :key="tram.id" :tram="tram" lazy-image />
-            </div>
-          </div>
-        </div>
-        <div v-else>
-          <p v-if="popularTrams.length === 0 && filteredGuides.length === 0" class="text-center text-gray-500 font-body py-8">
-            {{ $t('home.filters.noResults') }}
-          </p>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <TramCard v-for="tram in popularTrams" :key="tram.id" :tram="tram" lazy-image />
-          </div>
-        </div>
-
-        <div v-if="filteredGuides.length" class="mt-10">
-          <h3 class="mb-6 font-heading text-2xl font-semibold text-primary">{{ t('transportGuides.directory') }}</h3>
-          <ul class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            <li v-for="guide in filteredGuides" :key="guide.id">
-              <router-link
-                :to="buildLocalizedRoute(`/tram/${guide.id}`, locale)"
-                class="block h-full overflow-hidden rounded-3xl border border-gray-200"
-              >
-                <img
-                  :src="guide.photo?.variants.card.src ?? guide.imageUrl"
-                  :alt="guide.photo?.alt ?? guide.imageNotice"
-                  :width="guide.photo?.variants.card.width"
-                  :height="guide.photo?.variants.card.height"
-                  loading="lazy"
-                  class="h-44 w-full"
-                  :class="guide.photo ? 'bg-gray-200 object-contain' : 'object-cover'"
-                />
-                <div class="p-5">
-                  <p v-if="guide.photo" class="mb-2 text-xs text-gray-700">
-                    {{ guide.photo.caption }} · {{ guide.photo.author }} · {{ guide.photo.licenseName }}
-                  </p>
-                  <p v-else class="mb-2 text-xs text-gray-600">{{ guide.imageNotice }}</p>
-                  <h4 class="font-heading text-xl font-semibold text-primary">{{ guide.name }}</h4>
-                  <p class="mt-2 font-body text-sm text-gray-700">{{ guide.description }}</p>
-                </div>
-              </router-link>
-            </li>
-          </ul>
         </div>
       </div>
     </section>
@@ -387,13 +387,29 @@
   </div>
 </template>
 
+<script lang="ts">
+import type { TramCategory } from '@/types/tram'
+import type { ReservationPolicy } from '@/data/reservationPolicies'
+
+type ExplorerCategory = TramCategory | 'transport_guide'
+let savedExplorer: {
+  view: 'location' | 'all'
+  keyword: string
+  region: string
+  category: 'all' | ExplorerCategory
+  reservation: 'all' | ReservationPolicy
+  expanded: boolean
+} | undefined
+</script>
+
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, watchEffect } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch, watchEffect } from 'vue'
 import { useI18n } from 'vue-i18n'
 import HeroSection from '@/components/HeroSection.vue'
 import TramCard from '@/components/TramCard.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
-import type { Tram, TramCategory } from '@/types/tram'
+import type { Tram } from '@/types/tram'
+import { matchesReservationPolicy, reservationPolicies } from '@/data/reservationPolicies'
 import { getRailPhoto } from '@/data/railPhotos'
 import { HOME_HERO_IMAGE, HOME_HERO_MOBILE_IMAGE, HOME_HERO_MOBILE_MEDIA } from '@/seo/pageMetadata.mjs'
 import { getAllTramsWithTranslations, getAllTransportGuidesWithTranslations } from '@/utils/tramHelper'
@@ -415,12 +431,12 @@ const allTransportGuides = computed(() =>
     photo: getRailPhoto(guide.id, locale.value),
   })),
 )
-const currentView = ref<'location' | 'popularity'>('location')
+const currentView = ref<'location' | 'all'>('location')
 const searchKeyword = ref('')
 const selectedRegion = ref<'all' | string>('all')
-type ExplorerCategory = TramCategory | 'transport_guide'
 const selectedCategory = ref<'all' | ExplorerCategory>('all')
-const reservationRequiredOnly = ref(false)
+const selectedReservation = ref<'all' | ReservationPolicy>('all')
+const directoryOpen = ref(false)
 const isMobile = ref(false)
 const showAllRegions = ref(false)
 const showBackToTop = ref(false)
@@ -470,7 +486,7 @@ const guideSectionText = computed(() => {
   if (locale.value === 'ja') {
     return {
       title: 'おすすめガイド',
-      subtitle: '比較検索で見つかりやすい主要テーマから、路線選びに役立つ記事を先に読めます。',
+      subtitle: '乗りたい列車を探したり、旅程を立てたりするのに役立つ記事です。',
       viewAll: '記事一覧を見る',
       readGuide: 'ガイドを読む',
     }
@@ -486,8 +502,8 @@ const guideSectionText = computed(() => {
   }
 
   return {
-    title: 'Popular Rail Guides',
-    subtitle: 'Start with the core comparison pages that help visitors choose between Japan luxury trains, sightseeing trains, and tram rides.',
+    title: 'Rail Travel Guides',
+    subtitle: 'Compare luxury trains, sightseeing trains, and streetcars before planning your trip.',
     viewAll: 'View all articles',
     readGuide: 'Read guide',
   }
@@ -519,10 +535,11 @@ const matchesSearch = (fields: string[]) =>
   !normalizedKeyword.value || fields.some((text) => text.toLowerCase().includes(normalizedKeyword.value))
 
 const filteredGuides = computed(() => {
-  if (reservationRequiredOnly.value || !['all', 'transport_guide'].includes(selectedCategory.value)) return []
+  if (!['all', 'transport_guide'].includes(selectedCategory.value)) return []
 
   return allTransportGuides.value.filter((guide) =>
     (selectedRegion.value === 'all' || selectedRegion.value === guide.region) &&
+    matchesReservationPolicy(guide.id, selectedReservation.value) &&
     matchesSearch([guide.name, guide.location, guide.description, ...guide.aliases]),
   )
 })
@@ -533,14 +550,23 @@ const filteredTrams = computed(() => {
 
     const matchesRegion = selectedRegion.value === 'all' || tram.region === selectedRegion.value
     const matchesCategory = selectedCategory.value === 'all' || tram.category === selectedCategory.value
-    const matchesReservation = !reservationRequiredOnly.value || tram.bookingType !== 'not_required'
+    const matchesReservation = matchesReservationPolicy(tram.id, selectedReservation.value)
 
     return matchesKeyword && matchesRegion && matchesCategory && matchesReservation
   })
 })
 
-const featuredTrams = computed(() => filteredTrams.value.slice(0, 6))
-const popularTrams = computed(() => filteredTrams.value)
+const featuredIds = [
+  'hakone-tozan', 'arashiyama-tram', 'nagasaki-streetcar', 'matsumoto-tram',
+  'jr-inaho-shirayuki', 'aso-railway', 'enoden',
+]
+const featuredTrams = computed(() => {
+  const byId = new Map(allTrams.value.map(tram => [tram.id, tram]))
+  return featuredIds.flatMap(id => {
+    const tram = byId.get(id)
+    return tram ? [tram] : []
+  })
+})
 
 const tramsByLocation = computed(() => {
   const groups: Record<string, Tram[]> = {}
@@ -603,11 +629,25 @@ const faqSchema = computed(() => ({
   })),
 }))
 
+const hasFilters = computed(() =>
+  !!normalizedKeyword.value || selectedRegion.value !== 'all' ||
+  selectedCategory.value !== 'all' || selectedReservation.value !== 'all',
+)
+
+watch([normalizedKeyword, selectedRegion, selectedCategory, selectedReservation], () => {
+  if (hasFilters.value) directoryOpen.value = true
+})
+
+const onDirectoryToggle = (event: Event) => {
+  directoryOpen.value = (event.currentTarget as HTMLDetailsElement).open
+}
+
 const resetFilters = () => {
   searchKeyword.value = ''
   selectedRegion.value = 'all'
   selectedCategory.value = 'all'
-  reservationRequiredOnly.value = false
+  selectedReservation.value = 'all'
+  directoryOpen.value = true
 }
 
 const updateViewport = () => {
@@ -643,6 +683,14 @@ watchEffect(() => {
 })
 
 onMounted(() => {
+  if (savedExplorer) {
+    currentView.value = savedExplorer.view
+    searchKeyword.value = savedExplorer.keyword
+    selectedRegion.value = savedExplorer.region
+    selectedCategory.value = savedExplorer.category
+    selectedReservation.value = savedExplorer.reservation
+    directoryOpen.value = savedExplorer.expanded
+  }
   updateViewport()
   updateBackToTopVisibility()
   window.addEventListener('resize', updateViewport)
@@ -650,6 +698,14 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  savedExplorer = {
+    view: currentView.value,
+    keyword: searchKeyword.value,
+    region: selectedRegion.value,
+    category: selectedCategory.value,
+    reservation: selectedReservation.value,
+    expanded: directoryOpen.value,
+  }
   window.removeEventListener('resize', updateViewport)
   window.removeEventListener('scroll', updateBackToTopVisibility)
 

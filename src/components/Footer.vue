@@ -109,7 +109,7 @@ const asText = (value: unknown, fallback = ''): string => {
   return String(value)
 }
 
-const brandText = computed(() => asText(t('footer.brand'), 'Japan Trams'))
+const brandText = computed(() => asText(t('footer.brand'), 'Japan Lux Train'))
 const brandDescText = computed(() => asText(t('footer.brandDesc')))
 const quickLinksText = computed(() => asText(t('footer.quickLinks'), 'Quick Links'))
 const contactTitleText = computed(() => asText(t('footer.followUs'), 'Contact Us'))
@@ -128,14 +128,14 @@ const disclaimerText = computed(() => {
 
 
 const copyrightText = computed(() => {
-  const raw = asText(t('footer.copyright'), `© ${currentYear} Japan Trams. All rights reserved.`)
+  const raw = asText(t('footer.copyright'), `© ${currentYear} Japan Lux Train. All rights reserved.`)
 
   if (raw.includes('{year}')) {
     return raw.replace('{year}', String(currentYear))
   }
 
   const replaced = raw.replace(/\b20\d{2}\b/, String(currentYear))
-  return replaced || `© ${currentYear} Japan Trams. All rights reserved.`
+  return replaced || `© ${currentYear} Japan Lux Train. All rights reserved.`
 })
 </script>
 
