@@ -8,7 +8,11 @@
     "detail": "Detail WebP",
     "photoBy": "Photo by",
     "medium": "960 px WebP",
-    "frame": "Some sizes include a border to preserve the subject."
+    "frame": "Some sizes include a border to preserve the subject.",
+    "publishedSource": "Original publication",
+    "share": "Share JPEG",
+    "shareChanges": "The share JPEG is resized and captioned under the same photo rights shown above.",
+    "uncropped": "Resized and converted to WebP."
   },
   "ja": {
     "title": "写真の出典とライセンス",
@@ -19,7 +23,11 @@
     "detail": "詳細ページ用 WebP",
     "photoBy": "撮影",
     "medium": "960 px の WebP",
-    "frame": "被写体を切り落とさないよう、一部のサイズに余白を加えています。"
+    "frame": "被写体を切り落とさないよう、一部のサイズに余白を加えています。",
+    "publishedSource": "最初の公開元",
+    "share": "共有用 JPEG",
+    "shareChanges": "共有用JPEGは縮小し説明を加えたもので、上記の写真の権利表示が適用されます。",
+    "uncropped": "サイズ変更とWebPへの変換を行っています。"
   },
   "zh-TW": {
     "title": "圖片來源與授權",
@@ -30,6 +38,10 @@
     "detail": "詳情頁用 WebP",
     "photoBy": "攝影",
     "medium": "960 px WebP",
-    "frame": "部分尺寸加上留邊，以保留主體。"
+    "frame": "部分尺寸加上留邊，以保留主體。",
+    "publishedSource": "原始發布來源",
+    "share": "分享用 JPEG",
+    "shareChanges": "分享用 JPEG 已縮放並加註說明，適用上方所列的照片權利條件。",
+    "uncropped": "已調整尺寸並轉換為 WebP。"
   }
 }

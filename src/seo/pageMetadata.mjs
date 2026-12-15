@@ -114,7 +114,7 @@ export const getNotFoundMetadata = (locale) => ({
   language: languageByLocale[locale],
 })
 
-const getRailShareImage = (path, locale) => {
+export const getRailShareImage = (path, locale) => {
   if (!path.startsWith('/tram/')) return undefined
 
   const id = path.slice('/tram/'.length)

@@ -5,7 +5,7 @@
       · <a class="underline" rel="license" :href="photo.licenseUrl">{{ photo.licenseName }}</a>
       · <a class="underline" :href="photo.source">{{ compact ? sourceLabel : copy.source }}</a>.
     </span>
-    {{ copy.changes }}
+    {{ 'uncropped' in photo && photo.uncropped ? copy.uncropped : copy.changes }}
     <span v-if="'framed' in photo && photo.framed">{{ copy.frame }}</span>
   </p>
 </template>

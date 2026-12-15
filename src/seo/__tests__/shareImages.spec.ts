@@ -6,10 +6,10 @@ import { updateDocumentHead } from '@/seo/documentHead'
 
 const illustrations = [
   'berumonta-train', 'detective-conan-train', 'eizan-rail', 'hakodate-tram', 'hello-kitty-haruka',
-  'hiroshima-electric', 'jr-azusa-kaiji-fuji', 'jr-hitachi-tokiwa', 'jr-nikko-kinugawa',
-  'jr-sazanami-wakashio', 'kagoshima-tram', 'kitaro-train', 'kochi-tram', 'kotoden',
+  'hiroshima-electric', 'jr-nikko-kinugawa',
+  'kagoshima-tram', 'kitaro-train', 'kotoden',
   'kumamoto-tram', 'okayama-tram', 'sagano-romantic-train', 'sapporo-streetcar', 'sl-yamaguchi',
-  'tateyama-kurobe', 'toden-arakawa', 'toyama-chiho', 'twilight-express-mizukaze', 'west-express-ginga',
+  'toden-arakawa', 'toyama-chiho', 'west-express-ginga',
 ]
 const photos = [
   ['hakone-tozan', 'hakone-deyama-103', 'Kuroc622', 'CC0 1.0'],
@@ -17,6 +17,12 @@ const photos = [
   ['enoden', 'enoden-kamakurakokomae', 'Steve Knight', 'CC BY 2.0'],
   ['panda-kuroshio', 'kushimoto-hashiguiiwa', '663highland', 'CC BY 2.5'],
   ['jr-inaho-shirayuki', 'inaho-kinshoji', '掬茶', 'CC BY-SA 4.0'],
+  ["twilight-express-mizukaze","mizukaze-87-sanin","MaedaAkihiko","CC BY-SA 4.0"],
+  ["jr-azusa-kaiji-fuji","azusa-e353-chuo","Sika_sen_be . from Japan","CC BY 2.0"],
+  ["jr-hitachi-tokiwa","hitachi-e657-joban","MaedaAkihiko","CC BY-SA 4.0"],
+  ["jr-sazanami-wakashio","wakashio-e257-kasai","Cassiopeia sweet","Public domain"],
+  ["tateyama-kurobe","tateyama-ropeway-snow","くろふね","CC BY 4.0"],
+  ["kochi-tram","tosaden-heartram-3001","MaedaAkihiko","CC BY-SA 4.0"],
 ]
 const locales = [
   ['en', 'not a photograph'],
@@ -27,7 +33,7 @@ const origin = 'https://japanluxtrain.com'
 const content = { title: 'Rail entry', description: 'Rail details', image: '/images/trams/old.jpg' }
 
 describe('Phase 7-C rail sharing metadata', () => {
-  it.each(locales)('maps the 24 illustration groups in %s with an explicit image notice', (locale, notice) => {
+  it.each(locales)('maps all remaining illustration groups in %s with an explicit image notice', (locale, notice) => {
     for (const id of illustrations) {
       const page = getPageMetadata('/tram/' + id, locale, content)
       expect(page?.image).toBe(origin + '/images/share/rail-illustration-' + locale.toLowerCase() + '-v1.jpg')
@@ -36,7 +42,7 @@ describe('Phase 7-C rail sharing metadata', () => {
     }
   })
 
-  it.each(locales)('maps the five credited photographs in %s', (locale) => {
+  it.each(locales)('maps credited photographs in %s', (locale) => {
     for (const [id, photo, author, license] of photos) {
       const page = getPageMetadata('/tram/' + id, locale, content)
       expect(page?.image).toBe(origin + '/images/share/' + photo + '-' + locale.toLowerCase() + '-v1.jpg')

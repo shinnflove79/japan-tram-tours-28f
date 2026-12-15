@@ -6,23 +6,17 @@
     "hakodate-tram",
     "hello-kitty-haruka",
     "hiroshima-electric",
-    "jr-azusa-kaiji-fuji",
-    "jr-hitachi-tokiwa",
     "jr-nikko-kinugawa",
-    "jr-sazanami-wakashio",
     "kagoshima-tram",
     "kitaro-train",
-    "kochi-tram",
     "kotoden",
     "kumamoto-tram",
     "okayama-tram",
     "sagano-romantic-train",
     "sapporo-streetcar",
     "sl-yamaguchi",
-    "tateyama-kurobe",
     "toden-arakawa",
     "toyama-chiho",
-    "twilight-express-mizukaze",
     "west-express-ginga"
   ],
   "photoIds": {
@@ -30,7 +24,13 @@
     "hakone-tozan": "hakone-deyama-103",
     "jr-inaho-shirayuki": "inaho-kinshoji",
     "nagasaki-streetcar": "nagasaki-meganebashi",
-    "panda-kuroshio": "kushimoto-hashiguiiwa"
+    "panda-kuroshio": "kushimoto-hashiguiiwa",
+    "twilight-express-mizukaze": "mizukaze-87-sanin",
+    "jr-azusa-kaiji-fuji": "azusa-e353-chuo",
+    "jr-hitachi-tokiwa": "hitachi-e657-joban",
+    "jr-sazanami-wakashio": "wakashio-e257-kasai",
+    "tateyama-kurobe": "tateyama-ropeway-snow",
+    "kochi-tram": "tosaden-heartram-3001"
   },
   "illustrationAlt": {
     "en": "Generic railway illustration. This is not a photograph of the actual train.",

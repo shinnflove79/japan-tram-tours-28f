@@ -22,6 +22,7 @@ export interface PageMetadata {
   alternates: { language: string; href: string }[]
 }
 
+export function getRailShareImage(path: string, locale: SupportedLocale): { path: string; alt: string } | undefined
 export function shareImageAttributes(page: PageMetadata): ['name' | 'property', string, string | undefined][]
 
 export function getPageMetadata(

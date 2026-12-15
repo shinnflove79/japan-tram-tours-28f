@@ -6,11 +6,16 @@
       <h2 class="mb-2 font-heading text-2xl font-semibold text-primary">{{ photo.caption }}</h2>
       <p class="mb-2 text-sm text-gray-700">{{ photo.title }}</p>
       <ImageCredit :photo="photo" />
+      <p v-if="'originalSource' in photo && photo.originalSource" class="mt-2 text-sm">
+        <a class="text-primary underline" :href="photo.originalSource">{{ copy.publishedSource }}</a>
+      </p>
       <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
         <li><a class="text-primary underline" :href="photo.variants.card.src">{{ copy.card }}</a></li>
         <li><a class="text-primary underline" :href="photo.variants.medium.src">{{ copy.medium }}</a></li>
         <li><a class="text-primary underline" :href="photo.variants.detail.src">{{ copy.detail }}</a></li>
+        <li v-if="photo.sharePath"><a class="text-primary underline" :href="photo.sharePath">{{ copy.share }}</a></li>
       </ul>
+      <p v-if="photo.sharePath" class="mt-2 text-sm text-gray-700">{{ copy.shareChanges }}</p>
     </section>
   </article>
 </template>
@@ -21,9 +26,16 @@ import { useI18n } from 'vue-i18n'
 import ImageCredit from '@/components/ImageCredit.vue'
 import { imageCreditsCopy, railPhotos } from '@/data/railPhotos'
 import { asSupportedLocale } from '@/utils/localeRouting'
+import shareImages from '@/data/shareImages.json' with { type: 'json' }
+import { getRailShareImage } from '@/seo/pageMetadata.mjs'
 
 const { locale } = useI18n()
 const language = computed(() => asSupportedLocale(locale.value) ?? 'en')
 const copy = computed(() => imageCreditsCopy[language.value])
-const photos = computed(() => railPhotos.map((photo) => ({ ...photo, ...photo.copy[language.value] })))
+const sharedPhotoIds = new Set<string>(Object.values(shareImages.photoIds))
+const photos = computed(() => railPhotos.map((photo) => ({
+  ...photo,
+  ...photo.copy[language.value],
+  sharePath: sharedPhotoIds.has(photo.id) ? getRailShareImage(`/tram/${photo.entryId}`, language.value)?.path : undefined,
+})))
 </script>

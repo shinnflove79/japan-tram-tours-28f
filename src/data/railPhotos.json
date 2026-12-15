@@ -517,5 +517,439 @@
         "height": 720
       }
     }
+  },
+  {
+    "id": "mizukaze-87-sanin",
+    "entryId": "twilight-express-mizukaze",
+    "title": "Series87 TWILIGHT-EXPRESS-MIZUKAZE.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:Series87_TWILIGHT-EXPRESS-MIZUKAZE.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1279444078",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2022-10-02",
+    "copy": {
+      "en": {
+        "alt": "Dark green JR West Twilight Express Mizukaze 87 series train on the San’in Main Line",
+        "caption": "TWILIGHT EXPRESS Mizukaze between Agawa and Tokkoi (2022)"
+      },
+      "ja": {
+        "alt": "山陰本線を走る深緑色のJR西日本87系「TWILIGHT EXPRESS 瑞風」",
+        "caption": "阿川〜特牛間を走るTWILIGHT EXPRESS 瑞風（2022年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於山陰本線的深綠色 JR 西日本 87 系暮光特快瑞風號",
+        "caption": "行駛於阿川至特牛之間的暮光特快瑞風號（2022 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/mizukaze-87-sanin-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/mizukaze-87-sanin-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/mizukaze-87-sanin-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "ginga-117-sanyo",
+    "entryId": "west-express-ginga",
+    "title": "JRW 117 West Express Ginga Heta-Tonomi Sanyo Main Line 2021-01-15.jpg",
+    "author": "交通大臣 鉄道チャンネル",
+    "authorUrl": "https://www.youtube.com/channel/UC-MCuWOFCwKYZG1AbxyqpRw",
+    "source": "https://commons.wikimedia.org/wiki/File:JRW_117_West_Express_Ginga_Heta-Tonomi_Sanyo_Main_Line_2021-01-15.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1242283947",
+    "licenseName": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "captured": "2021-01-15",
+    "copy": {
+      "en": {
+        "alt": "Blue JR West WEST EXPRESS GINGA 117 series rounding a curve on the Sanyō Main Line",
+        "caption": "WEST EXPRESS GINGA on the Sanyō Main Line between Heta and Tonomi (2021)"
+      },
+      "ja": {
+        "alt": "山陽本線のカーブを走るJR西日本117系「WEST EXPRESS 銀河」",
+        "caption": "戸田〜富海間を走るWEST EXPRESS 銀河（2021年）"
+      },
+      "zh-TW": {
+        "alt": "駛過山陽本線彎道的藍色 JR 西日本 117 系 WEST EXPRESS 銀河",
+        "caption": "行駛於山陽本線戶田至富海之間的 WEST EXPRESS 銀河（2021 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/ginga-117-sanyo-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/ginga-117-sanyo-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/ginga-117-sanyo-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "originalSource": "https://www.youtube.com/watch?v=rSbD-i3sdWM",
+    "uncropped": true
+  },
+  {
+    "id": "azusa-e353-chuo",
+    "entryId": "jr-azusa-kaiji-fuji",
+    "title": "JRE E353 Chuo Main Line (52522744508).jpg",
+    "author": "Sika_sen_be . from Japan",
+    "authorUrl": "https://www.flickr.com/people/193287896@N06",
+    "source": "https://commons.wikimedia.org/wiki/File:JRE_E353_Chuo_Main_Line_(52522744508).jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1120836303",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "captured": "2022-05-07",
+    "copy": {
+      "en": {
+        "alt": "JR East E353 series Azusa limited express beside a wooded slope on the Chūō Main Line",
+        "caption": "E353 series Azusa on the Chūō Main Line (2022)"
+      },
+      "ja": {
+        "alt": "中央本線の緑の斜面沿いを走るJR東日本E353系の特急あずさ",
+        "caption": "中央本線を走るE353系特急あずさ（2022年）"
+      },
+      "zh-TW": {
+        "alt": "沿中央本線綠色山坡行駛的 JR 東日本 E353 系梓號特急",
+        "caption": "行駛於中央本線的 E353 系梓號特急（2022 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/azusa-e353-chuo-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/azusa-e353-chuo-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/azusa-e353-chuo-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "originalSource": "https://www.flickr.com/photos/193287896@N06/52522744508/"
+  },
+  {
+    "id": "hitachi-e657-joban",
+    "entryId": "jr-hitachi-tokiwa",
+    "title": "Series-E657-K19 Hitachi-20.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:Series-E657-K19_Hitachi-20.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1165878460",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2023-03-16",
+    "copy": {
+      "en": {
+        "alt": "White JR East E657 series Hitachi limited express on a curve between Tōkai and Sawa",
+        "caption": "E657 series Hitachi between Tōkai and Sawa on the Jōban Line (2023)"
+      },
+      "ja": {
+        "alt": "常磐線の東海〜佐和間のカーブを走る白いJR東日本E657系特急ひたち",
+        "caption": "東海〜佐和間を走るE657系特急ひたち（2023年）"
+      },
+      "zh-TW": {
+        "alt": "在常磐線東海至佐和之間駛過彎道的白色 JR 東日本 E657 系日立號",
+        "caption": "行駛於常磐線東海至佐和之間的 E657 系日立號（2023 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/hitachi-e657-joban-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/hitachi-e657-joban-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/hitachi-e657-joban-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "kinugawa-253-tobu",
+    "entryId": "jr-nikko-kinugawa",
+    "title": "JR East E253-1000 series 123.JPG",
+    "author": "天然ガス",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:%E5%A4%A9%E7%84%B6%E3%82%AC%E3%82%B9",
+    "source": "https://commons.wikimedia.org/wiki/File:JR_East_E253-1000_series_123.JPG",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1300288619",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2026-11-08",
+    "copy": {
+      "en": {
+        "alt": "Blue JR East 253-1000 series Kinugawa limited express on the Tōbu Kinugawa Line",
+        "caption": "Blue 253 series Kinugawa No. 2 on the Tōbu Kinugawa Line (2026)"
+      },
+      "ja": {
+        "alt": "東武鬼怒川線を走る青いJR東日本253系1000番台の特急きぬがわ",
+        "caption": "東武鬼怒川線を走る青い253系の特急きぬがわ2号（2026年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於東武鬼怒川線的藍色 JR 東日本 253 系 1000 番台鬼怒川號",
+        "caption": "行駛於東武鬼怒川線的藍色 253 系鬼怒川 2 號（2026 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/kinugawa-253-tobu-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/kinugawa-253-tobu-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/kinugawa-253-tobu-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "wakashio-e257-kasai",
+    "entryId": "jr-sazanami-wakashio",
+    "title": "JRE E257 NB-01 Wakashio Kasairinkai.jpg",
+    "author": "Cassiopeia sweet",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Cassiopeia_sweet",
+    "source": "https://commons.wikimedia.org/wiki/File:JRE_E257_NB-01_Wakashio_Kasairinkai.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1292691758",
+    "licenseName": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1292691758",
+    "captured": "2011-09-11",
+    "copy": {
+      "en": {
+        "alt": "Yellow-fronted JR East E257-500 series Wakashio limited express passing Kasai-Rinkai-kōen Station",
+        "caption": "E257-500 series Wakashio passing Kasai-Rinkai-kōen Station (2011)"
+      },
+      "ja": {
+        "alt": "京葉線の葛西臨海公園駅を通過する黄色い前面のJR東日本E257系500番台の特急わかしお",
+        "caption": "葛西臨海公園駅を通過するE257系500番台の特急わかしお（2011年）"
+      },
+      "zh-TW": {
+        "alt": "通過京葉線葛西臨海公園站的黃色車頭 JR 東日本 E257 系 500 番台若潮號",
+        "caption": "通過葛西臨海公園站的 E257 系 500 番台若潮號（2011 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/wakashio-e257-kasai-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/wakashio-e257-kasai-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/wakashio-e257-kasai-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "sagano-de10-torokko",
+    "entryId": "sagano-romantic-train",
+    "title": "JNR Class DE10 No DE101104 (8062066066).jpg",
+    "author": "Peter Broster",
+    "authorUrl": "https://www.flickr.com/people/32038338@N02",
+    "source": "https://commons.wikimedia.org/wiki/File:JNR_Class_DE10_No_DE101104_(8062066066).jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1213923561",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "captured": "2007-03-24",
+    "copy": {
+      "en": {
+        "alt": "Red and black DE10 1104 diesel locomotive hauling Sagano Scenic Railway carriages",
+        "caption": "Sagano Scenic Railway train hauled by DE10 1104 (2007)"
+      },
+      "ja": {
+        "alt": "赤と黒のDE10 1104号機ディーゼル機関車が牽引する嵯峨野観光鉄道のトロッコ列車",
+        "caption": "DE10 1104が牽引する嵯峨野観光鉄道のトロッコ列車（2007年）"
+      },
+      "zh-TW": {
+        "alt": "由紅黑色 DE10 1104 柴油機車牽引的嵯峨野觀光鐵道小火車",
+        "caption": "由 DE10 1104 牽引的嵯峨野觀光鐵道小火車（2007 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/sagano-de10-torokko-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/sagano-de10-torokko-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/sagano-de10-torokko-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "originalSource": "https://www.flickr.com/photos/remedy451/8062066066/"
+  },
+  {
+    "id": "tateyama-ropeway-snow",
+    "entryId": "tateyama-kurobe",
+    "title": "立山ロープウェイ20220507-IMG 1895.jpg",
+    "author": "くろふね",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Jranar",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A420220507-IMG_1895.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1046907382",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "captured": "2022-05-07",
+    "copy": {
+      "en": {
+        "alt": "Tateyama Ropeway gondola above snow-covered slopes with Kurobe Lake behind it",
+        "caption": "Tateyama Ropeway between Daikanbō and Kurobedaira (May 2022)"
+      },
+      "ja": {
+        "alt": "残雪の斜面と黒部湖を背景に進む立山ロープウェイのゴンドラ",
+        "caption": "大観峰〜黒部平間の立山ロープウェイ（2022年5月）"
+      },
+      "zh-TW": {
+        "alt": "越過殘雪山坡、背景可見黑部湖的立山空中纜車車廂",
+        "caption": "行駛於大觀峰至黑部平間的立山空中纜車（2022 年 5 月）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/tateyama-ropeway-snow-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/tateyama-ropeway-snow-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/tateyama-ropeway-snow-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "tosaden-heartram-3001",
+    "entryId": "kochi-tram",
+    "title": "Tosaden-3001B.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:Tosaden-3001B.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1171605274",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2021-12-27",
+    "copy": {
+      "en": {
+        "alt": "Green, white and orange Tosaden 3001 Heartram II on the Ino Line in Kochi",
+        "caption": "Tosaden 3001 Heartram II between Kagamigawabashi and Hotarubashi (2021)"
+      },
+      "ja": {
+        "alt": "高知の伊野線を走る緑・白・オレンジのとさでん交通3001号ハートラムII",
+        "caption": "鏡川橋〜蛍橋間を走るとさでん交通3001号（2021年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於高知伊野線的綠白橙色土佐電 3001 號 Heartram II",
+        "caption": "行駛於鏡川橋至螢橋之間的土佐電 3001 號（2021 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/tosaden-heartram-3001-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/tosaden-heartram-3001-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/tosaden-heartram-3001-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "sapporo-sirius-1102",
+    "entryId": "sapporo-streetcar",
+    "title": "Sapporo Street Car Type 1100 1102 Sirius 2020-3-23.jpg",
+    "author": "Rsa",
+    "authorUrl": "https://commons.wikimedia.org/wiki/Special:Contributions/Rsa",
+    "source": "https://commons.wikimedia.org/wiki/File:Sapporo_Street_Car_Type_1100_1102_Sirius_2020-3-23.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1264821675",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "captured": "2020-03-23",
+    "copy": {
+      "en": {
+        "alt": "Black and white Sapporo Streetcar 1100 series Sirius tram on a city street",
+        "caption": "Sapporo Streetcar 1100 series Sirius No. 1102 (2020)"
+      },
+      "ja": {
+        "alt": "札幌の市街地を走る白黒の市電1100形シリウス",
+        "caption": "札幌市電1100形シリウス1102号（2020年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於札幌市區街道的黑白色札幌市電 1100 形 Sirius",
+        "caption": "札幌市電 1100 形 Sirius 1102 號（2020 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/sapporo-sirius-1102-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/sapporo-sirius-1102-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/sapporo-sirius-1102-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
   }
 ]
