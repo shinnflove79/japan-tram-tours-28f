@@ -20,6 +20,7 @@ describe('Phase 7-E first photo release', () => {
   it('adds ten unique photo mappings with the responsive WebP sizes and budgets', () => {
     expect(railPhotos).toHaveLength(22)
     expect(new Set(railPhotos.map((photo) => photo.entryId)).size).toBe(22)
+    expect(getRailPhoto('sagano-romantic-train', 'en')?.authorUrl).toBe('https://commons.wikimedia.org/wiki/Special:PermanentLink/1213923561')
     for (const id of selected) {
       const photo = getRailPhoto(id, 'en')!
       expect(photo.author).toBeTruthy()
