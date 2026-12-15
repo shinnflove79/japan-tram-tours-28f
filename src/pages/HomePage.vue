@@ -10,13 +10,13 @@
     <section id="route-explorer" class="border-y border-gray-200 bg-white px-4 py-6 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-7xl">
         <h2 class="font-heading text-2xl font-bold text-primary sm:text-3xl">{{ $t('home.byLocationTitle') }}</h2>
-        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5" role="search" :aria-label="$t('home.byLocationTitle')">
+        <div class="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(21rem,1.35fr)]" role="search" :aria-label="$t('home.byLocationTitle')">
           <input
             v-model="searchKeyword"
             type="search"
             :aria-label="$t('home.filters.searchLabel')"
             :placeholder="$t('home.filters.searchPlaceholder')"
-            class="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm lg:col-span-2"
+            class="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm"
           />
           <select v-model="selectedRegion" :aria-label="$t('home.filters.regionLabel')" class="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm">
             <option value="all">{{ $t('home.filters.allRegions') }}</option>
