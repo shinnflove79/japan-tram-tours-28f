@@ -18,8 +18,8 @@ const budgets = { card: 80_000, medium: 130_000, detail: 200_000 }
 
 describe('Phase 7-E first photo release', () => {
   it('adds ten unique photo mappings with the responsive WebP sizes and budgets', () => {
-    expect(railPhotos).toHaveLength(22)
-    expect(new Set(railPhotos.map((photo) => photo.entryId)).size).toBe(22)
+    expect(railPhotos.filter(photo => selected.includes(photo.entryId))).toHaveLength(10)
+    expect(new Set(railPhotos.map((photo) => photo.entryId)).size).toBe(railPhotos.length)
     expect(getRailPhoto('sagano-romantic-train', 'en')?.authorUrl).toBe('https://commons.wikimedia.org/wiki/Special:PermanentLink/1213923561')
     for (const id of selected) {
       const photo = getRailPhoto(id, 'en')!

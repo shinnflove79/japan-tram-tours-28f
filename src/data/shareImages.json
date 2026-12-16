@@ -9,14 +9,10 @@
     "jr-nikko-kinugawa",
     "kagoshima-tram",
     "kitaro-train",
-    "kotoden",
-    "kumamoto-tram",
     "okayama-tram",
     "sagano-romantic-train",
     "sapporo-streetcar",
-    "sl-yamaguchi",
     "toden-arakawa",
-    "toyama-chiho",
     "west-express-ginga"
   ],
   "photoIds": {
@@ -30,7 +26,15 @@
     "jr-hitachi-tokiwa": "hitachi-e657-joban",
     "jr-sazanami-wakashio": "wakashio-e257-kasai",
     "tateyama-kurobe": "tateyama-ropeway-snow",
-    "kochi-tram": "tosaden-heartram-3001"
+    "kochi-tram": "tosaden-heartram-3001",
+    "izukyu-saphir-odoriko": "saphir-e261-izu",
+    "jr-odoriko": "odoriko-e257-tokaido",
+    "jr-kusatsu-shima": "kusatsu-e257-takasaki",
+    "jr-east-holiday-express": "ome-okutama-station",
+    "kotoden": "kotoden-1087-kotohira",
+    "kumamoto-tram": "kumamoto-tram-9702",
+    "toyama-chiho": "toyama-chiho-10034",
+    "sl-yamaguchi": "sl-yamaguchi-tsuwano-station"
   },
   "illustrationAlt": {
     "en": "Generic railway illustration. This is not a photograph of the actual train.",

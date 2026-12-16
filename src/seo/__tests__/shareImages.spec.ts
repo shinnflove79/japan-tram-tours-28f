@@ -7,9 +7,9 @@ import { updateDocumentHead } from '@/seo/documentHead'
 const illustrations = [
   'berumonta-train', 'detective-conan-train', 'eizan-rail', 'hakodate-tram', 'hello-kitty-haruka',
   'hiroshima-electric', 'jr-nikko-kinugawa',
-  'kagoshima-tram', 'kitaro-train', 'kotoden',
-  'kumamoto-tram', 'okayama-tram', 'sagano-romantic-train', 'sapporo-streetcar', 'sl-yamaguchi',
-  'toden-arakawa', 'toyama-chiho', 'west-express-ginga',
+  'kagoshima-tram', 'kitaro-train',
+  'okayama-tram', 'sagano-romantic-train', 'sapporo-streetcar',
+  'toden-arakawa', 'west-express-ginga',
 ]
 const photos = [
   ['hakone-tozan', 'hakone-deyama-103', 'Kuroc622', 'CC0 1.0'],
@@ -23,6 +23,14 @@ const photos = [
   ["jr-sazanami-wakashio","wakashio-e257-kasai","Cassiopeia sweet","Public domain"],
   ["tateyama-kurobe","tateyama-ropeway-snow","くろふね","CC BY 4.0"],
   ["kochi-tram","tosaden-heartram-3001","MaedaAkihiko","CC BY-SA 4.0"],
+  ["izukyu-saphir-odoriko","saphir-e261-izu","MaedaAkihiko","CC BY-SA 4.0"],
+  ["jr-odoriko","odoriko-e257-tokaido","MaedaAkihiko","CC BY-SA 4.0"],
+  ["jr-kusatsu-shima","kusatsu-e257-takasaki","MaedaAkihiko","CC BY-SA 4.0"],
+  ["jr-east-holiday-express","ome-okutama-station","Rory trains","CC BY-SA 4.0"],
+  ["kotoden","kotoden-1087-kotohira","MaedaAkihiko","CC BY-SA 4.0"],
+  ["kumamoto-tram","kumamoto-tram-9702","継之助","CC BY-SA 3.0"],
+  ["toyama-chiho","toyama-chiho-10034","LERK","CC BY-SA 3.0"],
+  ["sl-yamaguchi","sl-yamaguchi-tsuwano-station","そらみみ","CC BY-SA 4.0"],
 ]
 const locales = [
   ['en', 'not a photograph'],
@@ -52,10 +60,10 @@ describe('Phase 7-C rail sharing metadata', () => {
     }
   })
 
-  it('keeps the homepage and a protected pilot on their existing sharing assets', () => {
+  it('keeps the homepage and the Resort 21 pilot on its existing sharing asset', () => {
     expect(getPageMetadata('/', 'en')?.image).toBe(origin + '/images/hero-home.jpg')
-    const pilot = { ...content, image: '/images/trams/jr-odoriko-illustration.png' }
-    const meta = getPageMetadata('/tram/jr-odoriko', 'zh-TW', pilot)!
+    const pilot = { ...content, image: '/images/trams/izukyu-resort21-illustration.png' }
+    const meta = getPageMetadata('/tram/izukyu-resort21', 'zh-TW', pilot)!
     expect(meta.image).toBe(origin + pilot.image)
     expect(meta.shareImage).toBeUndefined()
   })

@@ -950,5 +950,564 @@
         "height": 720
       }
     }
+  },
+  {
+    "id": "saphir-e261-izu",
+    "entryId": "izukyu-saphir-odoriko",
+    "title": "JRE-Series-E261 RS2.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:JRE-Series-E261_RS2.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1220021399",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2021-09-10",
+    "copy": {
+      "en": {
+        "alt": "Blue JR East E261 series SAPHIR ODORIKO on the Izu Kyuko Line",
+        "caption": "E261 series SAPHIR ODORIKO, Katase-Shirata to Izu-Inatori (2021)"
+      },
+      "ja": {
+        "alt": "伊豆急行線を走る青いJR東日本E261系サフィール踊り子",
+        "caption": "片瀬白田〜伊豆稲取間のE261系サフィール踊り子（2021年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於伊豆急行線的藍色 JR 東日本 E261 系 SAPHIR 踊子號",
+        "caption": "片瀨白田至伊豆稻取間的 E261 系 SAPHIR 踊子號（2021 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/saphir-e261-izu-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/saphir-e261-izu-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/saphir-e261-izu-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "resort21-kurofune-coast",
+    "entryId": "izukyu-resort21",
+    "title": "Izukyu Resort21 Kurofune Kawana Futo.jpg",
+    "author": "Cassiopeia sweet",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Cassiopeia_sweet",
+    "source": "https://commons.wikimedia.org/wiki/File:Izukyu_Resort21_Kurofune_Kawana_Futo.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1283363402",
+    "licenseName": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1283363402",
+    "captured": "2010-03-30",
+    "copy": {
+      "en": {
+        "alt": "Distant black Resort 21 train along the coast between Kawana and Futo",
+        "caption": "Coastal scenery between Kawana and Futo, with the Resort 21 Kurofune in the distance (2010)"
+      },
+      "ja": {
+        "alt": "川奈〜富戸間の海沿いを走る黒船電車を遠くから撮影した風景",
+        "caption": "川奈〜富戸間の沿線風景。遠景にリゾート21の黒船電車（2010年）"
+      },
+      "zh-TW": {
+        "alt": "川奈至富戶間的海岸景色，遠處可見黑色 Resort 21 黑船電車",
+        "caption": "川奈至富戶間的沿線實景，遠處可見 Resort 21 黑船電車（2010 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/resort21-kurofune-coast-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/resort21-kurofune-coast-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/resort21-kurofune-coast-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "odoriko-e257-tokaido",
+    "entryId": "jr-odoriko",
+    "title": "Series-E257-2000 NA05 Odoriko-EXP.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:Series-E257-2000_NA05_Odoriko-EXP.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1027222987",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2022-02-06",
+    "copy": {
+      "en": {
+        "alt": "JR East E257-2000 series Odoriko limited express on the Tōkaidō Main Line",
+        "caption": "E257-2000 series Odoriko, Kawasaki to Yokohama (2022)"
+      },
+      "ja": {
+        "alt": "東海道本線を走るJR東日本E257系2000番台の特急踊り子",
+        "caption": "川崎〜横浜間のE257系2000番台の特急踊り子（2022年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於東海道本線的 JR 東日本 E257 系 2000 番台舞女號",
+        "caption": "川崎至橫濱間的 E257 系 2000 番台舞女號（2022 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/odoriko-e257-tokaido-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/odoriko-e257-tokaido-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/odoriko-e257-tokaido-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "kusatsu-e257-takasaki",
+    "entryId": "jr-kusatsu-shima",
+    "title": "Series E257-5500 OM-53 Kusatsu-Shima-2.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:Series_E257-5500_OM-53_Kusatsu-Shima-2.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1131054875",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2023-05-28",
+    "copy": {
+      "en": {
+        "alt": "JR East E257-5500 series Kusatsu-Shima limited express on the Takasaki Line",
+        "caption": "E257-5500 series Kusatsu-Shima, Miyahara to Ōmiya (2023)"
+      },
+      "ja": {
+        "alt": "高崎線を走るJR東日本E257系5500番台の特急草津・四万",
+        "caption": "宮原〜大宮間のE257系5500番台の特急草津・四万（2023年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於高崎線的 JR 東日本 E257 系 5500 番台草津・四萬號",
+        "caption": "宮原至大宮間的 E257 系 5500 番台草津・四萬號（2023 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/kusatsu-e257-takasaki-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/kusatsu-e257-takasaki-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/kusatsu-e257-takasaki-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "haruka-kansai-airport-platforms",
+    "entryId": "hello-kitty-haruka",
+    "title": "Kansai-airport station platform.jpg",
+    "author": "Niiryoku2910",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Niiryoku2910",
+    "source": "https://commons.wikimedia.org/wiki/File:Kansai-airport_station_platform.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1197518621",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-05-04",
+    "copy": {
+      "en": {
+        "alt": "JR West and Nankai platforms at Kansai-Airport Station",
+        "caption": "Kansai-Airport Station platforms, with a Nankai train in view (2025)"
+      },
+      "ja": {
+        "alt": "関西空港駅のJR西日本と南海電鉄のホーム",
+        "caption": "南海電車が見える関西空港駅のホーム（2025年）"
+      },
+      "zh-TW": {
+        "alt": "關西機場站的 JR 西日本與南海電鐵月台",
+        "caption": "可見南海電車的關西機場站月台實景（2025 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/haruka-kansai-airport-platforms-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/haruka-kansai-airport-platforms-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/haruka-kansai-airport-platforms-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "berumonta-himi-station",
+    "entryId": "berumonta-train",
+    "title": "JRW Himi-STA.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:JRW_Himi-STA.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1029622169",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2022-05-02",
+    "copy": {
+      "en": {
+        "alt": "Exterior of JR West Himi Station on the Himi Line",
+        "caption": "Himi Station on the JR Himi Line (2022)"
+      },
+      "ja": {
+        "alt": "JR氷見線の氷見駅の駅舎外観",
+        "caption": "JR氷見線の氷見駅（2022年）"
+      },
+      "zh-TW": {
+        "alt": "JR 冰見線的冰見站站舍外觀",
+        "caption": "JR 冰見線冰見站實景（2022 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/berumonta-himi-station-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/berumonta-himi-station-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/berumonta-himi-station-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "hiroden-green-mover-1010",
+    "entryId": "hiroshima-electric",
+    "title": "Hiroden Series1000-1010.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:Hiroden_Series1000-1010.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1299055749",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2022-10-04",
+    "copy": {
+      "en": {
+        "alt": "Green Hiroden 1000 series car 1010 on the Ujina Line",
+        "caption": "Hiroden GREEN MOVER LEX 1010 on the Ujina Line (2022)"
+      },
+      "ja": {
+        "alt": "宇品線を走る広島電鉄1000形1010号車",
+        "caption": "広島電鉄宇品線のGREEN MOVER LEX 1010号車（2022年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於宇品線的綠色廣島電鐵 1000 型 1010 號車",
+        "caption": "廣島電鐵宇品線的 GREEN MOVER LEX 1010 號車（2022 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/hiroden-green-mover-1010-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/hiroden-green-mover-1010-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/hiroden-green-mover-1010-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "ome-okutama-station",
+    "entryId": "jr-east-holiday-express",
+    "title": "Okutama Station building 1.jpg",
+    "author": "Rory trains",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Rory_trains",
+    "source": "https://commons.wikimedia.org/wiki/File:Okutama_Station_building_1.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/920854646",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2021-09-23",
+    "copy": {
+      "en": {
+        "alt": "Exterior of JR East Okutama Station on the Ōme Line",
+        "caption": "Okutama Station on the JR Ōme Line (2021)"
+      },
+      "ja": {
+        "alt": "JR青梅線の奥多摩駅の駅舎外観",
+        "caption": "JR青梅線の奥多摩駅（2021年）"
+      },
+      "zh-TW": {
+        "alt": "JR 青梅線的奧多摩站站舍外觀",
+        "caption": "JR 青梅線奧多摩站實景（2021 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/ome-okutama-station-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/ome-okutama-station-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/ome-okutama-station-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "kotoden-1087-kotohira",
+    "entryId": "kotoden",
+    "title": "Kotoden-Type1080-1087.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:Kotoden-Type1080-1087.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1139307239",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2018-09-07",
+    "copy": {
+      "en": {
+        "alt": "Kotoden 1080 series car 1087 on the Kotohira Line",
+        "caption": "Kotoden 1080 series, Takamatsu-Chikkō to Kataharamachi (2018)"
+      },
+      "ja": {
+        "alt": "琴平線を走ることでん1080形1087号車",
+        "caption": "高松築港〜片原町間のことでん1080形（2018年）"
+      },
+      "zh-TW": {
+        "alt": "行駛於琴平線的琴電 1080 型 1087 號車",
+        "caption": "高松築港至片原町間的琴電 1080 型列車（2018 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/kotoden-1087-kotohira-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/kotoden-1087-kotohira-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/kotoden-1087-kotohira-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "kumamoto-tram-9702",
+    "entryId": "kumamoto-tram",
+    "title": "Kumamoto City Tram 9702.jpg",
+    "author": "継之助",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:%E7%B6%99%E4%B9%8B%E5%8A%A9",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumamoto_City_Tram_9702.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1143072829",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "captured": "2015-08-04",
+    "copy": {
+      "en": {
+        "alt": "Kumamoto City Tram 9700 series car 9702",
+        "caption": "Kumamoto City Tram 9702 (2015)"
+      },
+      "ja": {
+        "alt": "熊本市電9700形9702号車",
+        "caption": "熊本市電9702号車（2015年）"
+      },
+      "zh-TW": {
+        "alt": "熊本市電 9700 型 9702 號車",
+        "caption": "熊本市電 9702 號車（2015 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/kumamoto-tram-9702-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/kumamoto-tram-9702-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/kumamoto-tram-9702-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "toyama-chiho-10034",
+    "entryId": "toyama-chiho",
+    "title": "Toyama-chihou-railway-10034.jpg",
+    "author": "LERK",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:LERK",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyama-chihou-railway-10034.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1271037676",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "captured": "2006-07-23",
+    "copy": {
+      "en": {
+        "alt": "Historical photograph of Toyama Chihō Railway 10030 series car 10034",
+        "caption": "Toyama Chihō Railway 10034, historical photograph (2006)"
+      },
+      "ja": {
+        "alt": "富山地方鉄道10030形10034号車の記録写真",
+        "caption": "富山地方鉄道10034号車の記録写真（2006年）"
+      },
+      "zh-TW": {
+        "alt": "富山地方鐵道 10030 型 10034 號車的歷史照片",
+        "caption": "富山地方鐵道 10034 號車歷史實拍（2006 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/toyama-chiho-10034-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/toyama-chiho-10034-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/toyama-chiho-10034-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "eizan-demachiyanagi-platforms",
+    "entryId": "eizan-rail",
+    "title": "Demechi yanagi platforms 20200612.jpg",
+    "author": "Hahifuheho",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Hahifuheho",
+    "source": "https://commons.wikimedia.org/wiki/File:Demechi_yanagi_platforms_20200612.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1261922016",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "captured": "2020-06-12",
+    "copy": {
+      "en": {
+        "alt": "Eizan Electric Railway platforms at Demachiyanagi Station",
+        "caption": "Eizan Electric Railway platforms at Demachiyanagi (2020)"
+      },
+      "ja": {
+        "alt": "出町柳駅の叡山電車のホーム",
+        "caption": "叡山電車の出町柳駅ホーム（2020年）"
+      },
+      "zh-TW": {
+        "alt": "出町柳站的叡山電鐵月台",
+        "caption": "叡山電鐵出町柳站月台實景（2020 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/eizan-demachiyanagi-platforms-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/eizan-demachiyanagi-platforms-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/eizan-demachiyanagi-platforms-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "sl-yamaguchi-tsuwano-station",
+    "entryId": "sl-yamaguchi",
+    "title": "Tsuwano Station from south side 2.jpg",
+    "author": "そらみみ",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:%E3%81%9D%E3%82%89%E3%81%BF%E3%81%BF",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsuwano_Station_from_south_side_2.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1030495579",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2017-05-03",
+    "copy": {
+      "en": {
+        "alt": "Tracks and buildings at JR Tsuwano Station viewed from the south",
+        "caption": "Tsuwano Station and tracks, viewed from the south (2017)"
+      },
+      "ja": {
+        "alt": "南側から望むJR津和野駅の線路と駅構内",
+        "caption": "南側から見た津和野駅と線路（2017年）"
+      },
+      "zh-TW": {
+        "alt": "從南側眺望 JR 津和野站的軌道與站區",
+        "caption": "津和野站與軌道的南側實景（2017 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/sl-yamaguchi-tsuwano-station-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/sl-yamaguchi-tsuwano-station-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/sl-yamaguchi-tsuwano-station-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
   }
 ]
