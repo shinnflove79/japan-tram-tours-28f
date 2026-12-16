@@ -54,10 +54,10 @@ describe('card image presentation', () => {
 
   it('keeps the railway click event and visible disclaimer when artwork is used', async () => {
     vi.mocked(trackTramCard).mockClear()
-    const card = renderCard('en', 'toden-arakawa')
+    const card = renderCard('en', 'okayama-tram')
     expect(card.get('img').attributes('alt')).toContain('not a photo')
     expect(card.text()).toContain(card.get('img').attributes('alt'))
     await card.getComponent(RouterLinkStub).trigger('click')
-    expect(trackTramCard).toHaveBeenCalledWith(expect.objectContaining({ tram_id: 'toden-arakawa' }))
+    expect(trackTramCard).toHaveBeenCalledWith(expect.objectContaining({ tram_id: 'okayama-tram' }))
   })
 })

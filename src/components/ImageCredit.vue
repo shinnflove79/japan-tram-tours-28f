@@ -3,10 +3,11 @@
     <span :class="compact ? 'block' : undefined">
       {{ copy.photoBy }} <a class="underline" :href="photo.authorUrl">{{ photo.author }}</a>
       · <a class="underline" rel="license" :href="photo.licenseUrl">{{ photo.licenseName }}</a>
-      · <a class="underline" :href="photo.source">{{ compact ? sourceLabel : copy.source }}</a>.
+      · <a class="underline" :href="photo.source">{{ 'showTitleInCredit' in photo && photo.showTitleInCredit ? photo.title : compact ? sourceLabel : copy.source }}</a>.
     </span>
     {{ 'uncropped' in photo && photo.uncropped ? copy.uncropped : copy.changes }}
     <span v-if="'framed' in photo && photo.framed">{{ copy.frame }}</span>
+    <span v-if="'faceAnonymized' in photo && photo.faceAnonymized">{{ copy.faceAnonymized }}</span>
   </p>
 </template>
 

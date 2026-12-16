@@ -12,7 +12,8 @@
     "publishedSource": "Original publication",
     "share": "Share JPEG",
     "shareChanges": "The share JPEG is resized and captioned under the same photo rights shown above.",
-    "uncropped": "Resized and converted to WebP."
+    "uncropped": "Resized and converted to WebP.",
+    "faceAnonymized": "The driver's face was anonymized."
   },
   "ja": {
     "title": "写真の出典とライセンス",
@@ -27,7 +28,8 @@
     "publishedSource": "最初の公開元",
     "share": "共有用 JPEG",
     "shareChanges": "共有用JPEGは縮小し説明を加えたもので、上記の写真の権利表示が適用されます。",
-    "uncropped": "サイズ変更とWebPへの変換を行っています。"
+    "uncropped": "サイズ変更とWebPへの変換を行っています。",
+    "faceAnonymized": "運転士の顔にぼかしを加えています。"
   },
   "zh-TW": {
     "title": "圖片來源與授權",
@@ -42,6 +44,7 @@
     "publishedSource": "原始發布來源",
     "share": "分享用 JPEG",
     "shareChanges": "分享用 JPEG 已縮放並加註說明，適用上方所列的照片權利條件。",
-    "uncropped": "已調整尺寸並轉換為 WebP。"
+    "uncropped": "已調整尺寸並轉換為 WebP。",
+    "faceAnonymized": "已將駕駛的臉部匿名化。"
   }
 }

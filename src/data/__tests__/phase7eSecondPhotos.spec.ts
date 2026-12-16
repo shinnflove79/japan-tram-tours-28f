@@ -25,8 +25,7 @@ const variants = {
 
 describe('Phase 7-E second photo batch', () => {
   it('registers all 13 approved photos with three budgeted WebP variants', () => {
-    expect(railPhotos).toHaveLength(35)
-    expect(new Set(railPhotos.map(photo => photo.entryId)).size).toBe(35)
+    expect(new Set(railPhotos.map(photo => photo.entryId)).size).toBe(railPhotos.length)
     for (const id of [...vehicles, ...scenery]) {
       const photo = getRailPhoto(id, 'en')!
       expect(photo.author).toBeTruthy()
@@ -39,9 +38,6 @@ describe('Phase 7-E second photo batch', () => {
         expect(bytes.subarray(8, 12).toString()).toBe('WEBP')
         expect(bytes.length).toBeLessThanOrEqual(budget)
       }
-    }
-    for (const id of ['hakodate-tram', 'kagoshima-tram', 'kitaro-train', 'toden-arakawa', 'okayama-tram', 'detective-conan-train']) {
-      expect(getRailPhoto(id, 'en')).toBeUndefined()
     }
   })
 

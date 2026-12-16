@@ -1509,5 +1509,222 @@
         "height": 720
       }
     }
+  },
+  {
+    "id": "jrw-tottori-north",
+    "entryId": "detective-conan-train",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "licenseName": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "captured": "2025-09-28",
+    "copy": {
+      "en": {
+        "alt": "Tottori Station sign on the station building at the north exit",
+        "caption": "North side of Tottori Station, a stop on the Super Hakuto route, photographed in 2025."
+      },
+      "ja": {
+        "alt": "鳥取駅北口の駅舎と駅名表示",
+        "caption": "特急スーパーはくとが停車する鳥取駅北口の駅舎（2025年撮影）。"
+      },
+      "zh-TW": {
+        "alt": "鳥取站北口站房與站名標示",
+        "caption": "特急超級白兔號停靠的鳥取站北口站房，攝於 2025 年。"
+      }
+    },
+    "title": "JRW Tottori-STA North.jpg",
+    "author": "MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:JRW_Tottori-STA_North.jpg",
+    "revision": "https://commons.wikimedia.org/w/index.php?oldid=1227395346",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/jrw-tottori-north-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/jrw-tottori-north-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/jrw-tottori-north-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "jrw-sakai-yumigahama",
+    "entryId": "kitaro-train",
+    "authorUrl": "https://commons.wikimedia.org/w/index.php?oldid=1290895502",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "captured": "2007-03-21",
+    "copy": {
+      "en": {
+        "alt": "Yumigahama Station building on the JR Sakai Line",
+        "caption": "Yumigahama Station on the JR Sakai Line, photographed in 2007. Station exterior."
+      },
+      "ja": {
+        "alt": "JR境線・弓ケ浜駅の駅舎",
+        "caption": "JR境線・弓ケ浜駅の駅舎（2007年撮影）。"
+      },
+      "zh-TW": {
+        "alt": "JR 境線弓濱站（弓ケ浜駅）站舍",
+        "caption": "JR 境線弓濱站（弓ケ浜駅）站舍外觀，攝於 2007 年。"
+      }
+    },
+    "title": "境線弓ヶ浜駅.JPG",
+    "author": "ナダテ",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A2%83%E7%B7%9A%E5%BC%93%E3%83%B6%E6%B5%9C%E9%A7%85.JPG",
+    "revision": "https://commons.wikimedia.org/w/index.php?oldid=1290895502",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/jrw-sakai-yumigahama-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/jrw-sakai-yumigahama-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/jrw-sakai-yumigahama-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "showTitleInCredit": true
+  },
+  {
+    "id": "hakodate-car-530",
+    "entryId": "hakodate-tram",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Kuroc622",
+    "licenseName": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "captured": "2019-01-27",
+    "copy": {
+      "en": {
+        "alt": "Brown-and-green Hakodate tram 530 near Keibajō-mae",
+        "caption": "Hakodate tram 530 between Fukaborichō and Keibajō-mae in 2019."
+      },
+      "ja": {
+        "alt": "競馬場前付近を走る茶色と緑の函館市電530号車",
+        "caption": "深堀町・競馬場前間を走る函館市電530号車（2019年撮影）。"
+      },
+      "zh-TW": {
+        "alt": "行經競馬場前附近的棕綠色函館市電 530 號車",
+        "caption": "函館市電 530 號車行駛於深堀町與競馬場前之間，攝於 2019 年。"
+      }
+    },
+    "title": "Hakodate city car 530 in Keibajomae.jpg",
+    "author": "Kuroc622",
+    "source": "https://commons.wikimedia.org/wiki/File:Hakodate_city_car_530_in_Keibajomae.jpg",
+    "revision": "https://commons.wikimedia.org/w/index.php?oldid=1290920288",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/hakodate-car-530-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/hakodate-car-530-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/hakodate-car-530-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "kagoshima-shiyakusho-tracks",
+    "entryId": "kagoshima-tram",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:%E3%81%9D%E3%82%89%E3%81%BF%E3%81%BF",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "captured": "2018-05-04",
+    "copy": {
+      "en": {
+        "alt": "Tram tracks viewed from Shiyakusho-mae stop in Kagoshima",
+        "caption": "View toward Asahidōri from Shiyakusho-mae tram stop in 2018."
+      },
+      "ja": {
+        "alt": "鹿児島市電の市役所前停留場から見た線路",
+        "caption": "市役所前停留場のホームから朝日通方面を望む（2018年撮影）。"
+      },
+      "zh-TW": {
+        "alt": "從鹿兒島市電市役所前站望向朝日通的軌道",
+        "caption": "從鹿兒島市電市役所前站月台望向朝日通，攝於 2018 年。"
+      }
+    },
+    "title": "View from platform of Shiyakusho-mae Station (Kagoshima City Tram).jpg",
+    "author": "そらみみ",
+    "source": "https://commons.wikimedia.org/wiki/File:View_from_platform_of_Shiyakusho-mae_Station_(Kagoshima_City_Tram).jpg",
+    "revision": "https://commons.wikimedia.org/w/index.php?oldid=1167394627",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/kagoshima-shiyakusho-tracks-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/kagoshima-shiyakusho-tracks-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/kagoshima-shiyakusho-tracks-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "toden-8906-arakawa",
+    "entryId": "toden-arakawa",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:DAJF",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "captured": "2016-04-23",
+    "copy": {
+      "en": {
+        "alt": "Pink-and-white Toei tram 8906 at Arakawa-shakomae",
+        "caption": "Toei Arakawa Line tram 8906 at Arakawa-shakomae, photographed in 2016."
+      },
+      "ja": {
+        "alt": "荒川車庫前停留場のピンクと白の都電8906号車",
+        "caption": "荒川車庫前の都電荒川線8906号車（2016年撮影）。"
+      },
+      "zh-TW": {
+        "alt": "停靠荒川車庫前站的粉白色都電荒川線 8906 號車",
+        "caption": "都電荒川線 8906 號車停靠荒川車庫前站，攝於 2016 年。"
+      }
+    },
+    "title": "Toei 8900 8906 Arakawa-shakomae 20160423.JPG",
+    "author": "DAJF",
+    "source": "https://commons.wikimedia.org/wiki/File:Toei_8900_8906_Arakawa-shakomae_20160423.JPG",
+    "revision": "https://commons.wikimedia.org/w/index.php?oldid=1314700133",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/toden-8906-arakawa-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/toden-8906-arakawa-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/toden-8906-arakawa-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "faceAnonymized": true
   }
 ]
