@@ -241,9 +241,9 @@
       </div>
     </section>
 
-    <section id="featured-routes" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+    <section id="featured-routes" class="py-4 sm:py-20 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto">
-        <div class="text-center mb-12">
+        <div class="text-center mb-5 sm:mb-8">
           <h2 class="font-heading text-4xl sm:text-5xl font-bold text-primary mb-4">{{ $t('home.featuredTitle') }}</h2>
           <p class="font-body text-lg text-gray-600 max-w-2xl mx-auto">
             {{ $t('home.featuredDescription') }}
@@ -530,8 +530,8 @@ const filteredTrams = computed(() => {
 })
 
 const featuredIds = [
-  'hakone-tozan', 'arashiyama-tram', 'nagasaki-streetcar', 'matsumoto-tram',
-  'jr-inaho-shirayuki', 'aso-railway', 'enoden',
+  'twilight-express-mizukaze', 'izukyu-saphir-odoriko', 'west-express-ginga',
+  'sagano-romantic-train', 'hakone-tozan', 'izukyu-resort21', 'enoden',
 ]
 const featuredTrams = computed(() => {
   const byId = new Map(allTrams.value.map(tram => [tram.id, tram]))
