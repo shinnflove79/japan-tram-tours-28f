@@ -1726,5 +1726,49 @@
       }
     },
     "faceAnonymized": true
+  },
+  {
+    "id": "okaden-chunagon-tracks",
+    "entryId": "okayama-tram",
+    "authorUrl": "https://commons.wikimedia.org/w/index.php?oldid=1255000704",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "captured": "2009-01-02",
+    "copy": {
+      "en": {
+        "alt": "Curving tram tracks near Chūnagon stop in Okayama",
+        "caption": "Okayama Electric Tramway tracks near Chūnagon stop, photographed in 2009."
+      },
+      "ja": {
+        "alt": "岡山市の中納言停留場付近でカーブする路面電車の線路",
+        "caption": "岡山電気軌道・中納言停留場付近の線路（2009年撮影）。"
+      },
+      "zh-TW": {
+        "alt": "岡山市中納言電車站附近彎曲的路面電車軌道",
+        "caption": "岡山電氣軌道中納言電車站附近的軌道，攝於 2009 年。"
+      }
+    },
+    "title": "Okaden Chunagon 01.jpg",
+    "author": "VZP10224",
+    "source": "https://commons.wikimedia.org/wiki/File:Okaden_Chunagon_01.jpg",
+    "revision": "https://commons.wikimedia.org/w/index.php?oldid=1255000704",
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/okaden-chunagon-tracks-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/okaden-chunagon-tracks-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/okaden-chunagon-tracks-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "showTitleInCredit": true
   }
 ]

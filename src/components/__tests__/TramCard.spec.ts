@@ -52,12 +52,22 @@ describe('card image presentation', () => {
     expect(trackTramCard).not.toHaveBeenCalled()
   })
 
-  it('keeps the railway click event and visible disclaimer when artwork is used', async () => {
+  it('keeps the railway click event with the credited Okayama street scene', async () => {
     vi.mocked(trackTramCard).mockClear()
     const card = renderCard('en', 'okayama-tram')
-    expect(card.get('img').attributes('alt')).toContain('not a photo')
-    expect(card.text()).toContain(card.get('img').attributes('alt'))
+    const photo = getRailPhoto('okayama-tram', 'en')!
+    expect(card.get('img').attributes()).toMatchObject({ src: photo.variants.card.src, alt: photo.alt })
+    expect(card.text()).toContain(photo.caption)
+    expect(card.get('[rel="license"]').attributes('href')).toBe(photo.licenseUrl)
     await card.getComponent(RouterLinkStub).trigger('click')
     expect(trackTramCard).toHaveBeenCalledWith(expect.objectContaining({ tram_id: 'okayama-tram' }))
+  })
+
+  it.each([
+    ['en', 'Okayama, Chugoku'],
+    ['ja', '岡山市、中国地方'],
+    ['zh-TW', '岡山市，中國地方'],
+  ] as const)('shows the Okayama locality in %s', (locale, location) => {
+    expect(renderCard(locale, 'okayama-tram').text()).toContain(location)
   })
 })
