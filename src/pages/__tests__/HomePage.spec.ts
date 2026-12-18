@@ -50,3 +50,29 @@ describe('homepage curated railway list', () => {
     }
   })
 })
+
+it.each([
+  ['en', '', 'Nankoku', 'Tosa City', 'FUJI EXCURSION'],
+  ['ja', '/ja', 'いの町', '土佐市', '富士回遊'],
+  ['zh-TW', '/zh-tw', '南國市', '土佐市', '甲斐路號'],
+] as const)('searches verified places and service aliases in %s', async (locale, prefix, place, obsolete, name) => {
+  const wrapper = mount(HomePage, {
+    global: {
+      plugins: [createI18n({ legacy: false, locale, messages: { en, ja, 'zh-TW': zhTW } })],
+      stubs: { RouterLink: RouterLinkStub, HeroSection: true },
+    },
+  })
+  const input = wrapper.get('#route-explorer input[type="search"]')
+  const routes = () => wrapper.get('#route-explorer').findAllComponents(RouterLinkStub).map((link: { props: (key: 'to') => string | { path?: string } }) => routePath(link.props('to')))
+  try {
+    await input.setValue(place)
+    expect(routes()).toContain(prefix + '/tram/kochi-tram')
+    await input.setValue(obsolete)
+    expect(routes()).not.toContain(prefix + '/tram/kochi-tram')
+    await input.setValue(name)
+    expect(routes()).toContain(prefix + '/tram/jr-azusa-kaiji-fuji')
+  } finally {
+    await input.setValue('')
+    wrapper.unmount()
+  }
+})

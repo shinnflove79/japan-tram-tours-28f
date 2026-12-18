@@ -477,10 +477,10 @@
     },
     "kotoden": {
       "name": "Kotoden",
-      "location": "Takamatsu city",
-      "description": "A local tram network noted for its retro livery and cultural routes.",
-      "route": "Multiple city lines",
-      "operatingHours": "5:00 AM - 12:00 AM",
+      "location": "Kagawa Prefecture · Takamatsu, Kotohira, Nagao and Shido",
+      "description": "Kotoden is a regional railway in Kagawa Prefecture. Its Kotohira, Nagao and Shido lines connect Takamatsu with surrounding communities.",
+      "route": "Kotohira Line: Takamatsu-Chikko to Kotoden-Kotohira. Nagao Line trains reach Nagao from Takamatsu-Chikko via Kawaramachi. Shido Line: Kawaramachi to Kotoden-Shido.",
+      "operatingHours": "Check the operator’s route map and timetable for each line.",
       "history": "Serving Shikoku since 1948, Kotoden is a regional icon.",
       "highlights": [
         "Retro traincolors",
@@ -920,18 +920,18 @@
     },
     "kochiTram": {
       "name": "Kochi Tram (Tosaden)",
-      "location": "Kochi, Shikoku",
-      "description": "Tosaden Traffic runs east–west services toward Gomen and Ino and a north–south route between Kochi Station and Sambashi.",
+      "location": "Kochi, Nankoku and Ino, Kochi Prefecture",
+      "description": "Tosaden Traffic operates the tram network in Kochi and Nankoku cities and Ino Town, Kochi Prefecture.",
       "route": "East–west: Gomen and Ino directions. North–south: Kochi Station and Sambashi direction. Check signposted transfer stops.",
       "operatingHours": "Use the official map and stop timetables for your direction.",
-      "history": "Operating since 1904, it has witnessed over a century of Kochi's development.",
+      "history": "Streetcar service began in 1904. Tosaden Traffic took over the former Tosa Electric Railway group’s operations in 2014.",
       "highlights": [
         "Historic vehicles",
         "Castle proximity",
         "Local character"
       ],
       "tripGuide": {
-        "intro": "Tosaden Traffic runs east–west services toward Gomen and Ino and a north–south route between Kochi Station and Sambashi.",
+        "intro": "Tosaden Traffic operates the tram network in Kochi and Nankoku cities and Ino Town, Kochi Prefecture.",
         "bookingHeading": "Tickets and boarding",
         "bookingNote": "Ordinary streetcars do not require a reservation. For transfers between the two corridors, check Tosaden’s transfer-ticket rules and the applicable stop before changing cars.",
         "bookingLabel": "Official boarding and transfer instructions",
@@ -940,7 +940,13 @@
         "scheduleUrl": "https://www.tosaden.co.jp/train/rosen/",
         "sourceUrl": "https://www.tosaden.co.jp/train/pdf/routemap.pdf",
         "imageNotice": ""
-      }
+      },
+      "aliases": [
+        "Tosaden Traffic",
+        "Kochi streetcar",
+        "南国市",
+        "いの町"
+      ]
     },
     "tokushimaTransportGuide": {
       "name": "Tokushima Transport Guide: JR, City Buses and Ferry Terminals",
@@ -1031,17 +1037,34 @@
       }
     },
     "jrAzusaKaijiFuji": {
-      "name": "Azusa, Kaiji & Fuji",
+      "name": "Azusa, Kaiji & FUJI EXCURSION",
       "location": "Tokyo/Shinjuku ⇔ Matsumoto, Kofu, Kawaguchiko",
-      "description": "Scenic limited express trains offering mountain and lake views.",
-      "route": "Central mountain routes",
+      "description": "JR East limited expresses from the Tokyo area toward Kofu, Matsumoto and Kawaguchiko. FUJI EXCURSION continues onto the Fujikyu Railway.",
+      "route": "Azusa toward Matsumoto, Kaiji toward Kofu or Ryuo, and FUJI EXCURSION from Shinjuku to Kawaguchiko via Ōtsuki.",
       "operatingHours": "Daily service with varying schedules",
       "history": "Iconic trains serving Japan's central tourist destinations.",
       "highlights": [
         "Mountain scenery",
         "Lake Kawaguchi views",
         "Alpine access"
-      ]
+      ],
+      "aliases": [
+        "Azusa Kaiji Fuji",
+        "Fuji Excursion",
+        "Fuji Kaiyu",
+        "富士回遊"
+      ],
+      "tripGuide": {
+        "intro": "JR East limited expresses from the Tokyo area toward Kofu, Matsumoto and Kawaguchiko. FUJI EXCURSION continues onto the Fujikyu Railway.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Buy a base-fare ticket and a limited express ticket. A seat-unspecified limited express ticket allows use of an available ordinary-class seat. A reserved seat is recommended, especially at busy times.",
+        "bookingLabel": "JR East limited express ticket guide (Japanese)",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/guide/",
+        "scheduleLabel": "Official timetable (Japanese)",
+        "scheduleUrl": "https://timetables.jreast.co.jp/",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/traininformation/azusa_kaiji/",
+        "imageNotice": ""
+      }
     },
     "jrNikkoKinugawa": {
       "name": "Nikko & Kinugawa",
@@ -1117,16 +1140,33 @@
     },
     "jrSazanamiWakashio": {
       "name": "Sazanami, Wakashio & Shiosai",
-      "location": "Tokyo ⇔ Chiba coastal regions",
-      "description": "Scenic trains serving coastal Chiba with ocean views.",
-      "route": "Coastal express routes",
+      "location": "Tokyo ⇔ Kimitsu, Awa-Kamogawa and Choshi",
+      "description": "Three JR East limited expresses in Chiba: Sazanami toward Kimitsu, Wakashio toward Awa-Kamogawa and Shiosai toward Choshi.",
+      "route": "Sazanami runs on the Uchibo Line toward Kimitsu. Wakashio runs on the Sotobo Line toward Awa-Kamogawa. Shiosai runs on the Sobu Main Line toward Choshi. Termini and stops vary by service.",
       "operatingHours": "Regular service",
-      "history": "Trains connecting Tokyo to Chiba's scenic coastal areas.",
+      "history": "JR East serves different parts of Chiba via the Uchibo, Sotobo and Sobu Main lines.",
       "highlights": [
-        "Coastal scenery",
-        "Beach resorts",
-        "Ocean access"
-      ]
+        "Inner Boso",
+        "Outer Boso",
+        "Choshi"
+      ],
+      "aliases": [
+        "Chiba limited express",
+        "Boso limited express",
+        "しおさい",
+        "潮騷號"
+      ],
+      "tripGuide": {
+        "intro": "Three JR East limited expresses in Chiba: Sazanami toward Kimitsu, Wakashio toward Awa-Kamogawa and Shiosai toward Choshi.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "Buy a base-fare ticket and a limited express ticket. A seat-unspecified limited express ticket allows use of an available ordinary-class seat. A reserved seat is recommended, especially at busy times.",
+        "bookingLabel": "JR East limited express ticket guide (Japanese)",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/guide/",
+        "scheduleLabel": "Official timetable (Japanese)",
+        "scheduleUrl": "https://timetables.jreast.co.jp/",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/traininformation/sazanami_wakashio/",
+        "imageNotice": ""
+      }
     },
     "jrKusatsuShima": {
       "name": "Kusatsu & Shima",
@@ -1203,16 +1243,26 @@
     },
     "pandaKuroshio": {
       "name": "Panda Kuroshio",
-      "location": "Kyoto ⇔ Wakayama, Shingu",
-      "description": "A limited express train with panda-themed design and decorations.",
-      "route": "Southern Wakayama routes",
-      "operatingHours": "Daily service",
+      "location": "Kuroshio limited express · Kyoto / Shin-Osaka toward Wakayama and Shingu",
+      "description": "Panda Kuroshio is a panda-wrapped trainset used on selected Kuroshio limited express services. Check JR West’s latest themed vehicle schedule.",
+      "route": "The regular Kuroshio route serves Wakayama and the Kii Peninsula. The Panda trainset runs on selected services only. Confirm your stations for the published train number.",
+      "operatingHours": "The Panda trainset assignment can change daily and may be altered at short notice. Check JR West’s Panda Kuroshio schedule before travel.",
       "history": "Special themed train launched in 2017.",
       "highlights": [
         "Panda theme",
         "Mountain scenery",
         "Hot spring access"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Panda Kuroshio is a panda-wrapped trainset used on selected Kuroshio limited express services. Check JR West’s latest themed vehicle schedule.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingLabel": "JR West Kuroshio service guide (Japanese)",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/kuroshio/",
+        "scheduleLabel": "Official Panda Kuroshio schedule (Japanese)",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/kuroshio/pandakuroshio/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/kuroshio/pandakuroshio/",
+        "imageNotice": ""
+      }
     },
     "slYamaguchi": {
       "name": "SL Yamaguchi (Steam Locomotive)",
@@ -1240,18 +1290,17 @@
     },
     "detectiveConanTrain": {
       "name": "Detective Conan Train",
-      "location": "Kyoto ⇔ Tottori, Kurayoshi",
-      "description": "A themed train decorated with Detective Conan characters for fans.",
+      "location": "Osaka (some services from Kyoto) ⇔ Tottori / Kurayoshi",
+      "description": "A Detective Conan-themed Super Hakuto trainset. Check Tottori Prefecture’s calendar for the train number on your travel date.",
       "detailHeading": "Detective Conan Train: Super Hakuto to Tottori",
-      "detailDescription": "Ride the Detective Conan-themed Super Hakuto from Osaka or on select Kyoto services. Check stops for Tottori and Kurayoshi, find the themed timetable and reserve a seat.",
-      "detailLocation": "Osaka (some services from Kyoto) ⇔ Tottori / Kurayoshi",
+      "detailDescription": "The Detective Conan-themed Super Hakuto runs on selected services. Check the official calendar for the date, train number and departure station before booking.",
       "detailIntro": "The Detective Conan train on this page is a themed trainset on the Super Hakuto limited express, introduced on December 3, 2023. Tottori also has a separate local Conan-themed train on the JR San'in Main Line, including the Yonago–Tottori section.",
       "detailOperator": "JR West / Chizu Express",
       "detailScheduleHeading": "Timetable and reservations",
       "detailScheduleLink": "Official Conan train timetable",
       "themeLaunchLabel": "Themed service began",
       "imageNotice": "Illustrative photo",
-      "route": "Super Hakuto runs between Osaka and Tottori via the Chizu Express Chizu Line. Some services also serve Kyoto and Shin-Osaka or continue beyond Tottori to Kurayoshi. Check your train's stops before boarding. Osaka and Shin-Osaka are separate stations.",
+      "route": "Regular Super Hakuto services run via the Chizu Line from Osaka or Kyoto toward Tottori and Kurayoshi. For the Conan trainset, check the assigned service and actual departure station for your date. Osaka and Shin-Osaka are different stations.",
       "operatingHours": "Super Hakuto seats are reserved. Find the train number for your travel date in Tottori Prefecture's themed timetable, then select that Super Hakuto service and your stations in JR West's online reservation system. The themed trainset can be replaced at short notice.",
       "history": "The Super Hakuto Detective Conan trainset entered service on December 3, 2023.",
       "highlights": [
@@ -1271,7 +1320,18 @@
         "Yokai theme",
         "Cultural heritage",
         "Local art"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "Kitaro-themed trains run on JR West’s Sakai Line between Yonago and Sakaiminato in Tottori. Check the timetable for your travel date.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "For ordinary local trains, pay the regular fare. No reservation is needed. Check service times in the timetable. The specific Kitaro livery can vary.",
+        "bookingLabel": "JR West Sakai Line timetable (Japanese)",
+        "bookingUrl": "https://timetable.jr-odekake.net/line-timetable/2413",
+        "scheduleLabel": "Official timetable (Japanese)",
+        "scheduleUrl": "https://timetable.jr-odekake.net/line-timetable/2413",
+        "sourceUrl": "https://timetable.jr-odekake.net/line-timetable/2413",
+        "imageNotice": ""
+      }
     },
     "westExpressGinga": {
       "name": "WEST EXPRESS GINGA",
@@ -1283,7 +1343,18 @@
       "highlights": [
         "Routes vary by travel period",
         "Check boarding stations on the official site"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "JR West’s WEST EXPRESS GINGA runs on routes announced for each travel period. Check the official dates, boarding stations and destination.",
+        "bookingHeading": "Tickets and boarding",
+        "bookingNote": "For the Sanyo service, check JR West’s sales table for your train and accommodation. For ordinary reserved seats, buy a base-fare ticket and a reserved limited express ticket via e5489 or a JR ticket office. Check the collection instructions for designated JR West ticket machines. Travel packages are booked separately through the channels listed by JR West.",
+        "bookingLabel": "JR West Sanyo ticket and purchase guide (Japanese)",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/westexginga/reservation_sanyo/",
+        "scheduleLabel": "JR West Sanyo operating dates (Japanese)",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/westexginga/course_sanyo/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/westexginga/course_sanyo/",
+        "imageNotice": ""
+      }
     },
     "twilightExpressMizukaze": {
       "name": "Twilight Express MIZUKAZE",
@@ -1334,26 +1405,26 @@
       }
     },
     "berumontaTrain": {
-      "name": "Belles montagnes et mer",
-      "location": "Toyama (North Alpine Region)",
+      "name": "Berumonta (Belles montagnes et mer)",
+      "location": "Western Toyama Prefecture · Johana and Himi lines",
       "description": "Berumonta is a JR West sightseeing rapid train on the Johana and Himi lines. The route depends on the operating date.",
-      "route": "Johana Line: Takaoka / Shin-Takaoka ↔ Johana. Himi Line services run toward Himi via Takaoka on their published dates.",
+      "route": "Johana Line services go toward Johana. Himi Line services go toward Himi via Takaoka, with published runs also serving Shin-Takaoka and Tonami. Check JR West’s operating calendar for your departure station.",
       "operatingHours": "Use JR West’s calendar to check the route and stops for your date.",
-      "history": "French-named luxury train launched in 2015.",
+      "history": "The sightseeing rapid train began service in 2015.",
       "highlights": [
-        "Luxury experience",
-        "Mountain scenery",
+        "Johana Line",
+        "Himi Line",
         "Coastal views"
       ],
       "tripGuide": {
         "intro": "Berumonta is a JR West sightseeing rapid train on the Johana and Himi lines. The route depends on the operating date.",
         "bookingHeading": "Tickets and boarding",
         "bookingNote": "All seats are reserved. Buy a base-fare ticket and a reserved-seat ticket through JR West’s e5489 or a JR ticket office. Food orders are separate from seat reservations.",
-        "bookingLabel": "Official Berumonta reservations",
-        "bookingUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/reservation/",
+        "bookingLabel": "JR West Berumonta ticket guide (Japanese)",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
         "scheduleLabel": "Official timetable or operating dates",
-        "scheduleUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
-        "sourceUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
         "imageNotice": ""
       }
     }

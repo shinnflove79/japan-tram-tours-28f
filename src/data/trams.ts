@@ -67,7 +67,6 @@ const luxuryTrainIds = new Set([
   'izukyu-saphir-odoriko',
   'west-express-ginga',
   'twilight-express-mizukaze',
-  'berumonta-train',
 ])
 
 const themedTrainIds = new Set([
@@ -82,7 +81,6 @@ const streetcarIds = new Set([
   'nagasaki-streetcar',
   'hiroshima-electric',
   'enoden',
-  'kotoden',
   'hakodate-tram',
   'sapporo-streetcar',
   'kagoshima-tram',
@@ -104,7 +102,7 @@ const limitedExpressIds = new Set([
   'jr-inaho-shirayuki',
 ])
 
-const agencyBookingIds = new Set(['twilight-express-mizukaze', 'west-express-ginga'])
+const agencyBookingIds = new Set(['twilight-express-mizukaze'])
 
 const localOperatorBookingIds = new Set([
   'hakone-tozan',
@@ -127,6 +125,7 @@ const localOperatorBookingIds = new Set([
 
 export const getTramCategory = (id: string): TramCategory => {
   if (luxuryTrainIds.has(id)) return 'luxury_train'
+  if (id === 'kotoden') return 'local_railway'
   if (themedTrainIds.has(id)) return 'themed_train'
   if (streetcarIds.has(id)) return 'streetcar'
   if (limitedExpressIds.has(id)) return 'limited_express'
@@ -147,7 +146,7 @@ const bookingUrlById: Partial<Record<string, string>> = {
   'jr-odoriko': 'https://www.eki-net.com/',
   'jr-sazanami-wakashio': 'https://www.eki-net.com/',
   'jr-inaho-shirayuki': 'https://www.eki-net.com/',
-  'west-express-ginga': 'https://www.jr-odekake.net/',
+  'west-express-ginga': 'https://www.jr-odekake.net/railroad/westexginga/reservation_sanyo/',
   'twilight-express-mizukaze': 'https://www.twilightexpress-mizukaze.jp/application/',
 }
 
@@ -477,7 +476,8 @@ export const trams: RailContentBasic[] = [
     imageUrl: '/images/trams/rail-illustration.png',
     region: 'Chugoku',
     company: 'JR West',
-    sourceUrl: 'https://www.jr-odekake.net/train/s-hakuto/',
+    sourceUrl: 'https://www.jr-odekake.net/railroad/train/s-hakuto/',
+    bookingType: 'jr_site',
   },
   {
     id: 'kitaro-train',
@@ -486,7 +486,8 @@ export const trams: RailContentBasic[] = [
     useIllustration: true,
     region: 'Chugoku',
     company: 'JR West',
-    sourceUrl: 'https://www.westjr.co.jp/travel-information/tc/train-usage-guide/trains/',
+    sourceUrl: 'https://timetable.jr-odekake.net/line-timetable/2413',
+    bookingType: 'not_required',
   },
   {
     id: 'west-express-ginga',
@@ -495,7 +496,8 @@ export const trams: RailContentBasic[] = [
     useIllustration: true,
     region: 'Chugoku',
     company: 'JR West',
-    sourceUrl: 'https://www.jr-odekake.net/railroad/westexginga/',
+    sourceUrl: 'https://www.jr-odekake.net/railroad/westexginga/course_sanyo/',
+    bookingType: 'jr_site',
   },
   {
     id: 'twilight-express-mizukaze',

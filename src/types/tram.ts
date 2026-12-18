@@ -31,6 +31,7 @@ export interface Tram {
   id: string
   name: string
   nameJa: string
+  aliases?: string[]
   location: string
   description: string
   yearEstablished?: number

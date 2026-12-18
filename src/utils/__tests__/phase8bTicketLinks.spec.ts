@@ -8,7 +8,7 @@ const officialEntryPoints = [
   ['sagano-romantic-train', 'local_operator', 'https://www.sagano-kanko.co.jp/ticket/'],
   ['jr-hitachi-tokiwa', 'jr_site', 'https://www.jreast.co.jp/ltd_exp/guide/'],
   ['jr-nikko-kinugawa', 'jr_site', 'https://www.jreast.co.jp/ltd_exp/'],
-  ['berumonta-train', 'jr_site', 'https://www.jr-odekake.net/railroad/kankoutrain/berumonta/reservation/'],
+  ['berumonta-train', 'jr_site', 'https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/'],
   ['sl-yamaguchi', 'jr_site', 'https://www.c571.jp/schedule/'],
   ['tateyama-kurobe', 'local_operator', 'https://www.alpen-route.com/information/web_ticket.html'],
   ['hakone-tozan', 'local_operator', 'https://www.hakonenavi.jp/transportation/ticket/'],

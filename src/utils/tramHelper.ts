@@ -89,6 +89,7 @@ export function getRailContentWithTranslations(id: string, locale: string): Tram
     id: basicTram.id,
     name: tramData.name,
     nameJa: jaTramData?.name ?? tramData.name,
+    aliases: 'aliases' in tramData ? tramData.aliases : undefined,
     location: tramData.location,
     description: tramData.description,
     yearEstablished: basicTram.yearEstablished,
@@ -105,7 +106,7 @@ export function getRailContentWithTranslations(id: string, locale: string): Tram
     category: basicTram.category ?? getTramCategory(basicTram.id),
     bookingType: basicTram.bookingType ?? getTramBookingType(basicTram.id),
     bookingUrl: tripGuide?.bookingUrl ?? basicTram.bookingUrl ?? getTramBookingUrl(basicTram.id, basicTram.sourceUrl),
-    company: basicTram.company,
+    company: 'company' in tramData && typeof tramData.company === 'string' ? tramData.company : basicTram.company,
     sourceUrl: tripGuide?.sourceUrl ?? basicTram.sourceUrl,
     tripGuide,
   }

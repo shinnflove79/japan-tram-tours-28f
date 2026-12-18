@@ -519,7 +519,7 @@ const filteredGuides = computed(() => {
 
 const filteredTrams = computed(() => {
   return allTrams.value.filter((tram) => {
-    const matchesKeyword = matchesSearch([tram.name, tram.nameJa, tram.location, tram.description])
+    const matchesKeyword = matchesSearch([tram.name, tram.nameJa, tram.location, tram.description, ...(tram.aliases ?? [])])
 
     const matchesRegion = selectedRegion.value === 'all' || tram.region === selectedRegion.value
     const matchesCategory = selectedCategory.value === 'all' || tram.category === selectedCategory.value

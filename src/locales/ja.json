@@ -477,10 +477,10 @@
     },
     "kotoden": {
       "name": "琴電",
-      "location": "高松市内",
-      "description": "レトロなラッピングで知られる市内電車ネットワーク。",
-      "route": "市内複数路線",
-      "operatingHours": "午前5:00～午前0:00",
+      "location": "香川県・高松、琴平、長尾、志度",
+      "description": "ことでんは香川県の地方鉄道です。琴平線・長尾線・志度線で高松と周辺地域を結びます。",
+      "route": "琴平線は高松築港～琴電琴平。長尾線の列車は高松築港から瓦町を経由して長尾へ。志度線は瓦町～琴電志度です。",
+      "operatingHours": "各線の路線図と時刻表は公式サイトでご確認ください。",
       "history": "1948年に四国で開始された地域の象徴。",
       "highlights": [
         "レトロカラー",
@@ -918,19 +918,19 @@
       }
     },
     "kochiTram": {
-      "name": "土佐電気軌道",
-      "location": "土佐市、四国",
-      "description": "とさでん交通は、ごめん・いの方面の東西線と、高知駅前～桟橋方面の南北線を運行しています。",
+      "name": "高知の路面電車（とさでん交通）",
+      "location": "高知県・高知市、南国市、いの町",
+      "description": "とさでん交通の路面電車は、高知県の高知市、南国市、いの町を結びます。",
       "route": "東西はごめん・いの方面、南北は高知駅前・桟橋方面。乗換電停は公式案内をご確認ください。",
       "operatingHours": "乗車方向に合わせて公式路線図と電停の時刻表をご確認ください。",
-      "history": "1904年開業、百年以上の歴史。",
+      "history": "路面電車は1904年に開業。とさでん交通は2014年に旧・土佐電気鉄道グループの事業などを引き継ぎました。",
       "highlights": [
         "歴史的車両",
         "城下町",
         "下町いキャラ"
       ],
       "tripGuide": {
-        "intro": "とさでん交通は、ごめん・いの方面の東西線と、高知駅前～桟橋方面の南北線を運行しています。",
+        "intro": "とさでん交通の路面電車は、高知県の高知市、南国市、いの町を結びます。",
         "bookingHeading": "きっぷ・乗り方",
         "bookingNote": "通常の路面電車は予約不要です。東西線と南北線を乗り継ぐ場合は、とさでん交通の乗り換え券の条件と乗換電停をご確認ください。",
         "bookingLabel": "公式の乗り方・乗り換え案内",
@@ -939,7 +939,14 @@
         "scheduleUrl": "https://www.tosaden.co.jp/train/rosen/",
         "sourceUrl": "https://www.tosaden.co.jp/train/pdf/routemap.pdf",
         "imageNotice": ""
-      }
+      },
+      "company": "とさでん交通株式会社",
+      "aliases": [
+        "土佐電気鉄道",
+        "Tosaden Traffic",
+        "Nankoku",
+        "Ino"
+      ]
     },
     "tokushimaTransportGuide": {
       "name": "徳島の交通ガイド：JR・路線バス・フェリー乗り場",
@@ -1029,17 +1036,33 @@
       }
     },
     "jrAzusaKaijiFuji": {
-      "name": "あずさ・かいじ・ふじ",
+      "name": "あずさ・かいじ・富士回遊",
       "location": "東京・新宿 ⇔ 松本・甲府・河口湖",
-      "description": "山岳・湖畔景観を楽しむ風光明媚な限定列車。",
-      "route": "中央山岳路線",
+      "description": "あずさ・かいじ・富士回遊は首都圏から甲府・松本・河口湖方面へ向かう特急です。富士回遊は富士急行線へ直通します。",
+      "route": "あずさは松本方面、かいじは甲府・竜王方面、富士回遊は新宿から大月経由で河口湖へ。",
       "operatingHours": "毎日運行（時間帯様々）",
       "history": "日本有数の中央観光地を結ぶアイコン列車。",
       "highlights": [
         "山岳風景",
         "富士山遠望",
         "山麓アクセス"
-      ]
+      ],
+      "aliases": [
+        "ふじ",
+        "FUJI EXCURSION",
+        "富士回遊号"
+      ],
+      "tripGuide": {
+        "intro": "あずさ・かいじ・富士回遊は首都圏から甲府・松本・河口湖方面へ向かう特急です。富士回遊は富士急行線へ直通します。",
+        "bookingHeading": "きっぷ・乗り方",
+        "bookingNote": "乗車券と特急券が必要です。座席未指定券では普通車の空席を利用できます。混雑時などは座席指定をおすすめします。",
+        "bookingLabel": "JR東日本の特急券・乗車案内",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/guide/",
+        "scheduleLabel": "公式時刻表",
+        "scheduleUrl": "https://timetables.jreast.co.jp/",
+        "sourceUrl": "https://www.jreast.co.jp/train/express/azusa_kaiji.html",
+        "imageNotice": ""
+      }
     },
     "jrNikkoKinugawa": {
       "name": "日光・鬼怒川",
@@ -1114,17 +1137,34 @@
       }
     },
     "jrSazanamiWakashio": {
-      "name": "さざなみ・わかしお",
-      "location": "東京 ⇔ 千葉沿岸地域",
-      "description": "青い太平洋の景観を楽しむ沿岸快速列車。",
-      "route": "沿岸快速ルート",
+      "name": "さざなみ・わかしお・しおさい",
+      "location": "東京 ⇔ 君津・安房鴨川・銚子",
+      "description": "千葉方面のJR東日本の特急3系統。さざなみは君津方面、わかしおは安房鴨川方面、しおさいは銚子方面です。",
+      "route": "さざなみは内房線の君津方面、わかしおは外房線の安房鴨川方面、しおさいは総武本線の銚子方面。列車によって終着駅・停車駅は異なります。",
       "operatingHours": "定期運行",
-      "history": "東京から千葉の美しい海岸地域への接結。",
+      "history": "内房線・外房線・総武本線を経由し、千葉県内の異なる地域を結びます。",
       "highlights": [
-        "沿岸風景",
-        "浜辺リゾート",
-        "海洋アクセス"
-      ]
+        "内房",
+        "外房",
+        "銚子"
+      ],
+      "aliases": [
+        "房総特急",
+        "Shiosai",
+        "Sazanami",
+        "Wakashio"
+      ],
+      "tripGuide": {
+        "intro": "千葉方面のJR東日本の特急3系統。さざなみは君津方面、わかしおは安房鴨川方面、しおさいは銚子方面です。",
+        "bookingHeading": "きっぷ・乗り方",
+        "bookingNote": "乗車券と特急券が必要です。座席未指定券では普通車の空席を利用できます。混雑時などは座席指定をおすすめします。",
+        "bookingLabel": "JR東日本の特急券・乗車案内",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/guide/",
+        "scheduleLabel": "公式時刻表",
+        "scheduleUrl": "https://timetables.jreast.co.jp/",
+        "sourceUrl": "https://www.jreast.co.jp/multi/traininformation/sazanami_wakashio/",
+        "imageNotice": ""
+      }
     },
     "jrKusatsuShima": {
       "name": "草津・四万",
@@ -1201,16 +1241,26 @@
     },
     "pandaKuroshio": {
       "name": "パンダくろしお",
-      "location": "京都 ⇔ 和歌山・新宮",
-      "description": "パンダのテーマデザインが特徴の限定列車。",
-      "route": "南紀和歌山路線",
-      "operatingHours": "毎日運行",
+      "location": "特急くろしお・京都／新大阪から和歌山・新宮方面",
+      "description": "パンダくろしおは、特急くろしおの一部列車に使われるパンダのラッピング編成です。JR西日本の運行予定をご確認ください。",
+      "route": "通常の特急くろしおは和歌山・紀伊半島方面へ運行します。パンダ編成は一部列車のみで、停車駅は対象列車ごとに確認してください。",
+      "operatingHours": "パンダ編成の運行予定は日によって異なり、急きょ変更される場合があります。出発前にJR西日本の運行予定をご確認ください。",
       "history": "2017年に打ち出されたテーマ列車。",
       "highlights": [
         "パンダのテーマ",
         "山の景色",
         "温泉へのアクセス"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "パンダくろしおは、特急くろしおの一部列車に使われるパンダのラッピング編成です。JR西日本の運行予定をご確認ください。",
+        "bookingHeading": "きっぷ・乗り方",
+        "bookingLabel": "JR西日本 特急くろしおのご案内",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/kuroshio/",
+        "scheduleLabel": "公式パンダくろしお運行予定",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/kuroshio/pandakuroshio/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/kuroshio/pandakuroshio/",
+        "imageNotice": ""
+      }
     },
     "slYamaguchi": {
       "name": "SL山口号（蒸気機関車）",
@@ -1238,18 +1288,17 @@
     },
     "detectiveConanTrain": {
       "name": "名探偵コナン列車",
-      "location": "京都 ⇔ 鳥取・倉吉",
-      "description": "名探偵コナンのキャラクターでデコレーションされた列車。",
+      "location": "大阪（一部は京都）⇔ 鳥取・倉吉",
+      "description": "特急スーパーはくとの名探偵コナンのラッピング編成です。乗車日の対象列車は鳥取県の運行予定でご確認ください。",
       "detailHeading": "名探偵コナン列車",
-      "detailDescription": "名探偵コナンのキャラクターでデコレーションされた列車。",
-      "detailLocation": "大阪（一部は京都）⇔ 鳥取・倉吉",
+      "detailDescription": "スーパーはくと名探偵コナン号は対象列車に限って運行します。鳥取県の予定表で乗車日・列車番号・発駅を確認してからご予約ください。",
       "detailIntro": "このページで紹介するのは、2023年12月3日に運行を始めた「スーパーはくと名探偵コナン号」です。特急スーパーはくとの一編成に施されたラッピングで、JR山陰本線の米子～鳥取間などを走る名探偵コナン列車とは別の列車です。",
       "detailOperator": "JR西日本／智頭急行",
       "detailScheduleHeading": "運行予定・座席予約",
       "detailScheduleLink": "コナン号の公式運行予定表",
       "themeLaunchLabel": "コナン号運行開始",
       "imageNotice": "イメージ画像",
-      "route": "特急スーパーはくとは智頭急行智頭線を経由し、大阪と鳥取を結びます。一部の列車は京都・新大阪に停車し、鳥取から倉吉まで運転する便もあります。大阪駅と新大阪駅は別の駅のため、乗車する列車の停車駅をご確認ください。",
+      "route": "通常の特急スーパーはくとは智頭急行智頭線経由で、大阪または京都から鳥取・倉吉方面へ運行します。コナン編成に乗る場合は、対象列車と当日の発駅を鳥取県の運行予定でご確認ください。大阪駅と新大阪駅は別の駅です。",
       "operatingHours": "スーパーはくとは全席指定です。まず鳥取県の運行予定表で乗車日のコナン号の号数を確認し、JR西日本のe5489で該当するスーパーはくとと乗降駅を選んでください。車両の都合でラッピング編成が変更される場合があります。",
       "history": "スーパーはくと名探偵コナン号は2023年12月3日に運行を開始しました。",
       "highlights": [
@@ -1269,7 +1318,18 @@
         "妖怪テーマ",
         "文化遺産",
         "地元アート"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "鬼太郎列車は、鳥取県の米子と境港を結ぶJR西日本・境線のラッピング列車です。乗車日の時刻表をご確認ください。",
+        "bookingHeading": "きっぷ・乗り方",
+        "bookingNote": "普通列車は通常の運賃で乗車でき、予約は不要です。運行時刻は境線の時刻表で確認でき、特定の鬼太郎ラッピングが使われるとは限りません。",
+        "bookingLabel": "JR西日本 境線時刻表",
+        "bookingUrl": "https://timetable.jr-odekake.net/line-timetable/2413",
+        "scheduleLabel": "公式時刻表",
+        "scheduleUrl": "https://timetable.jr-odekake.net/line-timetable/2413",
+        "sourceUrl": "https://www.yonago-navi.jp/mb/access/transportation-area/jr-yonago-sakaiminato-station/",
+        "imageNotice": ""
+      }
     },
     "westExpressGinga": {
       "name": "WEST EXPRESS GINGA",
@@ -1281,7 +1341,18 @@
       "highlights": [
         "時期ごとに異なる運行コース",
         "公式サイトで乗車駅を確認"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "JR西日本の「WEST EXPRESS 銀河」は、時期ごとに運行区間が発表されます。乗車日・乗車駅・行先は公式情報をご確認ください。",
+        "bookingHeading": "きっぷ・乗り方",
+        "bookingNote": "山陽コースでは列車と設備別の発売方法をご確認ください。通常の指定席は乗車券と指定席特急券をe5489やみどりの窓口等で購入できます。受取可能なみどりの券売機は公式の受取案内でご確認ください。旅行商品はJR西日本が案内する販売窓口で別途申し込みます。",
+        "bookingLabel": "JR西日本 山陽コースの料金・購入案内",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/westexginga/reservation_sanyo/",
+        "scheduleLabel": "JR西日本 山陽コースの運転日",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/westexginga/course_sanyo/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/westexginga/course_sanyo/",
+        "imageNotice": ""
+      }
     },
     "twilightExpressMizukaze": {
       "name": "トワイライトエクスプレス瑞風",
@@ -1332,26 +1403,26 @@
       }
     },
     "berumontaTrain": {
-      "name": "ベルモンタ",
-      "location": "富山（北アルプスエリア）",
+      "name": "べるもんた（ベル・モンターニュ・エ・メール）",
+      "location": "富山県西部・城端線と氷見線",
       "description": "べるもんたはJR西日本の観光快速列車です。運転日に応じて城端線または氷見線を走ります。",
-      "route": "城端線：高岡・新高岡～城端。氷見線は公表された運転日に高岡経由で氷見方面へ運行します。",
+      "route": "城端線では城端方面、氷見線では高岡経由で氷見方面へ運行します。新高岡・砺波を発着する便もあるため、公式の運転日・時刻表で乗車駅をご確認ください。",
       "operatingHours": "乗車日の運行区間と停車駅は公式カレンダーでご確認ください。",
-      "history": "フランス名の豪華列車、2015年開業。",
+      "history": "2015年に運行を始めた観光快速列車です。",
       "highlights": [
-        "豪華体験",
-        "山々の景色",
+        "城端線",
+        "氷見線",
         "海沿いの景色"
       ],
       "tripGuide": {
         "intro": "べるもんたはJR西日本の観光快速列車です。運転日に応じて城端線または氷見線を走ります。",
         "bookingHeading": "きっぷ・乗り方",
         "bookingNote": "全席指定席です。乗車券と座席指定券をe5489またはJRの窓口などでお求めください。車内のお食事の予約は座席予約とは別です。",
-        "bookingLabel": "べるもんた公式予約",
-        "bookingUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/reservation/",
+        "bookingLabel": "JR西日本 べるもんたのきっぷ案内",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
         "scheduleLabel": "公式の時刻表・運行日",
-        "scheduleUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
-        "sourceUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
         "imageNotice": ""
       }
     }

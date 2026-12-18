@@ -23,7 +23,7 @@
           </div>
 
           <div class="inline-flex items-center gap-2 rounded-full bg-accent/10 px-4 py-2 text-accent">
-            <span class="font-body font-semibold">{{ conanDetails?.location ?? tram.location }}</span>
+            <span class="font-body font-semibold">{{ tram.location }}</span>
           </div>
           <div
             v-if="conanDetails || tram.company"
@@ -216,7 +216,6 @@ const conanDetails = computed(() => {
   const copy = 'trams.detectiveConanTrain'
   return {
     heading: t(`${copy}.detailHeading`),
-    location: t(`${copy}.detailLocation`),
     intro: t(`${copy}.detailIntro`),
     operator: t(`${copy}.detailOperator`),
     scheduleHeading: t(`${copy}.detailScheduleHeading`),

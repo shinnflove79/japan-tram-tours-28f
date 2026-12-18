@@ -18,7 +18,7 @@ describe('home reservation filters', () => {
     ['hakone-tozan', 'none'],
     ['enoden', 'none'],
     ['hello-kitty-haruka', 'optional'],
-    ['detective-conan-train', 'varies'],
+    ['detective-conan-train', 'required'],
     ['tokushima-tram', 'varies'],
     ['sakurajima-railway', 'none'],
     ['toyama-chiho', 'unknown'],

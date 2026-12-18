@@ -39,7 +39,7 @@ export const reservationByEntry: Readonly<Record<string, ReservationPolicy>> = {
   'sagano-romantic-train': 'recommended',
   'panda-kuroshio': 'required',
   'sl-yamaguchi': 'required',
-  'detective-conan-train': 'varies',
+  'detective-conan-train': 'required',
   'kitaro-train': 'none',
   'west-express-ginga': 'required',
   'twilight-express-mizukaze': 'required',

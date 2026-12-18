@@ -478,10 +478,10 @@
     },
     "kotoden": {
       "name": "琴電",
-      "location": "高松市內",
-      "description": "以復古塗裝聞名的市內電車網絡。",
-      "route": "市內多條路線",
-      "operatingHours": "上午5:00至午夜",
+      "location": "香川縣・高松、琴平、長尾、志度",
+      "description": "琴電是香川縣的地方鐵路，以琴平線、長尾線及志度線連接高松與周邊地區。",
+      "route": "琴平線由高松築港至琴電琴平。長尾線列車自高松築港經瓦町前往長尾。志度線由瓦町至琴電志度。",
+      "operatingHours": "請以營運方公布的各線路線圖及時刻表為準。",
       "history": "1948年在四國啟動，成為地方象徵。",
       "highlights": [
         "復古色彩",
@@ -919,19 +919,19 @@
       }
     },
     "kochiTram": {
-      "name": "土佐電氣軌道",
-      "location": "土佐市、四國",
-      "description": "土佐電交通營運後免、伊野方向的東西線，以及高知站前至棧橋方向的南北線。",
+      "name": "高知路面電車（とさでん交通）",
+      "location": "高知縣高知市、南國市及伊野町（いの町）",
+      "description": "とさでん交通的路面電車連接高知縣的高知市、南國市及伊野町（いの町）。",
       "route": "東西線往後免與伊野，南北線往高知站前與棧橋。轉乘電停請查官方指引。",
       "operatingHours": "請依行車方向查閱官方路線圖及各站時刻表。",
-      "history": "1904年開業，超過百年歷史。",
+      "history": "路面電車於 1904 年開業。とさでん交通於 2014 年承接舊土佐電氣鐵道集團等的業務。",
       "highlights": [
         "歷史車廂",
         "城下町風情",
         "下町特色"
       ],
       "tripGuide": {
-        "intro": "土佐電交通營運後免、伊野方向的東西線，以及高知站前至棧橋方向的南北線。",
+        "intro": "とさでん交通的路面電車連接高知縣的高知市、南國市及伊野町（いの町）。",
         "bookingHeading": "車票與乘車方式",
         "bookingNote": "一般路面電車無須預約。東西線與南北線互轉時，請先查閱營運方的轉乘券條件及適用車站。",
         "bookingLabel": "官方乘車及轉乘說明",
@@ -940,7 +940,14 @@
         "scheduleUrl": "https://www.tosaden.co.jp/train/rosen/",
         "sourceUrl": "https://www.tosaden.co.jp/train/pdf/routemap.pdf",
         "imageNotice": ""
-      }
+      },
+      "company": "とさでん交通",
+      "aliases": [
+        "土佐電氣鐵道",
+        "土佐電交通",
+        "南国市",
+        "Tosaden Traffic"
+      ]
     },
     "tokushimaTransportGuide": {
       "name": "德島交通指南：JR、市區巴士與渡輪碼頭",
@@ -1031,17 +1038,34 @@
       }
     },
     "jrAzusaKaijiFuji": {
-      "name": "梓號 · 甲斐號 · 富士號",
+      "name": "梓號、甲斐號、富士回遊號",
       "location": "東京·新宿 ⇔ 松本、甲府、河口湖",
-      "description": "享受山岳與湖景風光的優美快速列車。",
-      "route": "中央山岳路線",
+      "description": "梓號、甲斐號與富士回遊號是從首都圈前往甲府、松本及河口湖方向的特急。富士回遊號直通富士急行線。",
+      "route": "梓號開往松本方向，甲斐號開往甲府或龍王方向，富士回遊號自新宿經大月至河口湖。",
       "operatingHours": "全日運行（時間表變動）",
       "history": "連接日本中部重要觀光景點的標誌列車。",
       "highlights": [
         "山岳風景",
         "富士山遠眺",
         "山腳區域"
-      ]
+      ],
+      "aliases": [
+        "富士號",
+        "甲斐路號",
+        "富士迴遊",
+        "FUJI EXCURSION"
+      ],
+      "tripGuide": {
+        "intro": "梓號、甲斐號與富士回遊號是從首都圈前往甲府、松本及河口湖方向的特急。富士回遊號直通富士急行線。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "須購買乘車券及特急券。座席未指定特急券可使用普通車空席。尖峰時段建議事先指定座位。",
+        "bookingLabel": "JR 東日本特急券及乘車指南（日文）",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/guide/",
+        "scheduleLabel": "官方時刻表（日文）",
+        "scheduleUrl": "https://timetables.jreast.co.jp/",
+        "sourceUrl": "https://www.jreast.co.jp/zh-CHT/multi/traininformation/azusa_kaiji/",
+        "imageNotice": ""
+      }
     },
     "jrNikkoKinugawa": {
       "name": "日光號 · 鬼怒川號",
@@ -1116,17 +1140,34 @@
       }
     },
     "jrSazanamiWakashio": {
-      "name": "漣號 · 若潮號",
-      "location": "東京 ⇔ 千葉沿岸地域",
-      "description": "享受太平洋藍色景觀的沿岸快速列車。",
-      "route": "沿岸快速路線",
+      "name": "漣號、若潮號、潮騷號",
+      "location": "東京 ⇔ 君津、安房鴨川、銚子",
+      "description": "JR 東日本往千葉的三種特急：漣號往君津、若潮號往安房鴨川、潮騷號往銚子。",
+      "route": "漣號經內房線往君津，若潮號經外房線往安房鴨川，潮騷號經總武本線往銚子。終點及停靠站依班次而異。",
       "operatingHours": "定期運行",
-      "history": "連接東京與千葉優美海濱地區。",
+      "history": "三種列車分經內房線、外房線與總武本線，服務千葉縣不同地區。",
       "highlights": [
-        "沿岸風景",
-        "海濱度假村",
-        "海洋存取"
-      ]
+        "內房",
+        "外房",
+        "銚子"
+      ],
+      "aliases": [
+        "千葉特急",
+        "房總特急",
+        "潮騒號",
+        "Shiosai"
+      ],
+      "tripGuide": {
+        "intro": "JR 東日本往千葉的三種特急：漣號往君津、若潮號往安房鴨川、潮騷號往銚子。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "須購買乘車券及特急券。座席未指定特急券可使用普通車空席。尖峰時段建議事先指定座位。",
+        "bookingLabel": "JR 東日本特急券及乘車指南（日文）",
+        "bookingUrl": "https://www.jreast.co.jp/ltd_exp/guide/",
+        "scheduleLabel": "官方時刻表（日文）",
+        "scheduleUrl": "https://timetables.jreast.co.jp/",
+        "sourceUrl": "https://www.jreast.co.jp/zh-CHT/multi/traininformation/sazanami_wakashio/",
+        "imageNotice": ""
+      }
     },
     "jrKusatsuShima": {
       "name": "草津・四萬號",
@@ -1203,16 +1244,26 @@
     },
     "pandaKuroshio": {
       "name": "熊貓黑潮號",
-      "location": "京都 ⇔ 和歌山、新宮",
-      "description": "以熊貓主題設計的特色快速列車。",
-      "route": "南紀和歌山路線",
-      "operatingHours": "全日運行",
+      "location": "黑潮號特急・京都／新大阪往和歌山、新宮方向",
+      "description": "熊貓黑潮號是部分黑潮號特急使用的熊貓彩繪編組，請查 JR 西日本最新主題車輛運行計畫。",
+      "route": "一般黑潮號特急行駛和歌山及紀伊半島方向。熊貓彩繪編組只用於部分班次，請按公告車次確認停靠站。",
+      "operatingHours": "熊貓彩繪編組的運行安排每日可能不同，也可能臨時更改。出發前請查 JR 西日本的主題車輛運行計畫。",
       "history": "2017年推出的主題列車。",
       "highlights": [
         "熊貓主題",
         "山岳景色",
         "溫泉交通"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "熊貓黑潮號是部分黑潮號特急使用的熊貓彩繪編組，請查 JR 西日本最新主題車輛運行計畫。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingLabel": "JR 西日本黑潮號特急指南（日文）",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/kuroshio/",
+        "scheduleLabel": "熊貓黑潮號官方運行計畫（日文）",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/kuroshio/pandakuroshio/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/kuroshio/pandakuroshio/",
+        "imageNotice": ""
+      }
     },
     "slYamaguchi": {
       "name": "SL山口號（蒸汽機車）",
@@ -1240,18 +1291,17 @@
     },
     "detectiveConanTrain": {
       "name": "名偵探柯南列車",
-      "location": "京都 ⇔ 鳥取、倉吉",
-      "description": "以名偵探柯南角色裝飾的主題列車。",
+      "location": "大阪（部分班次往返京都）⇔ 鳥取、倉吉",
+      "description": "名偵探柯南彩繪編組行駛於特急超級白兔號。請以鳥取縣公布的搭乘日期及適用車次為準。",
       "detailHeading": "名偵探柯南列車",
-      "detailDescription": "以名偵探柯南角色裝飾的主題列車。",
-      "detailLocation": "大阪（部分班次往返京都）⇔ 鳥取、倉吉",
+      "detailDescription": "名偵探柯南彩繪超級白兔號僅於指定班次運行。訂位前請查鳥取縣官方班表，確認搭乘日期、車次及出發站。",
       "detailIntro": "本頁介紹特急超級白兔號（Super Hakuto）的名偵探柯南彩繪編組，於 2023 年 12 月 3 日開始運行。JR 山陰本線米子至鳥取等區間的柯南主題列車是另一項服務。",
       "detailOperator": "JR 西日本／智頭急行",
       "detailScheduleHeading": "運行時刻與座位預約",
       "detailScheduleLink": "查詢柯南彩繪列車官方班表",
       "themeLaunchLabel": "柯南彩繪列車啟用",
       "imageNotice": "示意圖片",
-      "route": "超級白兔號經智頭急行智頭線連接大阪與鳥取。部分班次停靠京都和新大阪，也有班次從鳥取續駛至倉吉。大阪站和新大阪站是不同車站，請確認所選班次的停靠站。",
+      "route": "一般超級白兔號由大阪或京都經智頭急行智頭線往鳥取、倉吉方向。欲搭乘柯南彩繪編組，請查鳥取縣班表確認當日適用車次及實際出發站。大阪站與新大阪站是不同車站。",
       "operatingHours": "超級白兔號全車指定席。請先在鳥取縣的班表確認搭乘當天使用柯南彩繪編組的車次，再到 JR 西日本線上訂位系統選擇該車次及上下車站。彩繪編組可能臨時更換。",
       "history": "特急超級白兔號的名偵探柯南彩繪編組於 2023 年 12 月 3 日開始運行。",
       "highlights": [
@@ -1271,7 +1321,18 @@
         "妖怪主題",
         "文化遺產",
         "地方藝術"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "鬼太郎列車是 JR 西日本境線的主題彩繪列車，行駛於鳥取縣的米子與境港之間。請查閱乘車日的時刻表。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "搭乘一般區間列車支付普通車資即可，無須預約。請查境線時刻表確認車次，特定鬼太郎彩繪車輛不保證出現。",
+        "bookingLabel": "JR 西日本境線時刻表（日文）",
+        "bookingUrl": "https://timetable.jr-odekake.net/line-timetable/2413",
+        "scheduleLabel": "官方時刻表（日文）",
+        "scheduleUrl": "https://timetable.jr-odekake.net/line-timetable/2413",
+        "sourceUrl": "https://www.yonago-navi.jp/mb/access/transportation-area/jr-yonago-sakaiminato-station/",
+        "imageNotice": ""
+      }
     },
     "westExpressGinga": {
       "name": "WEST EXPRESS GINGA",
@@ -1283,7 +1344,18 @@
       "highlights": [
         "路線依期別調整",
         "透過官網確認上車站"
-      ]
+      ],
+      "tripGuide": {
+        "intro": "JR 西日本的 WEST EXPRESS 銀河依期別公布行車路線。出發前請查閱官方公告，確認乘車日期、上車站及目的地。",
+        "bookingHeading": "車票與乘車方式",
+        "bookingNote": "搭乘山陽路線前請確認該車次及座席設備的售票方式。一般指定席須購買乘車券及指定席特急券，可透過 e5489 或 JR 綠色窗口等購票；可供取票的綠色售票機請查官方取票說明。套裝行程須透過 JR 西日本公告的管道另行預約。",
+        "bookingLabel": "JR 西日本山陽路線票價及購票指南（日文）",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/westexginga/reservation_sanyo/",
+        "scheduleLabel": "JR 西日本山陽路線運行日期（日文）",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/westexginga/course_sanyo/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/westexginga/course_sanyo/",
+        "imageNotice": ""
+      }
     },
     "twilightExpressMizukaze": {
       "name": "暮光特快瑞風號",
@@ -1334,26 +1406,26 @@
       }
     },
     "berumontaTrain": {
-      "name": "美麗的山與海",
-      "location": "富山（北阿爾卑斯地區）",
+      "name": "美麗的山與海（べるもんた）",
+      "location": "富山縣西部・城端線與冰見線",
       "description": "べるもんた是 JR 西日本觀光快速列車，依行駛日期行經城端線或冰見線。",
-      "route": "城端線：高岡、新高岡至城端。冰見線在公布日期經高岡開往冰見。",
+      "route": "城端線班次開往城端，冰見線班次經高岡開往冰見。部分班次往返新高岡或礪波，請查官方運行日期和時刻表確認乘車站。",
       "operatingHours": "請從官方行駛日曆確認當日路線和停靠站。",
-      "history": "法文名稱的豪華列車，2015年開業。",
+      "history": "這列觀光快速列車於 2015 年開始營運。",
       "highlights": [
-        "豪華體驗",
-        "山岳景色",
+        "城端線",
+        "冰見線",
         "海岸景色"
       ],
       "tripGuide": {
         "intro": "べるもんた是 JR 西日本觀光快速列車，依行駛日期行經城端線或冰見線。",
         "bookingHeading": "車票與乘車方式",
         "bookingNote": "全車採指定席。請透過 JR 西日本 e5489 或 JR 車站售票窗口購買乘車券與指定席券。車上餐點須與座位分開預約。",
-        "bookingLabel": "べるもんた官方預約",
-        "bookingUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/reservation/",
+        "bookingLabel": "JR 西日本 べるもんた購票指南（日文）",
+        "bookingUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
         "scheduleLabel": "官方時刻及行駛日期",
-        "scheduleUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
-        "sourceUrl": "https://www.jr-odekake.net/railroad/kankoutrain/berumonta/",
+        "scheduleUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
+        "sourceUrl": "https://www.jr-odekake.net/railroad/kankoutrain/area_hokuriku/berumonta/",
         "imageNotice": ""
       }
     }
