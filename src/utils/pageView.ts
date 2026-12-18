@@ -1,7 +1,7 @@
 import { readonly, ref } from 'vue'
 import { getInsightBySlug } from '@/data/insights'
 import { tramIds } from '@/data/trams'
-import railTripRoute from '@/data/railTripRoute.mjs'
+import { getRailTripRoute } from '@/data/railTripRoute.mjs'
 import { SITE_URL, STATIC_PAGE_PATHS, buildLocalizedPath } from '@/seo/pageMetadata.mjs'
 import { readPreference, writePreference } from './browserStorage'
 import { stripLocalePrefix } from './localeRouting'
@@ -41,7 +41,7 @@ function initialReferrer() {
 
   const { basePath, locale } = stripLocalePrefix(url.pathname)
   const [section, slug, extra] = basePath.slice(1).split('/')
-  const isKnown = STATIC_PAGE_PATHS.includes(basePath) || basePath === railTripRoute.path || (!extra && slug && (
+  const isKnown = STATIC_PAGE_PATHS.includes(basePath) || getRailTripRoute(basePath) !== undefined || (!extra && slug && (
     (section === 'tram' && (tramIds as readonly string[]).includes(slug)) ||
     (section === 'insights' && getInsightBySlug(slug, locale))
   ))

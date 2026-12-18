@@ -8,7 +8,7 @@ import {
 import HomePage from '@/pages/HomePage.vue'
 import i18n from '@/i18n'
 import { getInsightBySlug } from '@/data/insights'
-import railTripRoute from '@/data/railTripRoute.mjs'
+import { hakoneTripRoute, enodenTripRoute } from '@/data/railTripRoute.mjs'
 import { getPageMetadata } from '@/seo/pageMetadata.mjs'
 import { updateDocumentHead } from '@/seo/documentHead'
 import { updateAnalyticsPage } from '@/utils/pageView'
@@ -58,9 +58,14 @@ const routeDefinitions: RouteDefinition[] = [
     component: () => import('@/pages/InsightsPage.vue'),
   },
   {
-    path: railTripRoute.path,
+    path: hakoneTripRoute.path,
     name: 'RailTrip',
-    component: () => import('@/pages/RailTripPage.vue'),
+    component: () => import('@/pages/HakoneTripRoute.vue'),
+  },
+  {
+    path: enodenTripRoute.path,
+    name: 'EnodenTrip',
+    component: () => import('@/pages/EnodenTripRoute.vue'),
   },
   {
     path: '/insights/:slug',

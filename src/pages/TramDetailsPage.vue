@@ -198,7 +198,7 @@ import HeroSection from '@/components/HeroSection.vue'
 import TransportGuideDetails from '@/components/TransportGuideDetails.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import { getRailPhoto } from '@/data/railPhotos'
-import railTripRoute from '@/data/railTripRoute.mjs'
+import { railTripRoutes } from '@/data/railTripRoute.mjs'
 import type { BookingType, TramCategory } from '@/types/tram'
 import {
   getAllTramsWithTranslations,
@@ -216,7 +216,8 @@ const tram = computed(() => {
 })
 
 const tripPrototypeLink = computed(() => {
-  if (tram.value?.id !== railTripRoute.railId) return undefined
+  const railTripRoute = railTripRoutes.find(({ railId }) => railId === tram.value?.id)
+  if (!railTripRoute) return undefined
   const language = locale.value === 'ja' || locale.value === 'zh-TW' ? locale.value : 'en'
   return {
     path: buildLocalizedRoute(railTripRoute.path, locale.value),

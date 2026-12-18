@@ -138,7 +138,7 @@
     {
       "id": "gora-lunch",
       "group": "gora",
-      "mode": "visit",
+      "mode": "meal",
       "from": "gora",
       "to": "gora",
       "minutes": [
@@ -278,7 +278,8 @@
       "modes": {
         "rail": "Train",
         "walk": "Walk",
-        "visit": "Visit"
+        "visit": "Visit",
+        "meal": "Lunch"
       },
       "minutes": "min",
       "durationUnit": "hours",
@@ -315,7 +316,8 @@
       "modes": {
         "rail": "電車",
         "walk": "徒歩",
-        "visit": "見学"
+        "visit": "見学",
+        "meal": "昼食"
       },
       "minutes": "分",
       "durationUnit": "時間",
@@ -352,7 +354,8 @@
       "modes": {
         "rail": "電車",
         "walk": "步行",
-        "visit": "參觀"
+        "visit": "參觀",
+        "meal": "午餐"
       },
       "minutes": "分鐘",
       "durationUnit": "小時",

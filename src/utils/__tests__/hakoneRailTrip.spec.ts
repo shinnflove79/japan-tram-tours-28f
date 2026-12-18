@@ -15,6 +15,12 @@ describe('Hakone day itinerary', () => {
     expect(returning.map((step) => step.to)).toEqual(branch === 'gora' ? ['gora', 'gora', 'yumoto'] : ['yumoto'])
   })
 
+  it('labels the optional Gora meal as lunch in all three languages', () => {
+    expect(trip.steps.find(({ id }) => id === 'gora-lunch')?.mode).toBe('meal')
+    expect([trip.copy.en.modes.meal, trip.copy.ja.modes.meal, trip.copy['zh-TW'].modes.meal])
+      .toEqual(['Lunch', '昼食', '午餐'])
+  })
+
   it('derives the checked train totals and keeps the museum admission separate', () => {
     expect(trip.fares).toEqual({ baseEachWay: 460, goraExtra: 160, goraBack: 460, museumOnsite: 2000, museumOnline: 1800 })
     expect(hakoneRailFares).toEqual({ direct: 920, viaGora: 1080 })

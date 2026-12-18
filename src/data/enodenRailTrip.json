@@ -1,0 +1,680 @@
+{
+  "start": "kamakura",
+  "end": "fujisawa",
+  "verifiedOn": "2026-12-18",
+  "connectionBufferMinutes": [
+    40,
+    60
+  ],
+  "places": {
+    "kamakura": {
+      "en": "Kamakura Station (EN15)",
+      "ja": "鎌倉駅（EN15）",
+      "zh-TW": "鎌倉站（EN15）"
+    },
+    "hase": {
+      "en": "Hase Station (EN12)",
+      "ja": "長谷駅（EN12）",
+      "zh-TW": "長谷站（EN12）"
+    },
+    "buddha": {
+      "en": "Kōtoku-in (Great Buddha)",
+      "ja": "高徳院（鎌倉大仏）",
+      "zh-TW": "高德院（鎌倉大佛）"
+    },
+    "hasedera": {
+      "en": "Hasedera Temple",
+      "ja": "長谷寺",
+      "zh-TW": "長谷寺"
+    },
+    "enoshima": {
+      "en": "Enoshima Station (EN06)",
+      "ja": "江ノ島駅（EN06）",
+      "zh-TW": "江之島站（EN06）"
+    },
+    "island": {
+      "en": "Enoshima Island",
+      "ja": "江の島",
+      "zh-TW": "江之島"
+    },
+    "shichiri": {
+      "en": "Shichirigahama Station (EN09)",
+      "ja": "七里ヶ浜駅（EN09）",
+      "zh-TW": "七里濱站（EN09）"
+    },
+    "coast": {
+      "en": "Shichirigahama coast",
+      "ja": "七里ヶ浜の海岸",
+      "zh-TW": "七里濱海岸"
+    },
+    "fujisawa": {
+      "en": "Fujisawa Station (EN01)",
+      "ja": "藤沢駅（EN01）",
+      "zh-TW": "藤澤站（EN01）"
+    }
+  },
+  "steps": [
+    {
+      "id": "kamakura-hase",
+      "group": "main",
+      "mode": "rail",
+      "from": "kamakura",
+      "to": "hase",
+      "minutes": [
+        4,
+        7
+      ],
+      "text": {
+        "en": "Take the Fujisawa-bound Enoden from Kamakura. Get off at Hase, the third stop.",
+        "ja": "鎌倉駅で藤沢方面の江ノ電に乗り、3駅目の長谷駅で降ります。",
+        "zh-TW": "從鎌倉站搭往藤澤方向的江之電，在第三站長谷站下車。"
+      }
+    },
+    {
+      "id": "walk-buddha",
+      "group": "main",
+      "mode": "walk",
+      "from": "hase",
+      "to": "buddha",
+      "minutes": [
+        7,
+        10
+      ],
+      "text": {
+        "en": "Follow the signs to the Great Buddha along public streets. Leave extra time when pavements are crowded.",
+        "ja": "公道を通り、大仏の案内表示に従って高徳院へ。歩道が混み合うときは余裕を見てください。",
+        "zh-TW": "沿公共道路與大佛指標走到高德院。人行道擁擠時請多留時間。"
+      }
+    },
+    {
+      "id": "visit-buddha",
+      "group": "main",
+      "mode": "visit",
+      "from": "buddha",
+      "to": "buddha",
+      "minutes": [
+        35,
+        50
+      ],
+      "text": {
+        "en": "See the outdoor Great Buddha. Entry inside the statue has separate hours and an extra fee.",
+        "ja": "境内の大仏を拝観します。大仏の胎内に入る場合は、別料金と受付時間をご確認ください。",
+        "zh-TW": "參觀露天鎌倉大佛。若想進入佛像內部，請另查入場時間及額外費用。"
+      }
+    },
+    {
+      "id": "walk-hasedera",
+      "group": "main",
+      "mode": "walk",
+      "from": "buddha",
+      "to": "hasedera",
+      "minutes": [
+        5,
+        5
+      ],
+      "text": {
+        "en": "Walk to Hasedera along the streets signed for Hase Kannon.",
+        "ja": "長谷観音の案内表示に従って、長谷寺まで歩きます。",
+        "zh-TW": "沿長谷觀音指標步行前往長谷寺。"
+      }
+    },
+    {
+      "id": "visit-hasedera",
+      "group": "main",
+      "mode": "visit",
+      "from": "hasedera",
+      "to": "hasedera",
+      "minutes": [
+        45,
+        70
+      ],
+      "text": {
+        "en": "Allow time for the temple grounds. The upper area involves slopes or steps. Skip the temple if the queue leaves too little time for the island.",
+        "ja": "境内を拝観します。上境内への移動には坂や階段があります。待ち時間が長く江の島に行く時間が足りない場合は、長谷寺を省いても構いません。",
+        "zh-TW": "參訪寺院，上層區域有坡道或階梯。若排隊太久、會壓縮江之島行程，可略過長谷寺。"
+      }
+    },
+    {
+      "id": "hasedera-hase",
+      "group": "main",
+      "mode": "walk",
+      "from": "hasedera",
+      "to": "hase",
+      "minutes": [
+        5,
+        5
+      ],
+      "text": {
+        "en": "Return to Hase Station for the coast-bound leg.",
+        "ja": "海沿いの区間へ向かうため、長谷駅に戻ります。",
+        "zh-TW": "返回長谷站，準備搭車前往海岸方向。"
+      }
+    },
+    {
+      "id": "hase-enoshima",
+      "group": "main",
+      "mode": "rail",
+      "from": "hase",
+      "to": "enoshima",
+      "minutes": [
+        17,
+        20
+      ],
+      "text": {
+        "en": "Take a Fujisawa-bound train to Enoshima. Enjoy the coastal stretch from aboard the train and stay on at Kamakurakōkō-mae.",
+        "ja": "藤沢方面の電車で江ノ島駅へ。鎌倉高校前では降りず、車内から海沿いの景色を楽しみます。",
+        "zh-TW": "搭往藤澤方向的電車到江之島站。行經鎌倉高校前站時可在車內欣賞海岸，無須下車。"
+      }
+    },
+    {
+      "id": "walk-island",
+      "group": "main",
+      "mode": "walk",
+      "from": "enoshima",
+      "to": "island",
+      "minutes": [
+        15,
+        25
+      ],
+      "text": {
+        "en": "Follow Subana Street towards the sea, cross the pedestrian Benten Bridge and stop around the island entrance and the lower end of Nakamise shopping street.",
+        "ja": "すばな通りを海側へ進み、歩行者用の弁天橋を渡ります。島の入口から仲見世通りの下手までが目安です。",
+        "zh-TW": "沿洲鼻通往海邊，走行人專用的弁天橋登島。這段以島入口及弁財天仲見世通下段為範圍。"
+      }
+    },
+    {
+      "id": "island-lunch",
+      "group": "main",
+      "mode": "meal",
+      "from": "island",
+      "to": "island",
+      "minutes": [
+        45,
+        60
+      ],
+      "text": {
+        "en": "Allow time to eat near the island entrance. Choose an open restaurant and keep the return connection in mind.",
+        "ja": "島の入口付近で昼食を取ります。営業中のお店を選び、帰りの接続に余裕を持ちましょう。",
+        "zh-TW": "在島入口附近用午餐。選擇正在營業的店家，並留意回程接駁時間。"
+      }
+    },
+    {
+      "id": "island-walk",
+      "group": "main",
+      "mode": "visit",
+      "from": "island",
+      "to": "island",
+      "minutes": [
+        60,
+        90
+      ],
+      "text": {
+        "en": "Explore the approach and lower parts of the island. Higher paths and shrine areas can involve steep steps. Paid attractions are separate.",
+        "ja": "参道と島の低いエリアを散策します。上の方や神社周辺には急な階段があります。有料施設は別料金です。",
+        "zh-TW": "逛參道與島上較低的區域。上坡路段及神社周邊可能有陡梯，收費景點另計。"
+      }
+    },
+    {
+      "id": "island-station",
+      "group": "main",
+      "mode": "walk",
+      "from": "island",
+      "to": "enoshima",
+      "minutes": [
+        15,
+        25
+      ],
+      "text": {
+        "en": "Retrace the pedestrian bridge and Subana Street to Enoden’s Enoshima Station. The 15–25 minutes each way covers the station-to-entrance walk. Lunch and time on the island are listed separately. Katase-Enoshima is a different station.",
+        "ja": "歩行者用の橋とすばな通りを通って江ノ電の江ノ島駅へ戻ります。片道15～25分は駅から島の入口までの徒歩の目安で、昼食と島内散策は別に見込みます。小田急の片瀬江ノ島駅とは別の駅です。",
+        "zh-TW": "沿行人橋與洲鼻通原路回到江之電江之島站。單程 15–25 分鐘僅計車站到島入口的步行；午餐及島內散步另有時間。小田急片瀨江之島站是另一座車站。"
+      }
+    },
+    {
+      "id": "finish-fujisawa",
+      "group": "direct",
+      "mode": "rail",
+      "from": "enoshima",
+      "to": "fujisawa",
+      "minutes": [
+        10,
+        12
+      ],
+      "text": {
+        "en": "Take an Enoden train toward Fujisawa. The JR and Odakyu stations offer onward connections on separate tickets.",
+        "ja": "藤沢方面の江ノ電で終点へ。JR・小田急へ乗り継ぐ場合は、別途きっぷが必要です。",
+        "zh-TW": "搭江之電到終點藤澤站。續搭 JR 或小田急時須另購車票。"
+      }
+    },
+    {
+      "id": "enoshima-shichiri",
+      "group": "coast",
+      "mode": "rail",
+      "from": "enoshima",
+      "to": "shichiri",
+      "minutes": [
+        6,
+        8
+      ],
+      "text": {
+        "en": "Take a Kamakura-bound train to Shichirigahama. Skip this detour if weather or train queues leave little time.",
+        "ja": "鎌倉方面の電車で七里ヶ浜駅へ。悪天候や混雑で時間に余裕がない場合は、寄り道を見送ります。",
+        "zh-TW": "搭往鎌倉方向的電車到七里濱站。天候不佳或排隊讓時間不足時，請略過這段。"
+      }
+    },
+    {
+      "id": "walk-coast",
+      "group": "coast",
+      "mode": "walk",
+      "from": "shichiri",
+      "to": "coast",
+      "minutes": [
+        2,
+        4
+      ],
+      "text": {
+        "en": "Use public paths and designated crossings to reach the coast. Keep away from the water in rough conditions.",
+        "ja": "公道と指定された横断場所を使って海岸へ。波が荒いときは水辺に近づかないでください。",
+        "zh-TW": "沿公共步道與指定穿越點前往海岸。風浪大時請遠離水邊。"
+      }
+    },
+    {
+      "id": "look-coast",
+      "group": "coast",
+      "mode": "visit",
+      "from": "coast",
+      "to": "coast",
+      "minutes": [
+        25,
+        40
+      ],
+      "text": {
+        "en": "Pause for a sea view where there is room to stand safely. Shichirigahama is unsuitable for swimming.",
+        "ja": "通行の妨げにならない安全な場所で海を眺めます。七里ヶ浜は遊泳には適していません。",
+        "zh-TW": "在不妨礙通行的安全位置賞海。七里濱不適合游泳。"
+      }
+    },
+    {
+      "id": "return-shichiri",
+      "group": "coast",
+      "mode": "walk",
+      "from": "coast",
+      "to": "shichiri",
+      "minutes": [
+        2,
+        4
+      ],
+      "text": {
+        "en": "Walk back to the station before your preferred departure.",
+        "ja": "乗りたい電車の時間に余裕を持って駅に戻ります。",
+        "zh-TW": "預留時間走回車站，搭乘下一段電車。"
+      }
+    },
+    {
+      "id": "return-kamakura",
+      "group": "coast",
+      "mode": "rail",
+      "from": "shichiri",
+      "to": "kamakura",
+      "minutes": [
+        14,
+        18
+      ],
+      "text": {
+        "en": "Take the train to Kamakura for your onward JR connection.",
+        "ja": "鎌倉行きに乗り、鎌倉駅から先はJRなどに乗り継ぎます。",
+        "zh-TW": "搭車返回鎌倉站，再轉乘 JR 等其他交通。"
+      }
+    }
+  ],
+  "sources": {
+    "status": {
+      "url": "https://www.enoden.co.jp/en/",
+      "label": {
+        "en": "Enoden rail status",
+        "ja": "江ノ電の運行状況",
+        "zh-TW": "江之電行駛狀況"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/",
+        "zh-TW": "https://www.enoden.co.jp/tc/"
+      }
+    },
+    "hase": {
+      "url": "https://www.enoden.co.jp/en/train/station/hase/",
+      "label": {
+        "en": "Hase Station and fares",
+        "ja": "長谷駅と運賃",
+        "zh-TW": "長谷站與票價"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/train/station/hase/",
+        "zh-TW": "https://www.enoden.co.jp/tc/train/station/hase/"
+      }
+    },
+    "enoshima": {
+      "url": "https://www.enoden.co.jp/en/train/station/enoshima/",
+      "label": {
+        "en": "Enoshima Station and fares",
+        "ja": "江ノ島駅と運賃",
+        "zh-TW": "江之島站與票價"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/train/station/enoshima/",
+        "zh-TW": "https://www.enoden.co.jp/tc/train/station/enoshima/"
+      }
+    },
+    "fujisawa": {
+      "url": "https://www.enoden.co.jp/en/train/station/fujisawa/",
+      "label": {
+        "en": "Fujisawa Station and connections",
+        "ja": "藤沢駅と乗り継ぎ",
+        "zh-TW": "藤澤站與轉乘"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/train/station/fujisawa/",
+        "zh-TW": "https://www.enoden.co.jp/tc/train/station/fujisawa/"
+      }
+    },
+    "shichiri": {
+      "url": "https://www.enoden.co.jp/en/train/station/shichirigahama/",
+      "label": {
+        "en": "Shichirigahama Station and fares",
+        "ja": "七里ヶ浜駅と運賃",
+        "zh-TW": "七里濱站與票價"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/train/station/shichirigahama/",
+        "zh-TW": "https://www.enoden.co.jp/tc/train/station/shichirigahama/"
+      }
+    },
+    "kamakura": {
+      "url": "https://www.enoden.co.jp/en/train/station/kamakura/",
+      "label": {
+        "en": "Kamakura Station and fares",
+        "ja": "鎌倉駅と運賃",
+        "zh-TW": "鎌倉站與票價"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/train/station/kamakura/",
+        "zh-TW": "https://www.enoden.co.jp/tc/train/station/kamakura/"
+      }
+    },
+    "pass": {
+      "url": "https://www.enoden.co.jp/en/tourism/ticket/noriorikun/",
+      "label": {
+        "en": "Official Noriorikun information",
+        "ja": "のりおりくん公式案内",
+        "zh-TW": "Noriorikun 官方說明"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/tourism/ticket/noriorikun/",
+        "zh-TW": "https://www.enoden.co.jp/tc/tourism/ticket/noriorikun/"
+      }
+    },
+    "safety": {
+      "url": "https://www.enoden.co.jp/en/train/please/",
+      "label": {
+        "en": "Enoden safety and photography rules",
+        "ja": "江ノ電の安全・撮影のお願い",
+        "zh-TW": "江之電安全與拍攝須知"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/train/please/",
+        "zh-TW": "https://www.enoden.co.jp/tc/train/please/"
+      }
+    },
+    "buddha": {
+      "url": "https://www.kotoku-in.jp/en/",
+      "label": {
+        "en": "Kōtoku-in hours and tickets",
+        "ja": "高徳院の拝観案内",
+        "zh-TW": "高德院開放時間與門票（英文）"
+      },
+      "byLocale": {
+        "ja": "https://www.kotoku-in.jp/"
+      }
+    },
+    "hasedera": {
+      "url": "https://www.hasedera.jp/en/guide/",
+      "label": {
+        "en": "Hasedera hours and tickets",
+        "ja": "長谷寺の拝観案内",
+        "zh-TW": "長谷寺開放時間與門票（英文）"
+      },
+      "byLocale": {
+        "ja": "https://www.hasedera.jp/guide/"
+      }
+    },
+    "island": {
+      "url": "https://www.enoden.co.jp/en/tourism/access/",
+      "label": {
+        "en": "Enoden access and connections",
+        "ja": "江ノ島駅からのアクセス",
+        "zh-TW": "江之電沿線交通"
+      },
+      "byLocale": {
+        "ja": "https://www.enoden.co.jp/train/station/enoshima/",
+        "zh-TW": "https://www.enoden.co.jp/tc/tourism/access/"
+      }
+    },
+    "coast": {
+      "url": "https://visit.trip-kamakura.com/things-to-do/shichirigahama-beach/",
+      "label": {
+        "en": "Kamakura tourism: Shichirigahama coast",
+        "ja": "鎌倉観光：七里ヶ浜の海岸（英語）",
+        "zh-TW": "鎌倉觀光：七里濱海岸（英文）"
+      }
+    },
+    "manners": {
+      "url": "https://visit.trip-kamakura.com/guidelines/",
+      "label": {
+        "en": "Kamakura visitor etiquette",
+        "ja": "鎌倉の観光マナー（英語）",
+        "zh-TW": "鎌倉旅遊禮儀（英文）"
+      }
+    },
+    "bus": {
+      "url": "https://www.kotoku-in.jp/en/",
+      "label": {
+        "en": "Kōtoku-in access by bus",
+        "ja": "高徳院へのバスでのアクセス",
+        "zh-TW": "高德院巴士交通（英文）"
+      },
+      "byLocale": {
+        "ja": "https://www.kotoku-in.jp/"
+      }
+    },
+    "weather": {
+      "url": "https://www.jma.go.jp/bosai/map.html#contents=warning&lang=en",
+      "label": {
+        "en": "Japan Meteorological Agency warnings",
+        "ja": "気象庁の防災情報",
+        "zh-TW": "日本氣象廳警報（英文）"
+      },
+      "byLocale": {
+        "ja": "https://www.jma.go.jp/bosai/map.html#contents=warning"
+      }
+    },
+    "islandWalk": {
+      "url": "https://www.fujisawa-kanko.jp/shopping/",
+      "label": {
+        "en": "Fujisawa tourism: walking to Nakamise (Japanese)",
+        "ja": "藤沢観光：仲見世通りまでの徒歩案内",
+        "zh-TW": "藤澤觀光：仲見世通步行資訊（日文）"
+      }
+    }
+  },
+  "fares": {
+    "kamakuraHase": 200,
+    "haseEnoshima": 260,
+    "enoshimaFujisawa": 220,
+    "enoshimaShichiri": 220,
+    "shichiriKamakura": 260,
+    "dayPass": 800,
+    "buddha": 300,
+    "hasedera": 400
+  },
+  "hours": {
+    "buddhaSummer": [
+      "08:00",
+      "17:30",
+      "17:15"
+    ],
+    "buddhaWinter": [
+      "08:00",
+      "17:00",
+      "16:45"
+    ],
+    "haseSummer": [
+      "08:00",
+      "17:30",
+      "17:00"
+    ],
+    "haseWinter": [
+      "08:00",
+      "17:00",
+      "16:30"
+    ]
+  },
+  "copy": {
+    "en": {
+      "startLabel": "Start → basic finish",
+      "duration": "Typical · base route",
+      "via": "Typical · coast detour",
+      "unit": "hours",
+      "minutes": "min",
+      "check": "Check Enoden service",
+      "steps": "Kamakura, Hase and Enoshima",
+      "condition": "Start in Kamakura in the morning so the temples come first. Starting in Fujisawa works if your connections are better there, but visit the island first only if you can still reach Hase before the temples’ last entry.",
+      "timing": "minutes of waiting and transfer margin are included, along with lunch. The typical estimates use the midpoint of the step ranges. The conservative budgets round their upper end up. Both are station to station. On weekends, public holidays or if queues build at attractions, allow extra time or shorten the itinerary.",
+      "return": "Choose how to finish",
+      "direct": "A. Finish at Fujisawa",
+      "extension": "B. Optional coast stop and return to Kamakura",
+      "tickets": "Train tickets and day pass",
+      "basicFare": "A · ordinary adult train fares",
+      "extensionFare": "B · ordinary adult train fares",
+      "passFare": "Adult Noriorikun pass",
+      "ticketNote": "Ordinary tickets or a compatible transport IC card cost less for route A. For route B, the pass costs less than paying for the listed rides separately. Noriorikun is valid on the date of issue for unlimited rides on Enoden trains. Buses, other railways and admission are separate.",
+      "visits": "Temple hours and admission",
+      "buddhaSummer": "Kōtoku-in · April–September",
+      "buddhaWinter": "Kōtoku-in · October–March",
+      "haseSummer": "Hasedera · April–June",
+      "haseWinter": "Hasedera · July–March",
+      "templeFares": "Adult admission: Great Buddha / Hasedera",
+      "last": "last entry",
+      "access": "Check notices before leaving. If travelling with a wheelchair or stroller on a Fujisawa-bound train, tell station staff before boarding for Hase so they can arrange the temporary ramp exit.",
+      "fallback": "Crowds, bad weather or suspended trains",
+      "backup": "On busy days, travel early and shorten the trip if queues build. In strong wind, rough seas, or when warnings or access restrictions apply, skip coastal stops and the island. If Enoden is suspended, shorten the day to Hase if the regular bus from Kamakura to Daibutsu-mae is running. If already on the island side, check bridge access and Odakyu service from Katase-Enoshima before changing plans. Roads and other services can also be disrupted; no replacement is guaranteed.",
+      "safety": "Kamakurakōkō-mae crossing safety",
+      "safetyNote": "This is a working crossing in a residential area. Never stand in the road or on the tracks to take photos. Stay behind barriers, keep pavements and entrances clear, follow staff instructions, and avoid photographing residents without permission. If it is crowded, keep moving or stay on the train.",
+      "sources": "Official checks",
+      "verified": "Sources checked",
+      "rail": "Enoshima Electric Railway guide",
+      "modes": {
+        "rail": "Train",
+        "walk": "Walk",
+        "visit": "Visit",
+        "meal": "Lunch"
+      },
+      "planning": "Conservative time budget",
+      "baseTotal": "A · train and both temple admissions",
+      "coastTotal": "B · day pass and both temple admissions",
+      "exclusions": "Totals are per adult. Meals, other transport and extra paid experiences are separate.",
+      "planningDirect": "Base",
+      "planningExtension": "Coast detour"
+    },
+    "ja": {
+      "startLabel": "出発 → 基本コースの終点",
+      "duration": "通常・基本ルート",
+      "via": "通常・海岸経由",
+      "unit": "時間",
+      "minutes": "分",
+      "check": "江ノ電の運行状況を確認",
+      "steps": "鎌倉・長谷・江の島",
+      "condition": "朝に鎌倉を出発し、寺院を先に訪ねます。藤沢の方が乗り継ぎやすい場合は逆回りもできますが、長谷の寺院の最終入場に間に合う場合に限り、江の島を先に訪ねましょう。",
+      "timing": "分の待ち時間・乗り継ぎの余裕と昼食を含みます。通常の目安は各区間の所要時間幅の中央値、余裕を持った目安は上限を切り上げた時間です。いずれも最初の駅から最後の駅までの時間です。土日祝や観光施設に行列がある場合は、時間を追加するか行程を短縮してください。",
+      "return": "旅の終え方を選ぶ",
+      "direct": "A. 藤沢駅で終了",
+      "extension": "B. 七里ヶ浜に寄って鎌倉へ戻る（任意）",
+      "tickets": "電車の運賃と一日乗車券",
+      "basicFare": "A · 大人の普通運賃合計",
+      "extensionFare": "B · 大人の普通運賃合計",
+      "passFare": "のりおりくん（大人）",
+      "ticketNote": "Aは普通きっぷ・対応する交通系ICカードの方が安く、Bは記載の区間ごとに買うより一日券の方が安くなります。のりおりくんは発行日当日、江ノ電の電車全線で乗り降り自由です。バス、他社線、拝観料は別です。",
+      "visits": "寺院の拝観時間と料金",
+      "buddhaSummer": "高徳院 · 4～9月",
+      "buddhaWinter": "高徳院 · 10～3月",
+      "haseSummer": "長谷寺 · 4～6月",
+      "haseWinter": "長谷寺 · 7～3月",
+      "templeFares": "大人拝観料：大仏／長谷寺",
+      "last": "最終入場",
+      "access": "出発前に各施設のお知らせをご確認ください。車いすやベビーカーで藤沢方面の電車から長谷駅へ降りる場合は、臨時スロープ出口を開けてもらうため、乗車駅の係員にお声がけください。",
+      "fallback": "混雑・悪天候・運休時",
+      "backup": "混雑日は早めに出発し、待ち列が伸びたら行程を短縮しましょう。強風・高波・警報・通行規制時は海岸と江の島を見送ります。江ノ電が運休した場合は、鎌倉駅から大仏前への路線バスが運行していれば長谷だけに絞る方法があります。江の島側にいるときは、橋の通行と小田急片瀬江ノ島駅からの運行を確認してから予定を変更してください。道路や他社線も影響を受けるため、代替交通は保証されません。",
+      "safety": "鎌倉高校前の踏切での安全",
+      "safetyNote": "住宅地にある現役の踏切です。撮影のために車道や線路内に立ち入らず、遮断機の内側に入らないでください。歩道や出入口をふさがず、係員の指示に従い、住民の無断撮影は控えます。混雑時は立ち止まらず、下車せずに車内から景色を見る方法もあります。",
+      "sources": "公式情報の確認",
+      "verified": "確認日",
+      "rail": "江ノ電の乗車ガイド",
+      "modes": {
+        "rail": "電車",
+        "walk": "徒歩",
+        "visit": "見学",
+        "meal": "昼食"
+      },
+      "planning": "余裕を持った時間の目安",
+      "baseTotal": "A · 電車と両寺院の拝観料の合計",
+      "coastTotal": "B · 一日券と両寺院の拝観料の合計",
+      "exclusions": "大人1人分の合計です。食事代、その他の交通費、有料の追加体験は含みません。",
+      "planningDirect": "基本",
+      "planningExtension": "海岸経由"
+    },
+    "zh-TW": {
+      "startLabel": "出發 → 基本路線終點",
+      "duration": "一般 · 基本路線",
+      "via": "一般 · 海岸延伸",
+      "unit": "小時",
+      "minutes": "分鐘",
+      "check": "查詢江之電行駛狀況",
+      "steps": "鎌倉、長谷與江之島",
+      "condition": "建議早上從鎌倉站出發，先參訪寺院。若從藤澤站轉乘較方便，也可反向走；先遊江之島前，請確認抵達長谷時仍可入寺。",
+      "timing": "分鐘候車與轉乘緩衝已計入，也含午餐。一般耗時取各段估算範圍的中間值；較寬裕的預算以各段上限加總後向上取整。兩者均以起訖站為準。遇週末、國定假日或景點排隊，請多留時間或縮短行程。",
+      "return": "選擇返程路線",
+      "direct": "A. 在藤澤站結束",
+      "extension": "B. 可選行程：經七里濱返回鎌倉",
+      "tickets": "電車票價與一日券",
+      "basicFare": "A · 成人普通車資合計",
+      "extensionFare": "B · 成人普通車資合計",
+      "passFare": "Noriorikun 成人一日券",
+      "ticketNote": "A 路線使用普通車票或適用的交通 IC 卡較便宜；B 路線以一日券較划算。Noriorikun 限發行當日使用，可不限次數搭乘江之電全線電車，巴士、其他鐵路及景點門票另計。",
+      "visits": "寺院開放時間與門票",
+      "buddhaSummer": "高德院 · 4 至 9 月",
+      "buddhaWinter": "高德院 · 10 至 3 月",
+      "haseSummer": "長谷寺 · 4 至 6 月",
+      "haseWinter": "長谷寺 · 7 至 3 月",
+      "templeFares": "成人門票：鎌倉大佛／長谷寺",
+      "last": "最後入場",
+      "access": "出發前請查看景點公告。若使用輪椅或嬰兒車、搭往藤澤方向的電車並在長谷站下車，請在上車前告知站務人員，以便安排臨時坡道出口。",
+      "fallback": "人潮、惡劣天候或停駛時",
+      "backup": "人潮多時請提早出發，排隊過長就縮短行程。遇強風、大浪、警報或通行限制時，請略過海岸與江之島。江之電停駛時，若鎌倉站往大佛前的公車仍有行駛，可把行程縮短至長谷一帶。若已在江之島一側，改道前先確認橋梁通行及小田急片瀨江之島站的班次。道路及其他鐵路也可能受影響，無法保證替代交通。",
+      "safety": "鎌倉高校前平交道安全",
+      "safetyNote": "這是住宅區內仍在使用的平交道。請勿為拍照站在車道或進入軌道，並留在柵欄外。勿堵住人行道或住家出入口，請聽從工作人員指示，避免未經同意拍攝居民。人多時請繼續通行，或留在車內欣賞景色。",
+      "sources": "官方資訊與查詢入口",
+      "verified": "資料查核日期",
+      "rail": "江之島電鐵乘車指南",
+      "modes": {
+        "rail": "電車",
+        "walk": "步行",
+        "visit": "參觀",
+        "meal": "午餐"
+      },
+      "planning": "較寬裕的時間預算",
+      "baseTotal": "A · 電車與兩處寺院門票合計",
+      "coastTotal": "B · 一日券與兩處寺院門票合計",
+      "exclusions": "以上為每位成人的合計，不含餐費、其他交通及額外收費體驗。",
+      "planningDirect": "基本",
+      "planningExtension": "海岸延伸"
+    }
+  }
+}

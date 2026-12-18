@@ -1,4 +1,4 @@
-import railTripRoute from '../data/railTripRoute.mjs'
+import { getRailTripRoute } from '../data/railTripRoute.mjs'
 import railPhotos from '../data/railPhotos.json' with { type: 'json' }
 import shareImages from '../data/shareImages.json' with { type: 'json' }
 import imageCreditsCopy from '../data/imageCreditsCopy.json' with { type: 'json' }
@@ -147,11 +147,12 @@ export const shareImageAttributes = (page) => [
 ]
 
 export const getPageMetadata = (path, locale, content) => {
+  const railTripRoute = getRailTripRoute(path)
   let copy
   if (path === '/') {
     const home = homeByLocale[locale]
     copy = { title: `${home.heroTitle} | ${SITE_NAME}`, description: home.heroSubtitle }
-  } else if (path === railTripRoute.path) {
+  } else if (railTripRoute) {
     const trip = railTripRoute.copy[locale]
     copy = { title: trip.title + ' | ' + SITE_NAME, description: trip.excerpt }
   } else if (content) {
@@ -186,9 +187,8 @@ export const getPageMetadata = (path, locale, content) => {
       }).replace(/</g, '\\u003c')
     : undefined
 
-  const isTrip = path === railTripRoute.path
-  const shareImage = getRailShareImage(isTrip ? '/tram/' + railTripRoute.railId : path, locale)
-  if (isTrip) {
+  const shareImage = getRailShareImage(railTripRoute ? '/tram/' + railTripRoute.railId : path, locale)
+  if (railTripRoute) {
     structuredData = JSON.stringify({
       '@context': 'https://schema.org',
       '@graph': [

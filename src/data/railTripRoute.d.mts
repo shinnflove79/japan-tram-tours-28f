@@ -1,10 +1,15 @@
 import type { SupportedLocale } from '../utils/localeRouting'
 
-declare const route: {
+export type RailTripRoute = {
   path: string
   railId: string
   insightsLabel: Record<SupportedLocale, string>
   copy: Record<SupportedLocale, { title: string; excerpt: string; cta: string }>
 }
 
-export default route
+export const railTripRoutes: RailTripRoute[]
+export const getRailTripRoute: (path: string) => RailTripRoute | undefined
+
+export const hakoneTripRoute: RailTripRoute
+export const enodenTripRoute: RailTripRoute
+export default hakoneTripRoute
