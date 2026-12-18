@@ -1,3 +1,4 @@
+import railTripRoute from '../src/data/railTripRoute.mjs'
 ﻿import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { STATIC_PAGE_PATHS, isIndexablePath } from '../src/seo/pageMetadata.mjs'
@@ -20,7 +21,7 @@ const insightsSource = readFileSync(insightsFile, 'utf8')
 const insightSlugs = Array.from(insightsSource.matchAll(/slug:\s*'([^']+)'/g)).map((match) => match[1])
 const tramPaths = tramIds.map((id) => `/tram/${id}`)
 const insightPaths = insightSlugs.map((slug) => `/insights/${slug}`)
-const indexablePaths = [...STATIC_PAGE_PATHS, ...insightPaths, ...tramPaths].filter(isIndexablePath)
+const indexablePaths = [...STATIC_PAGE_PATHS, ...insightPaths, railTripRoute.path, ...tramPaths].filter(isIndexablePath)
 const supportedLocales = ['en', 'ja', 'zh-TW']
 const localeToHrefLang = {
   en: 'en',

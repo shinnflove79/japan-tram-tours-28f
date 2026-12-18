@@ -1,3 +1,4 @@
+import railTripRoute from '../src/data/railTripRoute.mjs'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import enMessages from '../src/locales/en.json' with { type: 'json' }
@@ -180,6 +181,7 @@ for (const locale of SUPPORTED_LOCALES) {
     const copy = article.content[locale]
     await writePage(`/insights/${article.slug}`, locale, { title: copy.title, description: copy.excerpt })
   }
+  await writePage(railTripRoute.path, locale)
 }
 
 // A top-level 404.html opts out of the Pages SPA 200 fallback.
@@ -195,5 +197,7 @@ const notFoundPage = renderPage(language, notFoundHead).replace(
 )
 writeFileSync(resolve(distDir, '404.html'), notFoundPage, 'utf8')
 
-const pageCount = (STATIC_PAGE_PATHS.length + trams.length + insights.length) * SUPPORTED_LOCALES.length
+if (previewBuild) writeFileSync(resolve(distDir, '_headers'), '/*\n  X-Robots-Tag: noindex, follow\n', 'utf8')
+
+const pageCount = (STATIC_PAGE_PATHS.length + trams.length + insights.length + 1) * SUPPORTED_LOCALES.length
 console.log(`Prerendered full HTML for ${pageCount} localized pages and a 404 fallback`)

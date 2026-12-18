@@ -96,6 +96,12 @@
           </router-link>
         </div>
 
+        <div v-if="tripPrototypeLink" class="mb-8">
+          <router-link :to="tripPrototypeLink.path" class="font-semibold text-primary underline" data-rail-trip-link>
+            {{ tripPrototypeLink.label }}
+          </router-link>
+        </div>
+
         <div class="mb-12 rounded-2xl border border-primary/20 bg-primary/5 p-6">
           <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ safeCopy.noticeTitle }}</h2>
           <p class="mb-3 font-body leading-7 text-gray-700">{{ safeCopy.noticeBody }}</p>
@@ -192,6 +198,7 @@ import HeroSection from '@/components/HeroSection.vue'
 import TransportGuideDetails from '@/components/TransportGuideDetails.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import { getRailPhoto } from '@/data/railPhotos'
+import railTripRoute from '@/data/railTripRoute.mjs'
 import type { BookingType, TramCategory } from '@/types/tram'
 import {
   getAllTramsWithTranslations,
@@ -208,6 +215,14 @@ const tram = computed(() => {
   return getTramWithTranslations(id, locale.value)
 })
 
+const tripPrototypeLink = computed(() => {
+  if (tram.value?.id !== railTripRoute.railId) return undefined
+  const language = locale.value === 'ja' || locale.value === 'zh-TW' ? locale.value : 'en'
+  return {
+    path: buildLocalizedRoute(railTripRoute.path, locale.value),
+    label: railTripRoute.copy[language].cta,
+  }
+})
 const transportGuide = computed(() => getTransportGuideWithTranslations(String(route.params.id), locale.value))
 
 const conanDetails = computed(() => {

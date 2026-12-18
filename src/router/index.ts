@@ -8,6 +8,7 @@ import {
 import HomePage from '@/pages/HomePage.vue'
 import i18n from '@/i18n'
 import { getInsightBySlug } from '@/data/insights'
+import railTripRoute from '@/data/railTripRoute.mjs'
 import { getPageMetadata } from '@/seo/pageMetadata.mjs'
 import { updateDocumentHead } from '@/seo/documentHead'
 import { updateAnalyticsPage } from '@/utils/pageView'
@@ -57,6 +58,11 @@ const routeDefinitions: RouteDefinition[] = [
     component: () => import('@/pages/InsightsPage.vue'),
   },
   {
+    path: railTripRoute.path,
+    name: 'RailTrip',
+    component: () => import('@/pages/RailTripPage.vue'),
+  },
+  {
     path: '/insights/:slug',
     name: 'InsightDetail',
     component: () => import('@/pages/InsightDetailPage.vue'),
@@ -77,6 +83,7 @@ const routeDefinitions: RouteDefinition[] = [
     component: () => import('@/pages/ImageCreditsPage.vue'),
   },
 ]
+
 
 const buildLocalizedRoutes = (locale: SupportedLocale) => {
   const pathPrefix = locale === DEFAULT_LOCALE ? '' : `/${locale === 'zh-TW' ? 'zh-tw' : locale}`
@@ -173,8 +180,7 @@ router.afterEach((to, _from, failure) => {
 
   const page = getPageMetadata(basePath, locale, content)
   updateDocumentHead(page, locale)
-
-  updateAnalyticsPage(page && { title: page.title, path: to.path })
+  updateAnalyticsPage(page ? { title: page.title, path: to.path } : null)
 })
 
 export default router

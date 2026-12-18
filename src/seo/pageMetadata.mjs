@@ -1,3 +1,4 @@
+import railTripRoute from '../data/railTripRoute.mjs'
 import railPhotos from '../data/railPhotos.json' with { type: 'json' }
 import shareImages from '../data/shareImages.json' with { type: 'json' }
 import imageCreditsCopy from '../data/imageCreditsCopy.json' with { type: 'json' }
@@ -104,7 +105,8 @@ export const buildLocalizedPath = (path, locale) => {
   return prefix && path === '/' ? prefix : prefix + path
 }
 
-export const isIndexablePath = (path) => path !== '/gallery' && path !== '/image-credits'
+export const isIndexablePath = (path) =>
+  path !== '/gallery' && path !== '/image-credits'
 
 const absoluteUrl = (path) => new URL(path, SITE_URL).href
 
@@ -149,6 +151,9 @@ export const getPageMetadata = (path, locale, content) => {
   if (path === '/') {
     const home = homeByLocale[locale]
     copy = { title: `${home.heroTitle} | ${SITE_NAME}`, description: home.heroSubtitle }
+  } else if (path === railTripRoute.path) {
+    const trip = railTripRoute.copy[locale]
+    copy = { title: trip.title + ' | ' + SITE_NAME, description: trip.excerpt }
   } else if (content) {
     copy = { ...content, title: `${content.title} | ${SITE_NAME}` }
     if (path === '/tram/detective-conan-train') {
@@ -170,7 +175,7 @@ export const getPageMetadata = (path, locale, content) => {
   alternates.push({ language: 'x-default', href: alternates[0].href })
 
   const language = languageByLocale[locale]
-  const structuredData = content && path === '/tram/jr-east-holiday-express'
+  let structuredData = content && path === '/tram/jr-east-holiday-express'
     ? JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebPage',
@@ -181,7 +186,21 @@ export const getPageMetadata = (path, locale, content) => {
       }).replace(/</g, '\\u003c')
     : undefined
 
-  const shareImage = getRailShareImage(path, locale)
+  const isTrip = path === railTripRoute.path
+  const shareImage = getRailShareImage(isTrip ? '/tram/' + railTripRoute.railId : path, locale)
+  if (isTrip) {
+    structuredData = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'Article', headline: railTripRoute.copy[locale].title, description: copy.description,
+          mainEntityOfPage: canonical, inLanguage: locale, publisher: { '@type': 'Organization', name: SITE_NAME } },
+        { '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: railTripRoute.insightsLabel[locale], item: absoluteUrl(buildLocalizedPath('/insights', locale)) },
+          { '@type': 'ListItem', position: 2, name: railTripRoute.copy[locale].title, item: canonical },
+        ] },
+      ],
+    }).replace(/</g, '\\u003c')
+  }
 
   return {
     title: copy.title,

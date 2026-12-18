@@ -1,0 +1,389 @@
+{
+  "verifiedOn": "2026-12-18",
+  "start": "yumoto",
+  "end": "yumoto",
+  "durationHours": {
+    "direct": [
+      4,
+      5
+    ],
+    "gora": [
+      5,
+      6
+    ]
+  },
+  "connectionBufferMinutes": [
+    20,
+    30
+  ],
+  "places": {
+    "yumoto": {
+      "en": "Hakone-Yumoto Station · OH51",
+      "ja": "箱根湯本駅（OH51）",
+      "zh-TW": "箱根湯本站（OH51）"
+    },
+    "forest": {
+      "en": "Chokoku-no-Mori Station · OH56",
+      "ja": "彫刻の森駅（OH56）",
+      "zh-TW": "雕刻之森站（OH56）"
+    },
+    "museum": {
+      "en": "The Hakone Open-Air Museum",
+      "ja": "彫刻の森美術館",
+      "zh-TW": "箱根雕刻之森美術館"
+    },
+    "gora": {
+      "en": "Gora Station · OH57",
+      "ja": "強羅駅（OH57）",
+      "zh-TW": "強羅站（OH57）"
+    }
+  },
+  "steps": [
+    {
+      "id": "outbound",
+      "group": "main",
+      "mode": "rail",
+      "from": "yumoto",
+      "to": "forest",
+      "minutes": [
+        35,
+        40
+      ],
+      "text": {
+        "en": "Take a Gora-bound Hakone Tozan train. Get off at Chokoku-no-Mori, one stop before Gora. The estimate excludes waiting.",
+        "ja": "強羅行きの箱根登山電車に乗り、強羅の一つ手前の彫刻の森駅で降ります。所要時間に待ち時間は含みません。",
+        "zh-TW": "搭乘往強羅方向的箱根登山電車，在強羅站前一站「雕刻之森站」下車。所列時間未包含候車。"
+      }
+    },
+    {
+      "id": "walk-in",
+      "group": "main",
+      "mode": "walk",
+      "from": "forest",
+      "to": "museum",
+      "minutes": [
+        2,
+        2
+      ],
+      "text": {
+        "en": "Follow the museum signs from the station to the entrance.",
+        "ja": "駅を出たら、美術館の案内に沿って正面入口へ。",
+        "zh-TW": "出站後沿美術館指標步行至正門。"
+      }
+    },
+    {
+      "id": "museum-visit",
+      "group": "main",
+      "mode": "visit",
+      "from": "museum",
+      "minutes": [
+        120,
+        180
+      ],
+      "text": {
+        "en": "Explore the outdoor sculptures and indoor galleries. Check opening and admission details below before setting out.",
+        "ja": "屋外彫刻や屋内展示を見学します。出発前に下の開館・入館案内を確認してください。",
+        "zh-TW": "參觀戶外雕塑及室內展區，出發前請先查看下方的開放與入場資訊。"
+      },
+      "to": "museum"
+    },
+    {
+      "id": "walk-back",
+      "group": "main",
+      "mode": "walk",
+      "from": "museum",
+      "to": "forest",
+      "minutes": [
+        2,
+        2
+      ],
+      "text": {
+        "en": "Walk back to the station and choose a return route below.",
+        "ja": "来た道を駅まで戻り、下のどちらかの帰路を選びます。",
+        "zh-TW": "沿原路走回車站，再選擇下列其中一條返程路線。"
+      }
+    },
+    {
+      "id": "return",
+      "group": "direct",
+      "mode": "rail",
+      "from": "forest",
+      "to": "yumoto",
+      "minutes": [
+        35,
+        40
+      ],
+      "text": {
+        "en": "Board a Hakone-Yumoto-bound train at Chokoku-no-Mori. Check departures and any onward connection before you leave the museum.",
+        "ja": "彫刻の森駅から箱根湯本方面の電車に乗ります。美術館を出る前に発車時刻と乗り継ぎを確認してください。",
+        "zh-TW": "在雕刻之森站搭往箱根湯本方向的電車。離開美術館前，請確認班次及後續接駁。"
+      }
+    },
+    {
+      "id": "gora-train",
+      "group": "gora",
+      "mode": "rail",
+      "from": "forest",
+      "to": "gora",
+      "minutes": [
+        3,
+        3
+      ],
+      "text": {
+        "en": "Take a Gora-bound train one stop to Gora (OH57).",
+        "ja": "強羅方面の電車で一駅先の強羅駅（OH57）へ。",
+        "zh-TW": "搭往強羅方向的電車，一站後在強羅站（OH57）下車。"
+      }
+    },
+    {
+      "id": "gora-lunch",
+      "group": "gora",
+      "mode": "visit",
+      "from": "gora",
+      "to": "gora",
+      "minutes": [
+        45,
+        60
+      ],
+      "text": {
+        "en": "Allow time for lunch near the station and the walk back. Check opening hours and queues first.",
+        "ja": "強羅駅周辺で昼食を取り、駅へ戻ります。営業時間と混雑を事前に確認してください。",
+        "zh-TW": "在強羅站附近用午餐後走回車站，請先查看營業時間及排隊情況。"
+      }
+    },
+    {
+      "id": "gora-return",
+      "group": "gora",
+      "mode": "rail",
+      "from": "gora",
+      "to": "yumoto",
+      "minutes": [
+        40,
+        40
+      ],
+      "text": {
+        "en": "Take a Hakone-Yumoto-bound train from Gora. Leave extra time for a reserved onward connection.",
+        "ja": "強羅駅から箱根湯本方面の電車に乗ります。乗り継ぎを予約している場合は余裕を持ってください。",
+        "zh-TW": "從強羅站搭往箱根湯本方向的電車。如已預約後續班次，請多留一點時間。"
+      }
+    }
+  ],
+  "sources": {
+    "rail": {
+      "url": "https://www.hakonenavi.jp/hakone-tozan/",
+      "label": {
+        "en": "Hakone Navi · rail route and fares (Japanese)",
+        "ja": "箱根ナビ：路線・電車運賃",
+        "zh-TW": "箱根 Navi：路線與電車車資（日文）"
+      }
+    },
+    "access": {
+      "url": "https://www.hakone-oam.or.jp/en/aboutus/access",
+      "byLocale": {
+        "ja": "https://www.hakone-oam.or.jp/aboutus/access",
+        "zh-TW": "https://www.hakone-oam.or.jp/zhhant/aboutus/access"
+      },
+      "label": {
+        "en": "Museum · walking and bus access",
+        "ja": "美術館：電車・バスでのアクセス",
+        "zh-TW": "美術館：步行與巴士交通"
+      }
+    },
+    "museum": {
+      "url": "https://www.hakone-oam.or.jp/en/info/",
+      "byLocale": {
+        "ja": "https://www.hakone-oam.or.jp/info/",
+        "zh-TW": "https://www.hakone-oam.or.jp/zhhant/info/"
+      },
+      "label": {
+        "en": "Museum · opening hours and admission",
+        "ja": "美術館：開館時間・入館料",
+        "zh-TW": "美術館：開放時間及門票"
+      }
+    },
+    "gora": {
+      "url": "https://www.hakonenavi.jp/area/gora/",
+      "label": {
+        "en": "Hakone Navi · Gora area guide (Japanese)",
+        "ja": "箱根ナビ：強羅エリアガイド",
+        "zh-TW": "箱根 Navi：強羅地區指南（日文）"
+      }
+    },
+    "return": {
+      "url": "https://www.hakonenavi.jp/tozan_schedule/release/S5010_001001.pdf",
+      "label": {
+        "en": "Chokoku-no-Mori station timetable (PDF)",
+        "ja": "彫刻の森駅の時刻表（PDF）",
+        "zh-TW": "雕刻之森站時刻表（PDF）"
+      }
+    },
+    "pass": {
+      "url": "https://odakyu-global.com/passes/hakone-freepass/",
+      "label": {
+        "en": "Odakyu · Freepass and Romancecar conditions",
+        "ja": "箱根ナビ：箱根フリーパス",
+        "zh-TW": "箱根 Navi：箱根周遊券"
+      },
+      "byLocale": {
+        "ja": "https://www.hakonenavi.jp/transportation/ticket/freepass/",
+        "zh-TW": "https://www.hakonenavi.jp/international/tw/discount_passes/free_pass"
+      }
+    },
+    "status": {
+      "url": "https://www.hakonenavi.jp/international/en/status_information",
+      "label": {
+        "en": "Hakone Navi · current rail and bus status",
+        "ja": "箱根ナビ：電車・バスの運行状況",
+        "zh-TW": "箱根 Navi：電車與巴士行駛狀況"
+      },
+      "byLocale": {
+        "ja": "https://www.hakonenavi.jp/transportation/",
+        "zh-TW": "https://www.hakonenavi.jp/international/tw/status_information"
+      }
+    },
+    "bus": {
+      "url": "https://www.hakonenavi.jp/transportation/station/ninotaira/",
+      "label": {
+        "en": "Ninotaira-iriguchi bus stop timetable (Japanese)",
+        "ja": "二の平入口バス停の時刻表",
+        "zh-TW": "二之平入口巴士站時刻表（日文）"
+      }
+    },
+    "goraTimetable": {
+      "url": "https://www.hakonenavi.jp/transportation/station/gora/?status=timetable",
+      "label": {
+        "en": "Gora station timetable (Japanese)",
+        "ja": "強羅駅の時刻表",
+        "zh-TW": "強羅站時刻表（日文）"
+      }
+    }
+  },
+  "copy": {
+    "en": {
+      "excerpt": "Ride the Hakone Tozan Railway to outdoor sculpture, with a simple return to Hakone-Yumoto and an optional lunch stop in Gora.",
+      "condition": "Start at Hakone-Yumoto in the morning after checking service and museum hours.",
+      "duration": "Estimated duration",
+      "loop": "Start and finish",
+      "check": "Check rail and bus service",
+      "steps": "Outbound and museum",
+      "optional": "B. Optional lunch in Gora, then return",
+      "return": "Getting back",
+      "tickets": "Tickets and admission",
+      "pass": "The Hakone Freepass covers the Hakone Tozan train within its designated area. Compare the pass with ordinary fares for your whole trip. Museum entry is separate. The Romancecar is optional on the approach to Hakone-Yumoto and requires a separate limited-express ticket even with a Freepass.",
+      "fallback": "If the train is suspended or the weather turns",
+      "backup": "If the train is suspended, check that roads and buses are running in both directions. From Hakone-Yumoto, take a bus serving Ninotaira-iriguchi only if it is operating. The museum’s walking route from the stop takes about {walk} minutes and has stairs. Check the return before leaving. If the bus or museum is unavailable, skip the uphill trip.",
+      "sources": "Official checks",
+      "verified": "Sources checked",
+      "rail": "Hakone Tozan Railway guide",
+      "modes": {
+        "rail": "Train",
+        "walk": "Walk",
+        "visit": "Visit"
+      },
+      "minutes": "min",
+      "durationUnit": "hours",
+      "direct": "A. Return from Chokoku-no-Mori",
+      "timing": "minutes of buffer for waiting and connections are included. The Gora estimate includes lunch. Both estimates cover only the loop from Hakone-Yumoto.",
+      "via": "Via Gora",
+      "museum": "Museum hours and admission",
+      "hours": "Opening hours",
+      "last": "Last admission",
+      "onsite": "Adult admission at the museum",
+      "online": "Adult online ticket",
+      "access": "Normally open year-round. Some paths have slopes or steps. Check official notices and ask the museum about suitable routes if you need step-free access.",
+      "baseFare": "Base route, adult round trip",
+      "viaFare": "Via Gora, adult rail total",
+      "fareNote": "Ordinary train fares only. Museum admission, meals, travel to Hakone-Yumoto, Romancecar and any substitute bus fares are separate.",
+      "extra": "Additional fare, Chokoku-no-Mori to Gora"
+    },
+    "ja": {
+      "excerpt": "箱根登山電車で彫刻の森美術館を訪ね、箱根湯本に戻る日帰りプラン。時間があれば強羅で昼食を。",
+      "condition": "朝に箱根湯本を出発します。事前に運行状況と美術館の開館情報をご確認ください。",
+      "duration": "所要時間の目安",
+      "loop": "出発・帰着",
+      "check": "電車・バスの運行を確認",
+      "steps": "往路と美術館",
+      "optional": "B. 強羅で昼食を取ってから戻る（任意）",
+      "return": "箱根湯本への帰り方",
+      "tickets": "きっぷと入館料",
+      "pass": "箱根フリーパスは指定エリア内の箱根登山電車に利用できます。旅行全体の普通運賃と比較してください。美術館の入館料は別です。箱根湯本までロマンスカーを利用する場合、フリーパスがあっても別途特急券が必要です。",
+      "fallback": "運休・悪天候のとき",
+      "backup": "運休時は道路状況とバスの往復運行を確認してください。二の平入口に停車するバスが運行している場合は箱根湯本から利用できます。バス停から美術館までは案内のルートで徒歩約{walk}分、途中に階段があります。帰りの便も確認し、バスが利用できない場合や休館時は山側への移動を見送ってください。",
+      "sources": "公式情報・確認先",
+      "verified": "資料確認日",
+      "rail": "箱根登山電車の乗り方",
+      "modes": {
+        "rail": "電車",
+        "walk": "徒歩",
+        "visit": "見学"
+      },
+      "minutes": "分",
+      "durationUnit": "時間",
+      "direct": "A. 彫刻の森駅から直接戻る",
+      "timing": "分の待ち時間・乗り継ぎの余裕を含みます。強羅経由は昼食込みです。所要時間は箱根湯本駅発着で、駅までの移動と帰着後の移動は含みません。",
+      "via": "強羅経由",
+      "museum": "美術館の開館時間と入館料",
+      "hours": "開館時間",
+      "last": "最終入館",
+      "onsite": "大人・窓口券",
+      "online": "大人・オンライン券",
+      "access": "通常は年中無休です。園内には坂道や階段があります。公式のお知らせを確認し、段差のないルートが必要な場合は美術館にお問い合わせください。",
+      "baseFare": "基本ルートの大人往復運賃",
+      "viaFare": "強羅経由の大人鉄道運賃合計",
+      "fareNote": "普通運賃のみ。入館料、食事、箱根湯本までの交通費、ロマンスカー特急料金、代替バスの運賃は別です。",
+      "extra": "彫刻の森駅から強羅駅までの追加運賃"
+    },
+    "zh-TW": {
+      "excerpt": "搭箱根登山電車看戶外雕刻，再回到箱根湯本。時間足夠時，可在強羅停留用餐。",
+      "condition": "建議早上從箱根湯本站出發，先查電車行駛狀況及美術館開館資訊。",
+      "duration": "預估行程時間",
+      "loop": "出發及返回",
+      "check": "查詢電車與巴士行駛狀況",
+      "steps": "去程與美術館",
+      "optional": "B. 可選行程：到強羅用午餐再返程",
+      "return": "返回箱根湯本站",
+      "tickets": "車票與入館費",
+      "pass": "箱根周遊券涵蓋指定範圍內的箱根登山電車，請和整趟旅程的普通車資比較。美術館須另付入館費。若搭浪漫特快前往箱根湯本，即使持周遊券仍須另購特急券。",
+      "fallback": "停駛或天候不佳時",
+      "backup": "電車停駛時，請先確認道路暢通及往返巴士均有行駛。從箱根湯本搭乘仍有行駛且停靠二之平入口的巴士。依美術館指引，從該站步行約{walk}分鐘，途中有階梯。請先確認回程班次。若無巴士或美術館休館，請取消上山行程。",
+      "sources": "官方資訊與查詢入口",
+      "verified": "資料查核日期",
+      "rail": "箱根登山鐵道乘車指南",
+      "modes": {
+        "rail": "電車",
+        "walk": "步行",
+        "visit": "參觀"
+      },
+      "minutes": "分鐘",
+      "durationUnit": "小時",
+      "direct": "A. 從雕刻之森站直接折返",
+      "timing": "分鐘候車及接駁緩衝已計入估算。經強羅路線另含午餐時間。兩條路線均不含往返箱根湯本站的交通。",
+      "via": "經強羅",
+      "museum": "美術館開放時間與門票",
+      "hours": "開放時間",
+      "last": "最後入場",
+      "onsite": "成人現場購票",
+      "online": "成人線上購票",
+      "access": "一般全年開館，館區有斜坡和階梯。請查閱官方公告，如需無階梯路線，請先向美術館確認。",
+      "baseFare": "基本路線成人來回車資",
+      "viaFare": "經強羅成人電車車資合計",
+      "fareNote": "僅計普通電車車資。美術館門票、餐費、往返箱根湯本站的交通、浪漫特快及替代巴士車資另計。",
+      "extra": "雕刻之森站至強羅站的額外車資"
+    }
+  },
+  "fares": {
+    "baseEachWay": 460,
+    "goraExtra": 160,
+    "goraBack": 460,
+    "museumOnsite": 2000,
+    "museumOnline": 1800
+  },
+  "museum": {
+    "opens": "09:00",
+    "closes": "17:00",
+    "lastEntry": "16:30"
+  },
+  "fallback": {
+    "walkMinutes": 6
+  }
+}

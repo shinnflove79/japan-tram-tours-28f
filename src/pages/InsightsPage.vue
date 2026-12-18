@@ -29,6 +29,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import railTripRoute from '@/data/railTripRoute.mjs'
 import { getInsightsForLocale, type InsightsLocale } from '@/data/insights'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 
@@ -58,5 +59,11 @@ const pageText = computed(() => {
   }
 })
 
-const localizedInsights = computed(() => getInsightsForLocale(locale.value as InsightsLocale))
+const localizedInsights = computed(() => {
+  const language = locale.value as InsightsLocale
+  return [
+    { slug: railTripRoute.path.slice('/insights/'.length), content: railTripRoute.copy[language] },
+    ...getInsightsForLocale(language),
+  ]
+})
 </script>
