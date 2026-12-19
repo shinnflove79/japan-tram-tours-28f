@@ -5,11 +5,43 @@
       :subtitle="$t('home.heroSubtitle')"
       :image-url="HOME_HERO_IMAGE"
       :mobile-background="{ src: HOME_HERO_MOBILE_IMAGE, media: HOME_HERO_MOBILE_MEDIA }"
-    />
+    >
+      <template #actions>
+        <div class="flex max-w-full flex-wrap justify-center gap-2" data-hero-quick-links>
+          <a href="#route-explorer" class="rounded-lg border border-accent bg-accent px-3 py-3 text-sm font-bold leading-tight text-primary-dark hover:bg-accent-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-5">
+            {{ t('travelIA.heroRailways') }} <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#featured-itineraries" class="rounded-lg border border-accent-light bg-primary-dark/90 px-3 py-3 text-sm font-bold leading-tight text-white hover:bg-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-5">
+            {{ t('travelIA.heroItineraries') }} <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </template>
+    </HeroSection>
 
-    <section id="route-explorer" class="border-y border-gray-200 bg-white px-4 py-6 sm:px-6 lg:px-8">
+    <section class="border-y border-gray-200 bg-white px-4 py-5 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-7xl">
-        <h2 class="font-heading text-2xl font-bold text-primary sm:text-3xl">{{ $t('home.byLocationTitle') }}</h2>
+        <h2 class="font-heading text-3xl font-bold text-primary sm:text-4xl">{{ $t('home.seo.introTitle') }}</h2>
+        <p class="mt-4 max-w-4xl font-body text-base leading-relaxed text-gray-700 sm:text-lg">
+          {{ $t('home.seo.introBody') }}
+        </p>
+      </div>
+    </section>
+
+    <section id="featured-itineraries" tabindex="-1" aria-labelledby="featured-itineraries-title" class="scroll-mt-4 bg-background px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <h2 id="featured-itineraries-title" class="mb-4 font-heading text-2xl font-bold text-primary sm:text-3xl">{{ t('travelIA.featured') }}</h2>
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <RailItineraryCard v-for="trip in featuredRailTrips" :key="trip.path" :trip="trip" />
+        </div>
+        <router-link :to="buildLocalizedRoute('/travel-guides', locale)" class="mt-5 inline-flex items-center gap-2 rounded-sm py-2 font-heading font-bold text-primary underline decoration-accent underline-offset-4 hover:decoration-current focus-visible:outline focus-visible:outline-2">
+          {{ t('travelIA.all') }} <span aria-hidden="true" class="ml-1">→</span>
+        </router-link>
+      </div>
+    </section>
+
+    <section id="route-explorer" tabindex="-1" aria-labelledby="route-explorer-title" class="scroll-mt-4 border-y border-gray-200 bg-white px-4 py-6 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+        <h2 id="route-explorer-title" class="font-heading text-2xl font-bold text-primary sm:text-3xl">{{ $t('home.byLocationTitle') }}</h2>
         <div class="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(21rem,1.35fr)]" role="search" :aria-label="$t('home.byLocationTitle')">
           <input
             v-model="searchKeyword"
@@ -49,11 +81,32 @@
           </button>
         </div>
 
-        <details :open="directoryOpen" class="mt-4" @toggle="onDirectoryToggle">
+        <details id="rail-directory" :open="directoryOpen" class="mt-4" @toggle="onDirectoryToggle">
           <summary class="cursor-pointer rounded-lg bg-slate-50 px-4 py-3 font-semibold text-primary">
             {{ hasFilters ? $t('home.filters.results', { count: filteredTrams.length + filteredGuides.length }) : $t('home.filters.browseAll') }}
           </summary>
           <div class="mt-6">
+    <section v-if="!hasFilters" id="featured-routes" class="my-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-5 sm:mb-8">
+          <h2 class="font-heading text-4xl sm:text-5xl font-bold text-primary mb-4">{{ $t('home.featuredTitle') }}</h2>
+          <p class="font-body text-lg text-gray-600 max-w-2xl mx-auto">
+            {{ $t('home.featuredDescription') }}
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <TramCard
+            v-for="tram in featuredTrams"
+            :key="tram.id"
+            :tram="tram"
+            lazy-image
+          />
+        </div>
+      </div>
+    </section>
+
+
             <div class="flex flex-wrap justify-center gap-2 mb-3" role="group" :aria-label="$t('home.byLocationTitle')">
               <button
                 :aria-pressed="currentView === 'location'"
@@ -115,198 +168,9 @@
             </div>
           </div>
         </details>
-      </div>
-    </section>
-
-    <section class="border-y border-gray-200 bg-white px-4 py-12 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <h2 class="font-heading text-3xl font-bold text-primary sm:text-4xl">{{ $t('home.seo.introTitle') }}</h2>
-        <p class="mt-4 max-w-4xl font-body text-base leading-relaxed text-gray-700 sm:text-lg">
-          {{ $t('home.seo.introBody') }}
-        </p>
-      </div>
-    </section>
-
-    <section class="bg-white px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <h2 class="font-heading text-3xl font-bold text-primary sm:text-4xl">{{ $t('home.seo.quickLinksTitle') }}</h2>
-        <p class="mt-3 font-body text-gray-600">
-          {{ $t('home.seo.quickLinksDesc') }}
-        </p>
-        <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
-          <article
-            v-for="item in quickAccessLinks"
-            :key="item.title"
-            class="rounded-2xl border border-gray-200 bg-slate-50 p-6 transition-colors hover:border-primary/30 hover:bg-white"
-          >
-            <h3 class="font-heading text-xl font-semibold text-primary">{{ item.title }}</h3>
-            <p class="mt-3 font-body text-sm leading-relaxed text-gray-600">
-              {{ item.description }}
-            </p>
-            <router-link
-              v-if="item.path"
-              :to="buildLocalizedRoute(item.path, locale)"
-              class="mt-5 inline-block font-body text-sm font-semibold text-primary hover:underline"
-            >
-              {{ $t('home.seo.openSection') }}
-            </router-link>
-            <a
-              v-else
-              :href="item.anchor"
-              class="mt-5 inline-block font-body text-sm font-semibold text-primary hover:underline"
-            >
-              {{ $t('home.seo.openSection') }}
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-slate-50 px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <h2 class="font-heading text-3xl font-bold text-primary sm:text-4xl">{{ guideSectionText.title }}</h2>
-            <p class="font-body text-gray-600">
-              {{ guideSectionText.subtitle }}
-            </p>
-          </div>
-          <router-link
-            :to="buildLocalizedRoute('/insights', locale)"
-            class="text-sm font-semibold text-primary hover:underline"
-          >
-            {{ guideSectionText.viewAll }}
-          </router-link>
-        </div>
-
-        <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
-          <article
-            v-for="guide in featuredGuides"
-            :key="guide.slug"
-            class="rounded-2xl border border-gray-200 bg-white p-6"
-          >
-            <h3 class="font-heading text-xl font-semibold text-primary">
-              {{ guide.title }}
-            </h3>
-            <p class="mt-3 font-body text-sm leading-relaxed text-gray-600">
-              {{ guide.excerpt }}
-            </p>
-            <router-link
-              :to="buildLocalizedRoute(`/insights/${guide.slug}`, locale)"
-              class="mt-5 inline-block text-sm font-semibold text-primary hover:underline"
-            >
-              {{ guideSectionText.readGuide }}
-            </router-link>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-slate-50 px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <h2 class="font-heading text-3xl font-bold text-primary sm:text-4xl">{{ $t('home.seo.regionDirTitle') }}</h2>
-        <p class="mt-3 font-body text-gray-600">
-          {{ $t('home.seo.regionDirDesc') }}
-        </p>
-        <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4">
-          <article
-            v-for="(regionGroup, index) in regionDirectoryGroups"
-            :key="regionGroup.region"
-            :class="!showAllRegions && index >= mobileRegionGroupLimit ? 'hidden md:block' : undefined"
-            class="rounded-2xl border border-gray-200 bg-white p-6"
-          >
-            <h3 class="font-heading text-2xl font-semibold text-primary">
-              {{ $t(`regions.${regionGroup.region}`) }}
-            </h3>
-            <ul class="mt-4 space-y-2">
-              <li v-for="tram in regionGroup.trams" :key="tram.id">
-                <router-link
-                  :to="buildLocalizedRoute(`/tram/${tram.id}`, locale)"
-                  class="font-body text-sm text-gray-700 hover:text-primary hover:underline"
-                >
-                  {{ tram.name }}
-                </router-link>
-              </li>
-            </ul>
-          </article>
-        </div>
-        <div class="mt-6 text-center md:hidden" v-if="regionDirectoryGroups.length > mobileRegionGroupLimit">
-          <button
-            class="rounded-lg border border-primary px-5 py-2 text-sm font-semibold text-primary hover:bg-primary hover:text-white"
-            @click="showAllRegions = !showAllRegions"
-          >
-            {{ showAllRegions ? $t('home.seo.showFewerRegions') : $t('home.seo.showMoreRegions') }}
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <section id="featured-routes" class="py-4 sm:py-20 px-4 sm:px-6 lg:px-8">
-      <div class="max-w-7xl mx-auto">
-        <div class="text-center mb-5 sm:mb-8">
-          <h2 class="font-heading text-4xl sm:text-5xl font-bold text-primary mb-4">{{ $t('home.featuredTitle') }}</h2>
-          <p class="font-body text-lg text-gray-600 max-w-2xl mx-auto">
-            {{ $t('home.featuredDescription') }}
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <TramCard
-            v-for="tram in featuredTrams"
-            :key="tram.id"
-            :tram="tram"
-            lazy-image
-          />
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-white px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-7xl">
-        <div class="flex items-end justify-between gap-4">
-          <div>
-            <h2 class="font-heading text-3xl font-bold text-primary sm:text-4xl">{{ $t('home.seo.readTitle') }}</h2>
-            <p class="mt-3 font-body text-gray-600">
-              {{ $t('home.seo.readDesc') }}
-            </p>
-          </div>
-          <router-link
-            :to="buildLocalizedRoute('/insights', locale)"
-            class="hidden text-sm font-semibold text-primary hover:underline sm:inline"
-          >
-            {{ $t('home.seo.viewAllArticles') }}
-          </router-link>
-        </div>
-        <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
-          <article
-            v-for="(article, index) in featuredGuides"
-            :key="article.slug"
-            :class="index >= 2 ? 'hidden md:block' : undefined"
-            class="rounded-2xl border border-gray-200 p-6"
-          >
-            <h3 class="font-heading text-xl font-semibold text-primary">
-              {{ article.title }}
-            </h3>
-            <p class="mt-3 font-body text-sm leading-relaxed text-gray-600">
-              {{ article.excerpt }}
-            </p>
-            <router-link
-              :to="buildLocalizedRoute(`/insights/${article.slug}`, locale)"
-              class="mt-5 inline-block text-sm font-semibold text-primary hover:underline"
-            >
-              {{ $t('home.seo.readArticle') }}
-            </router-link>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-slate-50 px-4 py-16 sm:px-6 lg:px-8">
-      <div class="mx-auto max-w-5xl">
-        <h2 class="font-heading text-3xl font-bold text-primary sm:text-4xl">{{ $t('home.seo.faqTitle') }}</h2>
-        <p class="mt-3 font-body text-gray-600">
-          {{ $t('home.seo.faqDesc') }}
-        </p>
+        <details class="mt-4 rounded-lg border border-gray-200 px-4 py-3 text-primary">
+          <summary class="cursor-pointer rounded-sm font-semibold focus-visible:outline">{{ t('home.seo.faqTitle') }}</summary>
+          <p class="mt-3 text-gray-600">{{ t('home.seo.faqDesc') }}</p>
         <div class="mt-8 space-y-4">
           <details
             v-for="item in faqItems"
@@ -321,36 +185,25 @@
             </p>
           </details>
         </div>
+        </details>
       </div>
     </section>
 
-    <section class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
-      <div class="max-w-7xl mx-auto">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-lg transition-shadow border border-gray-100">
-            <div class="text-4xl mb-4">🚊</div>
-            <h3 class="font-heading text-2xl font-bold text-primary mb-3">{{ $t('home.infoCard1Title') }}</h3>
-            <p class="font-body text-gray-600">
-              {{ $t('home.infoCard1Desc') }}
-            </p>
-          </div>
-
-          <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-lg transition-shadow border border-gray-100">
-            <div class="text-4xl mb-4">🏞️</div>
-            <h3 class="font-heading text-2xl font-bold text-primary mb-3">{{ $t('home.infoCard2Title') }}</h3>
-            <p class="font-body text-gray-600">
-              {{ $t('home.infoCard2Desc') }}
-            </p>
-          </div>
-
-          <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-lg transition-shadow border border-gray-100">
-            <div class="text-4xl mb-4">🎌</div>
-            <h3 class="font-heading text-2xl font-bold text-primary mb-3">{{ $t('home.infoCard3Title') }}</h3>
-            <p class="font-body text-gray-600">
-              {{ $t('home.infoCard3Desc') }}
-            </p>
-          </div>
-        </div>
+    <section id="home-core-links" class="bg-background px-4 py-10 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-4 md:grid-cols-3">
+        <article v-for="item in coreLinks" :key="item.title" class="flex flex-col items-start gap-3 rounded-2xl border border-gray-200 bg-white p-5">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" class="h-7 w-7 text-[#95662e]">
+            <path :d="item.icon" />
+          </svg>
+          <h2 class="font-heading text-xl font-bold text-primary">{{ t(item.title) }}</h2>
+          <p class="flex-1 text-sm leading-relaxed text-gray-700">{{ t(item.description) }}</p>
+          <router-link v-if="item.path" :to="buildLocalizedRoute(item.path, locale)" :class="coreLinkClass">
+            {{ t(item.label) }} <span aria-hidden="true">→</span>
+          </router-link>
+          <a v-else href="#route-explorer" :class="coreLinkClass">
+            {{ t(item.label) }} <span aria-hidden="true">→</span>
+          </a>
+        </article>
       </div>
     </section>
 
@@ -386,19 +239,13 @@ import { computed, onBeforeUnmount, onMounted, ref, watch, watchEffect } from 'v
 import { useI18n } from 'vue-i18n'
 import HeroSection from '@/components/HeroSection.vue'
 import TramCard from '@/components/TramCard.vue'
-import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
+import RailItineraryCard from '@/components/RailItineraryCard.vue'
+import { featuredRailTrips } from '@/data/railTripRoute.mjs'
 import type { Tram } from '@/types/tram'
 import { matchesReservationPolicy, reservationPolicies } from '@/data/reservationPolicies'
 import { HOME_HERO_IMAGE, HOME_HERO_MOBILE_IMAGE, HOME_HERO_MOBILE_MEDIA } from '@/seo/pageMetadata.mjs'
 import { getAllTramsWithTranslations, getAllTransportGuidesWithTranslations } from '@/utils/tramHelper'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
-
-interface QuickAccessItem {
-  title: string
-  description: string
-  path?: string
-  anchor?: string
-}
 
 const { locale, t } = useI18n()
 
@@ -411,33 +258,17 @@ const selectedCategory = ref<'all' | ExplorerCategory>('all')
 const selectedReservation = ref<'all' | ReservationPolicy>('all')
 const directoryOpen = ref(false)
 const isMobile = ref(false)
-const showAllRegions = ref(false)
 const showBackToTop = ref(false)
-const mobileRegionGroupLimit = 3
 
-const quickAccessLinks = computed<QuickAccessItem[]>(() => [
-  {
-    title: t('home.seo.quick1Title'),
-    description: t('home.seo.quick1Desc'),
-    anchor: '#route-explorer',
-  },
-  {
-    title: t('home.seo.quick2Title'),
-    description: t('home.seo.quick2Desc'),
-    anchor: '#route-explorer',
-  },
-  {
-    title: t('home.seo.quick3Title'),
-    description: t('home.seo.quick3Desc'),
-    path: '/insights',
-  },
-  {
-    title: t('home.seo.quick4Title'),
-    description: t('home.seo.quick4Desc'),
-    path: '/about',
-  },
-])
-
+const coreLinkClass = 'rounded-sm py-2 font-semibold text-primary underline underline-offset-4 hover:text-[#825321] focus-visible:outline focus-visible:outline-2'
+const coreLinks = [
+  { title: 'travelIA.explore', description: 'travelIA.exploreText', label: 'travelIA.exploreLink',
+    icon: 'M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5Zm0 5h14M8 14h.01M16 14h.01M8 18l-2 3m10-3 2 3' },
+  { title: 'nav.guides', description: 'travelIA.guidesText', label: 'travelIA.readGuides', path: '/insights',
+    icon: 'M12 5v15m0-15C9 3 5 3 2 5v13c3-2 7-2 10 0m0-13c3-2 7-2 10 0v13c-3-2-7-2-10 0' },
+  { title: 'nav.itineraries', description: 'travelIA.tripsText', label: 'travelIA.read', path: '/travel-guides',
+    icon: 'M7 6h10a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h8m-9-12a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm14 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z' },
+]
 const regionOptions = computed(() => {
   return ['all', ...new Set(allTrams.value.map((tram) => tram.region || 'Other'))]
 })
@@ -453,54 +284,6 @@ const categoryOptions = computed(() => {
     transport_guide: t('transportGuides.category'),
   }
   return Object.entries(labels).map(([value, label]) => ({ value: value as ExplorerCategory, label }))
-})
-
-const guideSectionText = computed(() => {
-  if (locale.value === 'ja') {
-    return {
-      title: 'おすすめガイド',
-      subtitle: '乗りたい列車を探したり、旅程を立てたりするのに役立つ記事です。',
-      viewAll: '記事一覧を見る',
-      readGuide: 'ガイドを読む',
-    }
-  }
-
-  if (locale.value === 'zh-TW') {
-    return {
-      title: '精選指南',
-      subtitle: '先從最值得優先閱讀的主題文章開始，比較日本豪華列車、觀光列車與路面電車。',
-      viewAll: '查看全部文章',
-      readGuide: '閱讀指南',
-    }
-  }
-
-  return {
-    title: 'Rail Travel Guides',
-    subtitle: 'Compare luxury trains, sightseeing trains, and streetcars before planning your trip.',
-    viewAll: 'View all articles',
-    readGuide: 'Read guide',
-  }
-})
-
-const regionOrder = ['Kanto', 'Kansai', 'Kyushu', 'Chugoku', 'Chubu', 'Shikoku', 'Hokuriku', 'Hokkaido', 'Other']
-
-const regionDirectoryGroups = computed(() => {
-  const groups: Record<string, Tram[]> = {}
-
-  allTrams.value.forEach((tram) => {
-    const region = tram.region || 'Other'
-    if (!groups[region]) {
-      groups[region] = []
-    }
-    groups[region].push(tram)
-  })
-
-  return regionOrder
-    .filter((region) => groups[region]?.length)
-    .map((region) => ({
-      region,
-      trams: [...groups[region]].sort((a, b) => (b.yearEstablished ?? 0) - (a.yearEstablished ?? 0)).slice(0, 4),
-    }))
 })
 
 const normalizedKeyword = computed(() => searchKeyword.value.trim().toLowerCase())
@@ -552,34 +335,6 @@ const tramsByLocation = computed(() => {
   })
   return groups
 })
-
-const featuredGuideSlugs = [
-  'best-luxury-trains-in-japan',
-  'best-sightseeing-trains-in-japan',
-  'best-tram-rides-in-japan',
-] as const
-
-interface GuidePreview {
-  slug: string
-  title: string
-  excerpt: string
-}
-
-const featuredGuides = computed<GuidePreview[]>(() =>
-  featuredGuideSlugs.flatMap((slug) => {
-    const article = getInsightBySlug(slug, locale.value as InsightsLocale)
-    if (!article) return []
-
-    return [
-      {
-        slug,
-        title: article.content.title,
-        excerpt: article.content.excerpt,
-      },
-    ]
-  }),
-)
-
 
 const faqItems = computed(() => [
   { question: t('home.seo.faqQ1'), answer: t('home.seo.faqA1') },

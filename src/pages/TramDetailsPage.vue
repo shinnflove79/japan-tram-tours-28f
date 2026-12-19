@@ -62,6 +62,17 @@
           </div>
         </div>
 
+        <section v-if="itinerary" aria-labelledby="rail-itinerary-title" class="mb-8 space-y-2 rounded-2xl border border-l-4 border-gray-200 border-l-accent bg-white p-5 sm:p-6">
+          <p class="text-sm font-bold text-primary">{{ t('travelIA.recommended') }}</p>
+          <h2 id="rail-itinerary-title" class="font-heading text-xl font-bold text-primary">{{ itinerary.copy[language].title }}</h2>
+          <p class="leading-relaxed text-gray-700">{{ itinerary.summary[language] }}</p>
+          <RailItinerarySummary :trip="itinerary" />
+          <router-link :to="buildLocalizedRoute(itinerary.path, locale)" data-rail-trip-link
+            class="inline-flex rounded-sm py-2 font-semibold text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2">
+            {{ t('travelIA.full') }} <span aria-hidden="true" class="ml-1">→</span>
+          </router-link>
+        </section>
+
         <div v-if="tram.tripGuide" class="mb-12 space-y-6 border-b border-gray-200 pb-12">
           <section v-if="tram.tripGuide.transfers?.length">
             <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ tram.tripGuide.transfersHeading }}</h2>
@@ -93,12 +104,6 @@
             class="inline-block font-semibold text-primary underline"
           >
             {{ tram.tripGuide.relatedTram.label }}
-          </router-link>
-        </div>
-
-        <div v-if="tripPrototypeLink" class="mb-8">
-          <router-link :to="tripPrototypeLink.path" class="font-semibold text-primary underline" data-rail-trip-link>
-            {{ tripPrototypeLink.label }}
           </router-link>
         </div>
 
@@ -199,14 +204,15 @@ import HeroSection from '@/components/HeroSection.vue'
 import TransportGuideDetails from '@/components/TransportGuideDetails.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import { getRailPhoto } from '@/data/railPhotos'
-import { railTripRoutes } from '@/data/railTripRoute.mjs'
+import { getRailTripForRail } from '@/data/railTripRoute.mjs'
+import RailItinerarySummary from '@/components/RailItinerarySummary.vue'
 import type { BookingType, TramCategory } from '@/types/tram'
 import {
   getAllTramsWithTranslations,
   getTramWithTranslations,
   getTransportGuideWithTranslations,
 } from '@/utils/tramHelper'
-import { buildLocalizedRoute } from '@/utils/localeRouting'
+import { asSupportedLocale, buildLocalizedRoute } from '@/utils/localeRouting'
 
 const { locale, t } = useI18n()
 const route = useRoute()
@@ -216,15 +222,8 @@ const tram = computed(() => {
   return getTramWithTranslations(id, locale.value)
 })
 
-const tripPrototypeLink = computed(() => {
-  const railTripRoute = railTripRoutes.find(({ railId }) => railId === tram.value?.id)
-  if (!railTripRoute) return undefined
-  const language = locale.value === 'ja' || locale.value === 'zh-TW' ? locale.value : 'en'
-  return {
-    path: buildLocalizedRoute(railTripRoute.path, locale.value),
-    label: railTripRoute.copy[language].cta,
-  }
-})
+const itinerary = computed(() => getRailTripForRail(tram.value?.id))
+const language = computed(() => asSupportedLocale(locale.value) ?? 'en')
 const transportGuide = computed(() => getTransportGuideWithTranslations(String(route.params.id), locale.value))
 
 const conanDetails = computed(() => {

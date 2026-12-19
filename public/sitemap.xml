@@ -82,6 +82,33 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://japanluxtrain.com/travel-guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/travel-guides" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/travel-guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/travel-guides" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/travel-guides</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/travel-guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/travel-guides" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://japanluxtrain.com/disclaimer</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/disclaimer" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/disclaimer" />

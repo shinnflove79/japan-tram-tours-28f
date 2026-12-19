@@ -2,30 +2,32 @@
   <div class="relative">
     <button
       type="button"
-      aria-haspopup="menu"
       :aria-expanded="showDropdown"
-      aria-label="Select language"
+      :aria-label="t('nav.language')"
+      ref="trigger"
+      @keydown.esc="closeDropdown()"
       @click="showDropdown = !showDropdown"
-      class="flex items-center gap-2 rounded-lg bg-secondary px-3 py-2 transition-colors hover:bg-primary-dark"
+      class="flex items-center gap-2 rounded-lg bg-secondary px-3 py-2 transition-colors hover:bg-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-light"
     >
-      <span class="text-sm font-semibold">🌐</span>
+      <span class="text-sm font-semibold" aria-hidden="true">🌐</span>
       <span class="hidden text-sm font-body sm:inline">{{ currentLanguageName }}</span>
     </button>
 
     <div
       v-if="showDropdown"
-      role="menu"
+      role="group"
+      :aria-label="t('nav.language')"
+      @keydown.esc="closeDropdown()"
       class="absolute right-0 z-50 mt-2 rounded-lg border border-gray-200 bg-white shadow-lg"
     >
       <button
         v-for="lang in languages"
         :key="lang.code"
         type="button"
-        role="menuitemradio"
-        :aria-checked="currentLocale === lang.code"
+        :aria-pressed="currentLocale === lang.code"
         @click="setLanguage(lang.code)"
         :class="[
-          'block w-full px-4 py-2 text-left text-sm font-body transition-colors hover:bg-gray-100',
+          'block w-full px-4 py-2 text-left text-sm font-body transition-colors hover:bg-gray-100 focus-visible:outline focus-visible:-outline-offset-2 focus-visible:outline-primary',
           currentLocale === lang.code ? 'bg-accent/20 font-semibold text-accent' : 'text-gray-700',
         ]"
       >
@@ -48,10 +50,16 @@ import {
   type SupportedLocale,
 } from '@/utils/localeRouting'
 
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 const route = useRoute()
 const router = useRouter()
 const showDropdown = ref(false)
+const trigger = ref<HTMLButtonElement>()
+
+function closeDropdown() {
+  showDropdown.value = false
+  trigger.value?.focus()
+}
 
 const languages: Array<{ code: SupportedLocale; name: string }> = [
   { code: 'en', name: 'English' },
@@ -76,6 +84,6 @@ const setLanguage = (code: SupportedLocale) => {
     query: nextQuery,
     hash: route.hash,
   })
-  showDropdown.value = false
+  closeDropdown()
 }
 </script>

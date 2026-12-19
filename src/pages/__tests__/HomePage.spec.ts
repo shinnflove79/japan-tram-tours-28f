@@ -28,15 +28,32 @@ describe('homepage curated railway list', () => {
     const wrapper = mount(HomePage, {
       global: {
         plugins: [createI18n({ legacy: false, locale, messages: { en, ja, 'zh-TW': zhTW } })],
-        stubs: { RouterLink: RouterLinkStub, HeroSection: true },
+        stubs: { RouterLink: RouterLinkStub, HeroSection: { template: '<div><slot name="actions" /></div>' } },
       },
     })
     try {
+      const quickLinks = wrapper.get('[data-hero-quick-links]').findAll('a')
+      expect(quickLinks.map(link => link.attributes('href'))).toEqual(['#route-explorer', '#featured-itineraries'])
+      for (const href of ['#route-explorer', '#featured-itineraries']) {
+        const target = wrapper.get(href)
+        expect(target.attributes('tabindex')).toBe('-1')
+      }
+      const featured = wrapper.get('#featured-itineraries')
+      expect([...wrapper.element.children].filter(el => el.tagName === 'SECTION').map(el => el.id))
+        .toEqual(['', 'featured-itineraries', 'route-explorer', 'home-core-links'])
+      expect(featured.findAll('[data-itinerary-card]').map(card => routePath(card.getComponent(RouterLinkStub).props('to'))))
+        .toEqual(['hakone-tozan-one-day', 'enoden-one-day', 'sagano-romantic-train-one-day'].map(slug => prefix + '/insights/' + slug))
+      const core = wrapper.get('#home-core-links')
+      expect(core.get('a[href]').attributes('href')).toBe('#route-explorer')
+      expect(core.findAllComponents(RouterLinkStub).map((link: { props: (key: 'to') => string | { path?: string } }) => routePath(link.props('to'))))
+        .toEqual([prefix + '/insights', prefix + '/travel-guides'])
       const cards = wrapper.get('#featured-routes').findAll('article')
+      expect(cards.map(card => card.findAllComponents(RouterLinkStub).length)).toEqual([1, 1, 1, 2, 2, 1, 2])
       expect(cards.map(card => routePath(card.getComponent(RouterLinkStub).props('to'))))
         .toEqual(expected.map(id => prefix + '/tram/' + id))
 
       cards.forEach((card, index) => {
+        expect(card.getComponent(RouterLinkStub).text()).toContain({ en: 'Railway Details', ja: '鉄道の詳細', 'zh-TW': '鐵道詳情' }[locale])
         const photo = getRailPhoto(expected[index], locale)!
         expect(card.get('img').attributes()).toMatchObject({
           src: photo.variants.card.src,

@@ -2,7 +2,36 @@
   "nav": {
     "home": "ホーム",
     "gallery": "ギャラリー",
-    "about": "について"
+    "about": "サイトについて",
+    "guides": "鉄道旅ガイド",
+    "itineraries": "モデルコース",
+    "menu": "メニュー",
+    "language": "言語を選択"
+  },
+  "travelIA": {
+    "heroRailways": "鉄道を探す",
+    "heroItineraries": "モデルコースを見る",
+    "railItinerary": "モデルコースを見る",
+    "breadcrumb": "パンくずリスト",
+    "featured": "おすすめの鉄道旅モデルコース",
+    "all": "モデルコースをすべて見る",
+    "read": "モデルコースを見る",
+    "full": "モデルコースの詳細を見る",
+    "recommended": "おすすめのモデルコース",
+    "badge": "モデルコースあり",
+    "railDetails": "鉄道の詳細",
+    "fee": "運賃はモデルコースを参照",
+    "datedFee": "運賃は乗車日によって異なります",
+    "duration": "基本コース：約{hours}時間",
+    "guideIntro": "列車の特色や乗り方、きっぷの選び方、予約方法など、鉄道旅の準備に役立つ記事です。",
+    "tripIntro": "立ち寄り先、所要時間、費用、予約の目安をもとに、出発から帰りまでの鉄道旅を計画できます。",
+    "article": "記事を読む",
+    "readGuides": "鉄道旅ガイドを読む",
+    "explore": "日本の鉄道を探す",
+    "exploreText": "豪華列車や観光列車から地域の路面電車まで、日本各地ならではの鉄道旅を探せます。",
+    "exploreLink": "特色ある鉄道を探す",
+    "guidesText": "列車の特色、乗り方、きっぷの選び方や予約方法を知り、日本の鉄道旅に備えましょう。",
+    "tripsText": "沿線の見どころや交通手段、所要時間、費用から、自分に合う鉄道旅を見つけましょう。"
   },
   "transportGuides": {
     "category": "交通ガイド",

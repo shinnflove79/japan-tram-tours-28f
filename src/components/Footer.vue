@@ -13,29 +13,11 @@
         <div>
           <h4 class="mb-4 font-heading font-bold text-white">{{ quickLinksText }}</h4>
           <nav :aria-label="quickLinksText">
-            <ul class="space-y-2 font-body text-sm md:flex md:items-center md:gap-4 md:space-y-0">
-              <li>
-                <router-link
-                  :to="buildLocalizedRoute('/', locale)"
-                  class="rounded-sm text-gray-400 transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-secondary"
-                >
-                  {{ homeText }}
-                </router-link>
-              </li>
-              <li>
-                <router-link
-                  :to="buildLocalizedRoute('/about', locale)"
-                  class="rounded-sm text-gray-400 transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-secondary"
-                >
-                  {{ aboutText }}
-                </router-link>
-              </li>
-              <li>
-                <router-link
-                  :to="buildLocalizedRoute('/insights', locale)"
-                  class="rounded-sm text-gray-400 transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-secondary"
-                >
-                  {{ insightsText }}
+            <ul class="space-y-2 font-body text-sm md:flex md:flex-wrap md:items-center md:gap-4 md:space-y-0">
+              <li v-for="link in quickLinks" :key="link.path">
+                <router-link :to="buildLocalizedRoute(link.path, locale)"
+                  class="rounded-sm text-gray-400 transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-secondary">
+                  {{ t(link.label) }}
                 </router-link>
               </li>
               <li>
@@ -113,13 +95,12 @@ const brandText = computed(() => asText(t('footer.brand'), 'Japan Lux Train'))
 const brandDescText = computed(() => asText(t('footer.brandDesc')))
 const quickLinksText = computed(() => asText(t('footer.quickLinks'), 'Quick Links'))
 const contactTitleText = computed(() => asText(t('footer.followUs'), 'Contact Us'))
-const homeText = computed(() => asText(t('nav.home'), 'Home'))
-const aboutText = computed(() => asText(t('nav.about'), 'About'))
-const insightsText = computed(() => {
-  if (locale.value === 'ja') return '知識'
-  if (locale.value === 'zh-TW') return '知識'
-  return 'Insights'
-})
+const quickLinks = [
+  { path: '/', label: 'nav.home' },
+  { path: '/insights', label: 'nav.guides' },
+  { path: '/travel-guides', label: 'nav.itineraries' },
+  { path: '/about', label: 'nav.about' },
+]
 const disclaimerText = computed(() => {
   if (locale.value === 'ja') return '著作権・免責事項'
   if (locale.value === 'zh-TW') return '版權與免責聲明'

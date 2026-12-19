@@ -2,7 +2,36 @@
   "nav": {
     "home": "首頁",
     "gallery": "相冊",
-    "about": "關於"
+    "about": "關於",
+    "guides": "旅行指南",
+    "itineraries": "旅遊攻略",
+    "menu": "選單",
+    "language": "選擇語言"
+  },
+  "travelIA": {
+    "heroRailways": "探索特色鐵道",
+    "heroItineraries": "查看旅遊攻略",
+    "railItinerary": "查看旅遊攻略",
+    "breadcrumb": "麵包屑導覽",
+    "featured": "精選鐵道旅遊攻略",
+    "all": "查看所有旅遊攻略",
+    "read": "查看旅遊攻略",
+    "full": "查看完整旅遊攻略",
+    "recommended": "推薦旅遊攻略",
+    "badge": "附旅遊攻略",
+    "railDetails": "鐵道詳情",
+    "fee": "交通費請見攻略",
+    "datedFee": "交通費依乘車日期而異",
+    "duration": "基本路線約 {hours} 小時",
+    "guideIntro": "比較特色列車、了解乘車方式、車票選擇與預約資訊，為出發做好準備。",
+    "tripIntro": "依照沿線景點、轉乘、時間、費用及預約提示，規劃從出發到返程的鐵道行程。",
+    "article": "閱讀文章",
+    "readGuides": "閱讀旅行指南",
+    "explore": "探索日本鐵道",
+    "exploreText": "從豪華列車、觀光列車到地方路面電車，探索日本各地獨具特色的鐵道旅程。",
+    "exploreLink": "探索特色鐵道",
+    "guidesText": "了解列車特色、乘車方式、車票選擇及預約資訊，為日本鐵道旅行做好準備。",
+    "tripsText": "從沿線景點、交通安排到行程時間與費用，找到適合自己的鐵道旅行路線。"
   },
   "transportGuides": {
     "category": "交通指南",

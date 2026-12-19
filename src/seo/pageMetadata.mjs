@@ -10,7 +10,7 @@ export const SITE_NAME = 'Japan Lux Train'
 export const SUPPORTED_LOCALES = ['en', 'ja', 'zh-TW']
 
 export const SITE_URL = 'https://japanluxtrain.com'
-export const STATIC_PAGE_PATHS = ['/', '/about', '/gallery', '/insights', '/disclaimer', '/privacy', '/image-credits']
+export const STATIC_PAGE_PATHS = ['/', '/about', '/gallery', '/insights', '/travel-guides', '/disclaimer', '/privacy', '/image-credits']
 export const HOME_HERO_IMAGE = '/images/hero-home.jpg'
 export const HOME_HERO_MOBILE_IMAGE = '/images/hero-home-1280.webp'
 export const HOME_HERO_MOBILE_MEDIA = '(width < 640px)'
@@ -18,6 +18,7 @@ const DEFAULT_IMAGE = HOME_HERO_IMAGE
 const languageByLocale = { en: 'en', ja: 'ja', 'zh-TW': 'zh-Hant' }
 const segmentByLocale = { en: '', ja: '/ja', 'zh-TW': '/zh-tw' }
 const homeByLocale = { en: enMessages.home, ja: jaMessages.home, 'zh-TW': zhTWMessages.home }
+const messages = { en: enMessages, ja: jaMessages, 'zh-TW': zhTWMessages }
 const conanByLocale = {
   en: enMessages.trams.detectiveConanTrain,
   ja: jaMessages.trams.detectiveConanTrain,
@@ -61,21 +62,6 @@ const STATIC_PAGE_META = {
     'zh-TW': {
       title: `Gallery | ${SITE_NAME}`,
       description: '瀏覽日本各地觀光列車與路面電車的精選影像與風景亮點。',
-    },
-  },
-  insights: {
-    en: {
-      title: `Rail Insights | ${SITE_NAME}`,
-      description:
-        "Read practical and historical knowledge about Japan's trams and sightseeing trains, including route context and travel planning tips.",
-    },
-    ja: {
-      title: `Rail Insights | ${SITE_NAME}`,
-      description: '日本の路面電車や観光列車に関する実用情報、歴史、旅行計画のヒントをまとめています。',
-    },
-    'zh-TW': {
-      title: `Rail Insights | ${SITE_NAME}`,
-      description: '閱讀日本路面電車與觀光列車的實用知識、歷史背景與行程規劃建議。',
     },
   },
   disclaimer: {
@@ -152,6 +138,10 @@ export const getPageMetadata = (path, locale, content) => {
   if (path === '/') {
     const home = homeByLocale[locale]
     copy = { title: `${home.heroTitle} | ${SITE_NAME}`, description: home.heroSubtitle }
+  } else if (path === '/insights' || path === '/travel-guides') {
+    const { nav, travelIA } = messages[locale]
+    const guides = path === '/insights'
+    copy = { title: `${guides ? nav.guides : nav.itineraries} | ${SITE_NAME}`, description: guides ? travelIA.guideIntro : travelIA.tripIntro }
   } else if (railTripRoute) {
     const trip = railTripRoute.copy[locale]
     copy = { title: trip.title + ' | ' + SITE_NAME, description: trip.excerpt }
@@ -188,16 +178,22 @@ export const getPageMetadata = (path, locale, content) => {
     : undefined
 
   const shareImage = getRailShareImage(railTripRoute ? '/tram/' + railTripRoute.railId : path, locale)
-  if (railTripRoute) {
+  if (railTripRoute || path === '/travel-guides') {
+    const breadcrumb = [
+      [messages[locale].nav.home, '/'],
+      [messages[locale].nav.itineraries, '/travel-guides'],
+    ]
+    if (railTripRoute) breadcrumb.push([railTripRoute.copy[locale].title, path])
     structuredData = JSON.stringify({
       '@context': 'https://schema.org',
       '@graph': [
-        { '@type': 'Article', headline: railTripRoute.copy[locale].title, description: copy.description,
-          mainEntityOfPage: canonical, inLanguage: locale, publisher: { '@type': 'Organization', name: SITE_NAME } },
-        { '@type': 'BreadcrumbList', itemListElement: [
-          { '@type': 'ListItem', position: 1, name: railTripRoute.insightsLabel[locale], item: absoluteUrl(buildLocalizedPath('/insights', locale)) },
-          { '@type': 'ListItem', position: 2, name: railTripRoute.copy[locale].title, item: canonical },
-        ] },
+        railTripRoute ? { '@type': 'Article', headline: railTripRoute.copy[locale].title, description: copy.description,
+          mainEntityOfPage: canonical, inLanguage: locale, publisher: { '@type': 'Organization', name: SITE_NAME } }
+          : { '@type': 'CollectionPage', name: messages[locale].nav.itineraries,
+              description: copy.description, url: canonical, inLanguage: language },
+        { '@type': 'BreadcrumbList', itemListElement: breadcrumb.map(([name, destination], i) => ({
+          '@type': 'ListItem', position: i + 1, name, item: absoluteUrl(buildLocalizedPath(destination, locale)),
+        })) },
       ],
     }).replace(/</g, '\\u003c')
   }

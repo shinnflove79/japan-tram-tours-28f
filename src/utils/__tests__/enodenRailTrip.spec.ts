@@ -33,6 +33,6 @@ describe('Enoden day itinerary', () => {
     expect(seo?.alternates).toHaveLength(4)
     const [article, breadcrumb] = JSON.parse(seo?.structuredData ?? '{}')['@graph']
     expect(article).toMatchObject({ '@type': 'Article', inLanguage: locale })
-    expect(breadcrumb.itemListElement[1].item).toBe(seo?.canonical)
+    expect(breadcrumb.itemListElement[2].item).toBe(seo?.canonical)
   })
 })

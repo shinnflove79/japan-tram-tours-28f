@@ -58,6 +58,11 @@ const routeDefinitions: RouteDefinition[] = [
     component: () => import('@/pages/InsightsPage.vue'),
   },
   {
+    path: '/travel-guides',
+    name: 'TravelGuides',
+    component: () => import('@/pages/TravelGuidesPage.vue'),
+  },
+  {
     path: hakoneTripRoute.path,
     name: 'RailTrip',
     component: () => import('@/pages/HakoneTripRoute.vue'),
@@ -133,9 +138,14 @@ export const routes: RouteRecordRaw[] = [
 const router = createRouter({
   history: import.meta.env.SSR ? createMemoryHistory() : createWebHistory(import.meta.env.BASE_URL),
   routes,
-  scrollBehavior(_to, _from, savedPosition) {
+  scrollBehavior(to, _from, savedPosition) {
     if (savedPosition) {
       return savedPosition
+    }
+
+    if (stripLocalePrefix(to.path).basePath === '/' &&
+        (to.hash === '#route-explorer' || to.hash === '#featured-itineraries')) {
+      return { el: to.hash, top: 16, behavior: 'auto' }
     }
 
     return { top: 0, left: 0, behavior: 'auto' }

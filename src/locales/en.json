@@ -2,7 +2,36 @@
   "nav": {
     "home": "Home",
     "gallery": "Gallery",
-    "about": "About"
+    "about": "About",
+    "guides": "Rail Guides",
+    "itineraries": "Rail Itineraries",
+    "menu": "Menu",
+    "language": "Select language"
+  },
+  "travelIA": {
+    "heroRailways": "Explore Railways",
+    "heroItineraries": "Explore Itineraries",
+    "railItinerary": "View Itinerary",
+    "breadcrumb": "Breadcrumb",
+    "featured": "Featured Rail Itineraries",
+    "all": "View all rail itineraries",
+    "read": "View rail itinerary",
+    "full": "View full rail itinerary",
+    "recommended": "Recommended rail itinerary",
+    "badge": "Itinerary available",
+    "railDetails": "Railway Details",
+    "fee": "See itinerary for fares",
+    "datedFee": "Fares depend on your travel date",
+    "duration": "About {hours} hr · Base route",
+    "guideIntro": "Compare trains and prepare for your journey with practical guides to riding, tickets and reservations.",
+    "tripIntro": "Plan a rail trip from start to finish with stops, travel times, costs and reservation advice.",
+    "article": "Read article",
+    "readGuides": "Read rail guides",
+    "explore": "Explore Japan by Rail",
+    "exploreText": "Discover distinctive rail journeys across Japan, from luxury and sightseeing trains to local streetcars.",
+    "exploreLink": "Explore railways",
+    "guidesText": "Get ready to travel by rail in Japan with advice on choosing trains, boarding, tickets and reservations.",
+    "tripsText": "Find a rail itinerary that suits you, with stops, connections, travel times and costs."
   },
   "transportGuides": {
     "category": "Transport Guide",

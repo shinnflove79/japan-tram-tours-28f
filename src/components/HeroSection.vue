@@ -31,7 +31,8 @@
   </template>
   <section
     v-else
-    class="relative h-96 w-full overflow-hidden bg-cover bg-center sm:h-500 lg:h-600"
+    class="relative w-full overflow-hidden bg-cover bg-center"
+    :class="$slots.actions ? 'flex min-h-96 sm:min-h-[500px] lg:min-h-[600px]' : 'h-96 sm:h-500 lg:h-600'"
     :style="mobileBackground ? undefined : heroBackgroundStyle"
   >
     <template v-if="mobileBackground">
@@ -49,14 +50,17 @@
       <div aria-hidden="true" class="absolute inset-0" :style="{ backgroundImage: heroOverlay }"></div>
     </template>
     <div
-      class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center"
+      class="flex w-full flex-col items-center justify-center px-4 text-center"
+      :class="$slots.actions ? 'relative py-5' : 'absolute inset-0'"
     >
       <h1 class="mb-4 font-heading text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
         {{ title }}
       </h1>
-      <p v-if="subtitle" class="mb-8 max-w-2xl font-body text-lg text-gray-200 sm:text-xl">
+      <p v-if="subtitle" class="max-w-2xl font-body text-lg text-gray-200 sm:text-xl"
+        :class="$slots.actions ? 'mb-4' : 'mb-8'">
         {{ subtitle }}
       </p>
+      <slot name="actions" />
       <button
         v-if="ctaText && ctaLink"
         @click="navigateTo"

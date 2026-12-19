@@ -21,6 +21,7 @@
         <component :is="railway ? 'h3' : 'h4'" class="break-words font-heading text-xl font-bold leading-snug text-primary group-hover:text-accent">
           {{ tram.name }}
         </component>
+        <p v-if="itinerary" class="w-fit rounded-md bg-accent/15 px-2 py-1 text-sm font-semibold text-primary">{{ t('travelIA.badge') }}</p>
         <p v-if="railway" class="break-words font-body text-sm font-semibold text-accent">{{ railway.nameJa }}</p>
         <p v-if="categoryLabel" class="font-body text-sm text-primary/80">{{ categoryLabel }}</p>
         <p v-if="railway" class="break-words font-body text-sm text-gray-600">{{ t('tramDetails.location') }}: {{ tram.location }}</p>
@@ -32,10 +33,18 @@
           <span v-if="railway.currentNameSince || railway.yearEstablished" class="font-body text-sm text-gray-600">
             {{ t(dateLabel) }} {{ railway.currentNameSince ?? railway.yearEstablished }}
           </span>
-          <span class="font-heading text-sm font-bold text-accent">{{ t('tramCard.learnMore') }}</span>
+          <span class="font-heading text-sm font-bold text-primary underline underline-offset-4 group-hover:text-[#825321]">
+            {{ t('travelIA.railDetails') }} <span aria-hidden="true">→</span>
+          </span>
         </div>
       </div>
     </router-link>
+    <div v-if="itinerary" class="px-4 pb-3 sm:px-5">
+      <router-link :to="buildLocalizedRoute(itinerary.path, locale)" :aria-label="t('travelIA.railItinerary') + ' · ' + tram.name"
+        class="inline-flex rounded-md border border-[#9c703e] bg-accent/10 px-3 py-2 text-sm font-bold leading-snug text-primary hover:bg-accent/20 focus-visible:outline focus-visible:outline-2">
+        {{ t('travelIA.railItinerary') }} <span aria-hidden="true" class="ml-1">→</span>
+      </router-link>
+    </div>
     <div v-if="photo" class="space-y-1 border-t border-gray-200 bg-slate-50 px-4 py-3 leading-snug text-slate-700 sm:px-5">
       <p class="break-words text-sm font-semibold">{{ photo.caption }}</p>
       <ImageCredit :photo="photo" compact />
@@ -47,6 +56,7 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import ImageCredit from '@/components/ImageCredit.vue'
+import { getRailTripForRail } from '@/data/railTripRoute.mjs'
 import { getRailPhoto } from '@/data/railPhotos'
 import type { Tram, TransportGuide } from '@/types/tram'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
@@ -60,6 +70,7 @@ interface Props {
 const props = defineProps<Props>()
 const { t, locale } = useI18n()
 const photo = computed(() => getRailPhoto(props.tram.id, locale.value))
+const itinerary = computed(() => getRailTripForRail(props.tram.id))
 const railway = computed(() => 'category' in props.tram ? props.tram : undefined)
 const illustration = computed(() => railway.value?.illustration)
 const isConan = computed(() => props.tram.id === 'detective-conan-train')

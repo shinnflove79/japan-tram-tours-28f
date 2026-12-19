@@ -40,7 +40,11 @@ describe('Hakone day itinerary', () => {
     expect(article).toMatchObject({ '@type': 'Article', inLanguage: locale, headline: route.copy[locale].title })
     expect(breadcrumb).toMatchObject({
       '@type': 'BreadcrumbList',
-      itemListElement: [{ name: route.insightsLabel[locale] }, { name: route.copy[locale].title }],
+      itemListElement: [
+        { position: 1 },
+        { position: 2, item: 'https://japanluxtrain.com' + (locale === 'en' ? '' : locale === 'ja' ? '/ja' : '/zh-tw') + '/travel-guides' },
+        { position: 3, name: route.copy[locale].title },
+      ],
     })
   })
 })

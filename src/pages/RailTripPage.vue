@@ -2,6 +2,7 @@
   <main class="bg-background text-primary" data-rail-trip>
     <header class="bg-primary-dark px-4 py-5 text-white sm:px-8 sm:py-8">
       <div class="mx-auto max-w-4xl">
+        <TravelBreadcrumb :title="heading.title" class="mb-3 text-gray-100" />
         <h1 class="max-w-3xl font-heading text-2xl font-bold leading-tight sm:text-4xl"
           :class="{ 'text-balance': language === 'zh-TW' && route.railId === 'enoden' }">{{ heading.title }}</h1>
         <p class="mt-2 max-w-2xl leading-relaxed text-gray-100">{{ heading.excerpt }}</p>
@@ -92,6 +93,7 @@
 import ExternalLink from '@/components/ExternalLink.vue'
 import { computed } from 'vue'
 import ImageCredit from '@/components/ImageCredit.vue'
+import TravelBreadcrumb from '@/components/TravelBreadcrumb.vue'
 import type { RailTripRoute } from '@/data/railTripRoute.mjs'
 import type { TripBranch, TripCopy, TripData, TripPanel, TripStep } from '@/data/railTripView'
 import { getRailPhoto } from '@/data/railPhotos'
