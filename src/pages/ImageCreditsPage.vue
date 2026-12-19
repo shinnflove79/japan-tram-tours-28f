@@ -7,7 +7,7 @@
       <p class="mb-2 text-sm text-gray-700">{{ photo.title }}</p>
       <ImageCredit :photo="photo" />
       <p v-if="'originalSource' in photo && photo.originalSource" class="mt-2 text-sm">
-        <a class="text-primary underline" :href="photo.originalSource">{{ copy.publishedSource }}</a>
+        <ExternalLink class="text-primary underline" :href="photo.originalSource">{{ copy.publishedSource }}</ExternalLink>
       </p>
       <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
         <li><a class="text-primary underline" :href="photo.variants.card.src">{{ copy.card }}</a></li>
@@ -21,6 +21,7 @@
 </template>
 
 <script setup lang="ts">
+import ExternalLink from '@/components/ExternalLink.vue'
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import ImageCredit from '@/components/ImageCredit.vue'

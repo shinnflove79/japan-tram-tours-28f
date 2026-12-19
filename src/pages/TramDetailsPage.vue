@@ -39,9 +39,9 @@
           </div>
           <p v-if="conanDetails || tram.tripGuide" class="mt-4 font-body text-gray-600">{{ conanDetails?.intro ?? tram.tripGuide?.intro }}</p>
           <div v-if="bookingUrl" class="mt-4">
-            <a :href="bookingUrl" target="_blank" rel="noopener noreferrer" class="text-sm text-primary underline">
+            <ExternalLink :href="bookingUrl" class="text-sm text-primary underline">
               {{ tram.tripGuide?.bookingLabel ?? t('tramDetails.bookingLink') }}
-            </a>
+            </ExternalLink>
           </div>
         </div>
 
@@ -53,12 +53,12 @@
           <div class="rounded-2xl border border-gray-100 bg-white p-6">
             <h3 class="mb-3 font-heading text-xl font-bold text-primary">{{ conanDetails?.scheduleHeading ?? t('tramDetails.operatingHours') }}</h3>
             <p class="font-body text-gray-600">{{ tram.operatingHours }}</p>
-            <a v-if="conanDetails" href="https://www.pref.tottori.lg.jp/hakuto/" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline">
+            <ExternalLink v-if="conanDetails" href="https://www.pref.tottori.lg.jp/hakuto/" class="mt-2 inline-block text-sm text-primary underline">
               {{ conanDetails.scheduleLink }}
-            </a>
-            <a v-else-if="tram.tripGuide" :href="tram.tripGuide.scheduleUrl ?? 'https://timetables.jreast.co.jp/'" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline">
+            </ExternalLink>
+            <ExternalLink v-else-if="tram.tripGuide" :href="tram.tripGuide.scheduleUrl ?? 'https://timetables.jreast.co.jp/'" class="mt-2 inline-block text-sm text-primary underline">
               {{ tram.tripGuide.scheduleLabel }}
-            </a>
+            </ExternalLink>
           </div>
         </div>
 
@@ -67,7 +67,7 @@
             <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ tram.tripGuide.transfersHeading }}</h2>
             <ul class="list-disc space-y-2 pl-5 font-body leading-7 text-gray-700">
               <li v-for="transfer in tram.tripGuide.transfers" :key="transfer.url">
-                <a :href="transfer.url" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline">{{ transfer.label }}</a>
+                <ExternalLink :href="transfer.url" class="font-semibold text-primary underline">{{ transfer.label }}</ExternalLink>
                 <span> {{ transfer.detail }}</span>
               </li>
             </ul>
@@ -83,7 +83,7 @@
             </p>
             <ul class="list-disc space-y-2 pl-5 font-body leading-7 text-gray-700">
               <li v-for="link in section.links" :key="link.url">
-                <a :href="link.url" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline">{{ link.label }}</a>
+                <ExternalLink :href="link.url" class="font-semibold text-primary underline">{{ link.label }}</ExternalLink>
               </li>
             </ul>
           </section>
@@ -109,9 +109,9 @@
         </div>
 
         <div v-if="tram.sourceUrl" class="mb-12 text-right">
-          <a :href="tram.sourceUrl" target="_blank" rel="noopener noreferrer" class="text-sm text-primary underline">
+          <ExternalLink :href="tram.sourceUrl" class="text-sm text-primary underline">
             {{ t('tramDetails.source') }}
-          </a>
+          </ExternalLink>
         </div>
 
         <div class="mb-12">
@@ -190,6 +190,7 @@
 </template>
 
 <script setup lang="ts">
+import ExternalLink from '@/components/ExternalLink.vue'
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute } from 'vue-router'

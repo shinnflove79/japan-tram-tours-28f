@@ -43,7 +43,7 @@ describe('homepage curated railway list', () => {
           alt: photo.alt,
           loading: 'lazy',
         })
-        expect(card.get('[rel="license"]').attributes('href')).toBe(photo.licenseUrl)
+        expect(card.get('[rel~="license"]').attributes('href')).toBe(photo.licenseUrl)
       })
     } finally {
       wrapper.unmount()

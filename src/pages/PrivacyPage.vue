@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import ExternalLink from '@/components/ExternalLink.vue'
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { privacyCopy, privacySources } from '@/data/privacy'
@@ -26,7 +27,7 @@ const copy = computed(() => privacyCopy[asSupportedLocale(locale.value) ?? 'en']
     <p id="privacy-provider-refs" class="mb-2 font-body font-semibold text-primary">{{ copy.sourcesLabel }}</p>
     <ul aria-labelledby="privacy-provider-refs" class="list-disc space-y-2 pl-5">
       <li v-for="{ url, label } in privacySources" :key="url">
-        <a :href="url" class="text-primary underline">{{ label }}</a>
+        <ExternalLink :href="url" class="text-primary underline">{{ label }}</ExternalLink>
       </li>
     </ul>
   </article>

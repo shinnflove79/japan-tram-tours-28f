@@ -15,7 +15,7 @@
         <p class="mb-3 font-body leading-7 text-gray-700">{{ section.text }}</p>
         <ul class="list-disc space-y-2 pl-5">
           <li v-for="link in section.links" :key="link.url">
-            <a :href="link.url" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary underline">{{ link.label }}</a>
+            <ExternalLink :href="link.url" class="font-semibold text-primary underline">{{ link.label }}</ExternalLink>
           </li>
         </ul>
       </section>
@@ -36,6 +36,7 @@
 </template>
 
 <script setup lang="ts">
+import ExternalLink from '@/components/ExternalLink.vue'
 import { useI18n } from 'vue-i18n'
 import HeroSection from '@/components/HeroSection.vue'
 import { getRailPhoto } from '@/data/railPhotos'

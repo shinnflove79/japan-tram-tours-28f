@@ -14,7 +14,7 @@
           {{ copy.planning }} · {{ copy.planningDirect ?? copy.duration }} {{ trip.planningHours.direct }} {{ copy.durationUnit }} /
           {{ copy.planningExtension ?? copy.via }} {{ trip.planningHours.extension }} {{ copy.durationUnit }}
         </p>
-        <a :href="sourceUrl('status')" class="trip-link mt-1 text-accent-light">{{ copy.check }}</a>
+        <ExternalLink :href="sourceUrl('status')" class="trip-link mt-1 text-accent-light">{{ copy.check }}</ExternalLink>
       </div>
     </header>
     <div class="mx-auto max-w-4xl space-y-7 px-4 py-5 sm:px-8 sm:py-8">
@@ -49,7 +49,7 @@
                 <p class="mt-1 leading-6 text-slate-700">{{ step.text[language] }}</p>
               </li>
             </ol>
-            <a :href="sourceUrl(branch.source)" class="trip-link text-sm">{{ trip.sources[branch.source].label[language] }}</a>
+            <ExternalLink :href="sourceUrl(branch.source)" class="trip-link text-sm">{{ trip.sources[branch.source].label[language] }}</ExternalLink>
           </section>
         </div>
       </section>
@@ -63,7 +63,7 @@
         <p v-for="(paragraph, index) in panel.paragraphs" :key="paragraph" class="leading-6 text-slate-700"
           :class="index === 0 && !panel.notice ? 'mt-3' : 'mt-2'">{{ paragraph }}</p>
         <div class="flex flex-wrap gap-x-4">
-          <a v-for="id in panel.sources" :key="id" :href="sourceUrl(id)" class="trip-link">{{ trip.sources[id].label[language] }}</a>
+          <ExternalLink v-for="id in panel.sources" :key="id" :href="sourceUrl(id)" class="trip-link">{{ trip.sources[id].label[language] }}</ExternalLink>
         </div>
       </section>
       <figure v-if="photo" class="max-w-xl" data-trip-photo>
@@ -87,6 +87,7 @@
 </template>
 
 <script setup lang="ts">
+import ExternalLink from '@/components/ExternalLink.vue'
 import { computed } from 'vue'
 import ImageCredit from '@/components/ImageCredit.vue'
 import type { RailTripRoute } from '@/data/railTripRoute.mjs'

@@ -1,9 +1,9 @@
 <template>
   <p class="break-words text-sm">
     <span :class="compact ? 'block' : undefined">
-      {{ copy.photoBy }} <a class="underline" :href="photo.authorUrl">{{ photo.author }}</a>
-      · <a class="underline" rel="license" :href="photo.licenseUrl">{{ photo.licenseName }}</a>
-      · <a class="underline" :href="photo.source">{{ 'showTitleInCredit' in photo && photo.showTitleInCredit ? photo.title : compact ? sourceLabel : copy.source }}</a>.
+      {{ copy.photoBy }} <ExternalLink class="underline" :href="photo.authorUrl">{{ photo.author }}</ExternalLink>
+      · <ExternalLink class="underline" rel="license" :href="photo.licenseUrl">{{ photo.licenseName }}</ExternalLink>
+      · <ExternalLink class="underline" :href="photo.source">{{ 'showTitleInCredit' in photo && photo.showTitleInCredit ? photo.title : compact ? sourceLabel : copy.source }}</ExternalLink>.
     </span>
     {{ 'uncropped' in photo && photo.uncropped ? copy.uncropped : copy.changes }}
     <span v-if="'framed' in photo && photo.framed">{{ copy.frame }}</span>
@@ -12,6 +12,7 @@
 </template>
 
 <script setup lang="ts">
+import ExternalLink from '@/components/ExternalLink.vue'
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { imageCreditsCopy, type RailPhoto } from '@/data/railPhotos'
