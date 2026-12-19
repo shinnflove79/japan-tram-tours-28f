@@ -352,6 +352,33 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://japanluxtrain.com/insights/sagano-romantic-train-one-day</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/insights/sagano-romantic-train-one-day" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/insights/sagano-romantic-train-one-day</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/insights/sagano-romantic-train-one-day" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/insights/sagano-romantic-train-one-day</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/insights/sagano-romantic-train-one-day" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/insights/sagano-romantic-train-one-day" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://japanluxtrain.com/tram/hakone-tozan</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/hakone-tozan" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/hakone-tozan" />

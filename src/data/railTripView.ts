@@ -1,7 +1,7 @@
 import type { SupportedLocale } from '@/utils/localeRouting'
 
 export type TripCopy = { loop: string; duration: string; via: string; durationUnit: string; check: string; steps: string;
-  condition: string; timing: string; planning?: string; planningDirect?: string; planningExtension?: string; return: string; minutes: string; modes: Record<string, string>; sources: string; verified: string; rail: string }
+  condition: string; timing: string; planning?: string; planningDirect?: string; planningExtension?: string; return: string; minutes: string; photoNote?: string; modes: Record<string, string>; sources: string; verified: string; rail: string }
 export type TripSource = { url: string; label: Record<SupportedLocale, string>; byLocale?: Partial<Record<SupportedLocale, string>> }
 export type TripStep = { id: string; group: string; mode: string; from: string; to: string; minutes: number[]; text: Record<SupportedLocale, string> }
 export type TripBranch = { id: string; label: string; source: string }

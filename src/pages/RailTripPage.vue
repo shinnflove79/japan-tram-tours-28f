@@ -14,6 +14,7 @@
           {{ copy.planning }} · {{ copy.planningDirect ?? copy.duration }} {{ trip.planningHours.direct }} {{ copy.durationUnit }} /
           {{ copy.planningExtension ?? copy.via }} {{ trip.planningHours.extension }} {{ copy.durationUnit }}
         </p>
+        <p v-if="notice" class="mt-2 max-w-2xl text-sm text-gray-100" data-trip-service-notice>{{ notice }}</p>
         <ExternalLink :href="sourceUrl('status')" class="trip-link mt-1 text-accent-light">{{ copy.check }}</ExternalLink>
       </div>
     </header>
@@ -25,7 +26,7 @@
       <section id="main-route" class="scroll-mt-24" tabindex="-1">
         <h2 class="font-heading text-2xl font-bold">{{ copy.steps }}</h2>
         <p class="mt-2 max-w-2xl text-sm leading-6 text-slate-700">{{ copy.condition }}</p>
-        <p class="mt-1 max-w-2xl text-sm leading-6 text-slate-700">{{ range(trip.connectionBufferMinutes) }} {{ copy.timing }}</p>
+        <p v-if="trip.connectionBufferMinutes[1] > 0" class="mt-1 max-w-2xl text-sm leading-6 text-slate-700">{{ range(trip.connectionBufferMinutes) }} {{ copy.timing }}</p>
         <ol class="trip-timeline mt-5">
           <li v-for="(step, i) in byGroup('main')" :key="step.id" :data-trip-step="step.id">
             <span aria-hidden="true" class="trip-number">{{ i + 1 }}</span>
@@ -71,6 +72,7 @@
           :width="photo.variants.card.width" :height="photo.variants.card.height" loading="lazy" decoding="async" />
         <figcaption class="mt-2 text-sm leading-6 text-slate-700">
           <p>{{ photo.caption }}</p>
+          <p v-if="copy.photoNote">{{ copy.photoNote }}</p>
           <ImageCredit :photo="photo" />
         </figcaption>
       </figure>
@@ -96,7 +98,7 @@ import { getRailPhoto } from '@/data/railPhotos'
 import { buildLocalizedRoute, type SupportedLocale } from '@/utils/localeRouting'
 
 const props = defineProps<{ route: RailTripRoute; trip: TripData; copy: TripCopy; language: SupportedLocale;
-  branches: TripBranch[]; panels: TripPanel[] }>()
+  branches: TripBranch[]; panels: TripPanel[]; notice?: string }>()
 const heading = computed(() => props.route.copy[props.language])
 const photo = computed(() => getRailPhoto(props.route.railId, props.language))
 const place = (id: string) => props.trip.places[id][props.language]

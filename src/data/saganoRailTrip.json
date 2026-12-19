@@ -1,0 +1,793 @@
+{
+  "verifiedOn": "2026-12-19",
+  "start": "jrSaga",
+  "end": "jrSaga",
+  "connectionBufferMinutes": [
+    0,
+    0
+  ],
+  "shortExit": "short-end",
+  "places": {
+    "jrSaga": {
+      "en": "JR Saga-Arashiyama",
+      "ja": "JR嵯峨嵐山駅",
+      "zh-TW": "JR 嵯峨嵐山站"
+    },
+    "torokkoSaga": {
+      "en": "Torokko Saga",
+      "ja": "トロッコ嵯峨駅",
+      "zh-TW": "小火車嵯峨站"
+    },
+    "torokkoKameoka": {
+      "en": "Torokko Kameoka",
+      "ja": "トロッコ亀岡駅",
+      "zh-TW": "小火車龜岡站"
+    },
+    "umahori": {
+      "en": "JR Umahori",
+      "ja": "JR馬堀駅",
+      "zh-TW": "JR 馬堀站"
+    },
+    "bamboo": {
+      "en": "Bamboo Grove path",
+      "ja": "竹林の小径",
+      "zh-TW": "竹林小徑"
+    },
+    "bridge": {
+      "en": "Togetsukyo Bridge, north bank",
+      "ja": "渡月橋北詰",
+      "zh-TW": "渡月橋北岸"
+    },
+    "busStop": {
+      "en": "Torokko Kameoka bus stop",
+      "ja": "トロッコ亀岡駅バス停",
+      "zh-TW": "小火車龜岡站巴士站"
+    },
+    "pier": {
+      "en": "Kameoka boat departure pier",
+      "ja": "保津川下り乗船場",
+      "zh-TW": "保津川遊船龜岡乘船處"
+    },
+    "landing": {
+      "en": "Arashiyama boat landing",
+      "ja": "嵐山下船場",
+      "zh-TW": "嵐山下船處"
+    }
+  },
+  "steps": [
+    {
+      "group": "main",
+      "id": "station-check",
+      "mode": "walk",
+      "from": "jrSaga",
+      "to": "torokkoSaga",
+      "minutes": [
+        25,
+        35
+      ],
+      "text": {
+        "en": "Leave the JR station for the neighbouring sightseeing railway station. Allow time for the short walk, ticket check and boarding.",
+        "ja": "JR駅を出て、隣の観光鉄道の駅へ。移動、改札、乗車待ちの時間を取ります。",
+        "zh-TW": "從 JR 站出站，前往相鄰的觀光鐵道車站，預留步行、驗票和候車時間。"
+      }
+    },
+    {
+      "group": "main",
+      "id": "torokko-ride",
+      "mode": "train",
+      "from": "torokkoSaga",
+      "to": "torokkoKameoka",
+      "minutes": [
+        23,
+        30
+      ],
+      "text": {
+        "en": "Take the Kameoka-bound train via Torokko Arashiyama and Torokko Hozukyo. Stay aboard to the terminus.",
+        "ja": "亀岡方面へ。トロッコ嵐山・トロッコ保津峡を経由し、終点まで乗ります。",
+        "zh-TW": "搭往龜岡方向的列車，經小火車嵐山站及保津峽站，坐到終點。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "walk-umahori",
+      "mode": "walk",
+      "from": "torokkoKameoka",
+      "to": "umahori",
+      "minutes": [
+        10,
+        15
+      ],
+      "text": {
+        "en": "Follow signs to JR Umahori. The boat pier is in a different direction.",
+        "ja": "案内に沿ってJR馬堀駅へ。船の乗船場とは方向が異なります。",
+        "zh-TW": "依指標步行至 JR 馬堀站；遊船碼頭在另一個方向。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "wait-jr",
+      "mode": "wait",
+      "from": "umahori",
+      "to": "umahori",
+      "minutes": [
+        8,
+        25
+      ],
+      "text": {
+        "en": "Check the Kyoto-bound platform and that the train calls at Saga-Arashiyama.",
+        "ja": "京都方面のホームを確認し、嵯峨嵐山に停車する列車を待ちます。",
+        "zh-TW": "確認往京都方向的月台，等候停靠嵯峨嵐山站的班次。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "short-end",
+      "mode": "train",
+      "from": "umahori",
+      "to": "jrSaga",
+      "minutes": [
+        7,
+        10
+      ],
+      "text": {
+        "en": "Take a local JR Sagano Line train. Route A ends here. For B, leave the station for the Bamboo Grove path.",
+        "ja": "JR嵯峨野線の普通列車に乗ります。Aはここで終了。Bは駅を出て竹林へ。",
+        "zh-TW": "搭乘 JR 嵯峨野線普通列車。A 路線在此結束；B 路線出站前往竹林。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "walk-bamboo",
+      "mode": "walk",
+      "from": "jrSaga",
+      "to": "bamboo",
+      "minutes": [
+        10,
+        20
+      ],
+      "text": {
+        "en": "Walk into the Saga-Arashiyama area. Allow more time on crowded days.",
+        "ja": "駅から嵯峨・嵐山エリアへ。混雑時は余裕を持って歩きます。",
+        "zh-TW": "步行進入嵯峨嵐山一帶，人潮多時多留一些時間。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "see-bamboo",
+      "mode": "visit",
+      "from": "bamboo",
+      "to": "bamboo",
+      "minutes": [
+        20,
+        35
+      ],
+      "text": {
+        "en": "Stay on public paths, leave room for others and avoid touching or marking the bamboo.",
+        "ja": "公共の道を通り、通行の妨げにならないように。竹に触れたり傷を付けたりしないでください。",
+        "zh-TW": "走公共步道，讓出通行空間，請勿觸碰或刻畫竹子。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "walk-bridge",
+      "mode": "walk",
+      "from": "bamboo",
+      "to": "bridge",
+      "minutes": [
+        12,
+        20
+      ],
+      "text": {
+        "en": "Continue to the north side of Togetsukyo Bridge.",
+        "ja": "渡月橋の北側まで歩きます。",
+        "zh-TW": "步行至渡月橋北岸。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "eat-bridge",
+      "mode": "meal",
+      "from": "bridge",
+      "to": "bridge",
+      "minutes": [
+        45,
+        75
+      ],
+      "text": {
+        "en": "Allow time to find a place for lunch and queue if necessary.",
+        "ja": "昼食の店を探す時間と、入店待ちの時間を取ります。",
+        "zh-TW": "預留找餐廳及候位時間。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "rest-bridge",
+      "mode": "visit",
+      "from": "bridge",
+      "to": "bridge",
+      "minutes": [
+        15,
+        25
+      ],
+      "text": {
+        "en": "Leave time to rest by the river and move through the crowds.",
+        "ja": "川沿いでの休憩や混雑を見込んで時間を取ります。",
+        "zh-TW": "預留河畔休息及因應人潮的時間。"
+      }
+    },
+    {
+      "group": "direct",
+      "id": "walk-home",
+      "mode": "walk",
+      "from": "bridge",
+      "to": "jrSaga",
+      "minutes": [
+        10,
+        20
+      ],
+      "text": {
+        "en": "Return to JR Saga-Arashiyama. On a busy day, head back early.",
+        "ja": "JR嵯峨嵐山駅に戻ります。混雑している日は早めに駅へ。",
+        "zh-TW": "步行回 JR 嵯峨嵐山站。人多時可提早回站。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "walk-bus",
+      "mode": "walk",
+      "from": "torokkoKameoka",
+      "to": "busStop",
+      "minutes": [
+        5,
+        15
+      ],
+      "text": {
+        "en": "Follow signs down the slope and through the railway underpass to the bus stop. Check the actual departure before you leave the station.",
+        "ja": "案内に沿って坂を下り、線路下の通路を抜けてバス停へ。駅を出る前に発車時刻を確認します。",
+        "zh-TW": "沿指標下坡並穿過鐵路地下通道前往巴士站，離開車站前先確認實際班次。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "bus-39",
+      "mode": "bus",
+      "from": "busStop",
+      "to": "pier",
+      "minutes": [
+        10,
+        15
+      ],
+      "text": {
+        "en": "Take route 39 to the boat departure pier. Check both the railway and boat before relying on this connection.",
+        "ja": "39系統で乗船場へ。接続を当てにする前に、鉄道と船の運行をそれぞれ確認します。",
+        "zh-TW": "搭乘 39 號巴士至乘船處。安排接駁前先確認鐵路和遊船是否運行。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "boat-check",
+      "mode": "wait",
+      "from": "pier",
+      "to": "pier",
+      "minutes": [
+        15,
+        45
+      ],
+      "text": {
+        "en": "Check in by the booked time, use the toilets and wait for the boat. Confirm the timing and rules for your booking channel.",
+        "ja": "予約時刻までに受付し、トイレを済ませて出航を待ちます。購入先の案内を確認してください。",
+        "zh-TW": "請於預約時間前報到、使用洗手間並候船；確切時間與規則以購票管道為準。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "river",
+      "mode": "boat",
+      "from": "pier",
+      "to": "landing",
+      "minutes": [
+        100,
+        130
+      ],
+      "text": {
+        "en": "Ride the shared sightseeing boat from Kameoka to Arashiyama. River levels can change the journey time.",
+        "ja": "乗合船で亀岡から嵐山へ。水量によって所要時間は変わります。",
+        "zh-TW": "搭乘共乘觀光船自龜岡前往嵐山，船程會隨河川水位變動。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "landing-bridge",
+      "mode": "walk",
+      "from": "landing",
+      "to": "bridge",
+      "minutes": [
+        5,
+        15
+      ],
+      "text": {
+        "en": "Follow the riverside from the landing towards the north end of Togetsukyo Bridge.",
+        "ja": "下船後、川沿いを渡月橋の北側へ歩きます。",
+        "zh-TW": "下船後沿河步行至渡月橋北岸。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "boat-lunch",
+      "mode": "meal",
+      "from": "bridge",
+      "to": "bridge",
+      "minutes": [
+        45,
+        75
+      ],
+      "text": {
+        "en": "Have lunch near the bridge, allowing for queues at busy times.",
+        "ja": "渡月橋周辺で昼食。混雑時の入店待ちを見込んでおきます。",
+        "zh-TW": "在渡月橋附近用午餐，熱門時段預留候位時間。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "walk-up-to-bamboo",
+      "mode": "walk",
+      "from": "bridge",
+      "to": "bamboo",
+      "minutes": [
+        12,
+        20
+      ],
+      "text": {
+        "en": "Walk to the Bamboo Grove if time and weather allow.",
+        "ja": "時間と天候に余裕があれば竹林へ歩きます。",
+        "zh-TW": "時間與天氣許可時，步行前往竹林。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "boat-bamboo",
+      "mode": "visit",
+      "from": "bamboo",
+      "to": "bamboo",
+      "minutes": [
+        20,
+        35
+      ],
+      "text": {
+        "en": "Visit the public path or shorten this stop if the boat arrives late.",
+        "ja": "竹林の小径を散策。到着が遅れた場合はここを短縮できます。",
+        "zh-TW": "沿公共步道散步。若遊船晚到，可縮短這一站。"
+      }
+    },
+    {
+      "group": "boat",
+      "id": "boat-walk-home",
+      "mode": "walk",
+      "from": "bamboo",
+      "to": "jrSaga",
+      "minutes": [
+        10,
+        20
+      ],
+      "text": {
+        "en": "Walk back to JR Saga-Arashiyama for onward travel.",
+        "ja": "JR嵯峨嵐山駅へ歩いて戻ります。",
+        "zh-TW": "步行返回 JR 嵯峨嵐山站，轉乘後續交通。"
+      }
+    }
+  ],
+  "sources": {
+    "status": {
+      "url": "https://www.sagano-kanko.co.jp/en/train-info/",
+      "label": {
+        "en": "Official operating calendar and timetable",
+        "ja": "公式の運行日・時刻表",
+        "zh-TW": "官方行駛日曆與時刻表"
+      },
+      "byLocale": {
+        "ja": "https://www.sagano-kanko.co.jp/train-info/",
+        "zh-TW": "https://www.sagano-kanko.co.jp/tc/train-info/"
+      }
+    },
+    "newTrain": {
+      "url": "https://www.sagano-kanko.co.jp/news/4796/",
+      "label": {
+        "en": "New train and ticketing announcement (Japanese)",
+        "ja": "新型車両の公式発表",
+        "zh-TW": "新車及售票公告（日文）"
+      }
+    },
+    "retirement": {
+      "url": "https://www.sagano-kanko.co.jp/news/6056/",
+      "label": {
+        "en": "Final service announcement (Japanese)",
+        "ja": "現行車両の最終運転のお知らせ",
+        "zh-TW": "舊車末班營運公告（日文）"
+      }
+    },
+    "railTicket": {
+      "url": "https://www.sagano-kanko.co.jp/en/ticket/",
+      "label": {
+        "en": "Official railway ticket information",
+        "ja": "鉄道公式のきっぷ案内",
+        "zh-TW": "鐵道官方售票說明"
+      },
+      "byLocale": {
+        "ja": "https://www.sagano-kanko.co.jp/ticket/",
+        "zh-TW": "https://www.sagano-kanko.co.jp/tc/ticket/"
+      }
+    },
+    "railFaq": {
+      "url": "https://www.sagano-kanko.co.jp/en/faq/",
+      "label": {
+        "en": "Railway FAQ and boarding advice",
+        "ja": "鉄道公式の利用案内・FAQ",
+        "zh-TW": "鐵道官方乘車須知"
+      },
+      "byLocale": {
+        "ja": "https://www.sagano-kanko.co.jp/faq/",
+        "zh-TW": "https://www.sagano-kanko.co.jp/tc/faq/"
+      }
+    },
+    "station": {
+      "url": "https://www.sagano-kanko.co.jp/en/station/kameoka/",
+      "label": {
+        "en": "Walk from Torokko Kameoka to JR Umahori",
+        "ja": "トロッコ亀岡駅・JR馬堀駅への道案内",
+        "zh-TW": "小火車龜岡站與 JR 馬堀站步行指引"
+      },
+      "byLocale": {
+        "ja": "https://www.sagano-kanko.co.jp/station/kameoka/"
+      }
+    },
+    "jr": {
+      "url": "https://www.jr-odekake.net/",
+      "label": {
+        "en": "JR West route and fare information (Japanese)",
+        "ja": "JRおでかけネット（時刻・運賃）",
+        "zh-TW": "JR 西日本班次與票價（日文）"
+      }
+    },
+    "busFare": {
+      "url": "https://www.keihankyotokotsu.jp/single/detail.php?id=561",
+      "label": {
+        "en": "Route 39 fare notice (Japanese)",
+        "ja": "39系統の運賃のお知らせ",
+        "zh-TW": "39 號巴士票價公告（日文）"
+      }
+    },
+    "bus": {
+      "url": "https://www.keihankyotokotsu.jp/bustimetable/timetable.php?no=1&stop_cd=2050",
+      "label": {
+        "en": "Route 39 timetable (Japanese)",
+        "ja": "39系統の時刻表",
+        "zh-TW": "39 號巴士時刻表（日文）"
+      }
+    },
+    "boatFare": {
+      "url": "https://www.hozugawakudari.jp/tickets",
+      "label": {
+        "en": "Official boat fares and operating conditions (Japanese)",
+        "ja": "舟下りの料金・運航条件",
+        "zh-TW": "遊船票價及航行條件（日文）"
+      }
+    },
+    "boatBook": {
+      "url": "https://www.hozugawakudari.jp/tickets/reservation",
+      "label": {
+        "en": "Official boat booking guide (Japanese)",
+        "ja": "舟下りの予約・受付案内",
+        "zh-TW": "遊船預約與報到指引（日文）"
+      }
+    },
+    "boatAccess": {
+      "url": "https://www.hozugawakudari.jp/access",
+      "label": {
+        "en": "Boat pier and landing access (Japanese)",
+        "ja": "舟下りの乗船場・下船場へのアクセス",
+        "zh-TW": "遊船上下船地點（日文）"
+      }
+    },
+    "boatLive": {
+      "url": "https://www.hozugawakudari.jp/",
+      "label": {
+        "en": "Today's boat service (Japanese)",
+        "ja": "舟下りの当日の運航情報",
+        "zh-TW": "遊船當日航行資訊（日文）"
+      }
+    },
+    "boatAssist": {
+      "url": "https://www.hozugawakudari.jp/faq",
+      "label": {
+        "en": "Boat safety and accessibility FAQ (Japanese)",
+        "ja": "舟下りの安全・介助案内",
+        "zh-TW": "遊船安全與無障礙須知（日文）"
+      }
+    },
+    "boatChildren": {
+      "url": "https://www.hozugawakudari.jp/target/withbaby",
+      "label": {
+        "en": "Boat rules for children and strollers (Japanese)",
+        "ja": "舟下りの子ども・ベビーカー案内",
+        "zh-TW": "兒童與嬰兒車乘船須知（日文）"
+      }
+    },
+    "railAccess": {
+      "url": "https://www.sagano-kanko.co.jp/bfree/",
+      "label": {
+        "en": "Railway accessibility information (Japanese)",
+        "ja": "鉄道のバリアフリー案内",
+        "zh-TW": "鐵道無障礙乘車說明（日文）"
+      }
+    },
+    "temple": {
+      "url": "https://www.tenryuji.com/en/visit/",
+      "label": {
+        "en": "Tenryu-ji admission and hours",
+        "ja": "天龍寺の参拝案内",
+        "zh-TW": "天龍寺參拜資訊"
+      },
+      "byLocale": {
+        "ja": "https://www.tenryuji.com/visit/index.html",
+        "zh-TW": "https://www.tenryuji.com/cn/visit/index.html"
+      }
+    },
+    "kyoto": {
+      "url": "https://www.kyoto.travel/en/areas/saga-arashiyama/",
+      "label": {
+        "en": "Official Saga and Arashiyama visitor information",
+        "ja": "京都市観光協会の嵯峨・嵐山案内（英語）",
+        "zh-TW": "京都官方嵯峨嵐山指南（英文）"
+      }
+    }
+  },
+  "periods": {
+    "legacy": {
+      "starts": "2026-03-01",
+      "ends": "2026-12-29",
+      "adult": 880,
+      "child": 440
+    },
+    "planned": {
+      "starts": "2027-03-01",
+      "adult": 880,
+      "child": 440,
+      "seatAdult": 620,
+      "seatChild": 310,
+      "cabin": 9000,
+      "cabinCapacity": 6
+    },
+    "closed": {
+      "starts": "2026-12-30",
+      "ends": "2027-02-28"
+    }
+  },
+  "opening": {
+    "firstBooking": "2027-02-01",
+    "firstBookingTime": "10:00",
+    "firstTrain": 3,
+    "firstDeparture": "10:02",
+    "advanceDays": 30
+  },
+  "components": {
+    "jr": 200,
+    "bus": 500,
+    "busChild": 250,
+    "boat": 6000,
+    "boatChild": 4500,
+    "minHeightCm": 80,
+    "connectionMinutes": [
+      45,
+      75
+    ],
+    "garden": 500,
+    "gardenChild": 300,
+    "gardenMinutes": [
+      45,
+      65
+    ],
+    "gardenOpens": "08:30",
+    "gardenCloses": "17:00",
+    "gardenLastEntry": "16:50"
+  },
+  "copy": {
+    "en": {
+      "loop": "Round trip",
+      "duration": "B · Main route",
+      "via": "C · Boat return",
+      "durationUnit": "hours",
+      "check": "Check the official operating calendar",
+      "steps": "Take the sightseeing train",
+      "condition": "Start at JR Saga-Arashiyama. Allow more time on weekends, holidays and during the autumn foliage season. The estimates include transfers and, on routes B and C, lunch.",
+      "timing": "minutes of additional buffer",
+      "planning": "Allow",
+      "planningDirect": "B",
+      "planningExtension": "C",
+      "return": "Choose how to return",
+      "minutes": "min",
+      "sources": "Sources and railway guide",
+      "verified": "Checked",
+      "rail": "Read the Sagano Romantic Train guide",
+      "direct": "B · JR return and Arashiyama (recommended)",
+      "boat": "C · Bus, river boat and Arashiyama",
+      "choices": "Route options",
+      "short": "A · Short rail loop",
+      "shortNote": "A ends when you return to JR Saga-Arashiyama in route B. C replaces the JR return and continues through Arashiyama after the boat lands. Do not add both return routes together.",
+      "ranges": "Total calculated from the steps, including waits",
+      "fareTitle": "Adult transport budget and validity",
+      "current": "2026 standard ticket, on operating days only",
+      "future": "2027 announced ordinary reserved seat, planning estimate",
+      "archived": "2026 fare for reference only",
+      "legacyParts": "2026 basic one-way fare (adult / child)",
+      "plannedParts": "2027 announced basic one-way fare (adult / child)",
+      "seat": "2027 additional reserved-seat fee (adult / child)",
+      "cabin": "2027 RANKYO premium cabin, per room, plus fare per passenger",
+      "jrPrice": "JR Umahori → JR Saga-Arashiyama",
+      "busPrice": "Route 39 bus (adult / child)",
+      "boatPrice": "Shared boat (adult / eligible child, elementary school and younger)",
+      "deck": "For 2027 the covered, semi-open deck is fare-only and does not include a reserved seat. The RANKYO cabin boards at Torokko Saga or Torokko Kameoka; check how to buy each product before travelling.",
+      "excludes": "Future totals use the currently checked JR, bus and boat fares. They can change. Lunch, the garden and travel to or from central Kyoto are excluded.",
+      "legacyStatus": "2026 fares apply only to scheduled old-train services through {end}. Check your date and availability.",
+      "winterStatus": "Winter closure through {winterEnd}: the sightseeing train is not running. Choose a rail-free walk in Arashiyama around the JR station.",
+      "afterStatus": "The announcement schedules the new train from {start}. Confirm the latest calendar, prices and availability for your travel date.",
+      "booking": "Train and boat reservations",
+      "first": "The announced first service on {start} is Sagano No. {train}, leaving Torokko Saga at {departure}. First-day tickets are scheduled to open on {booking} at about {time} JST.",
+      "advance": "The 2027 announcement sets online sales from midnight JST {days} days before travel, with a first-day exception above. Counters do not sell advance tickets; same-day sales exclude Torokko Hozukyo and depend on availability. Check the product for change, refund and deck ticket details.",
+      "oldBooking": "For 2026 service, the railway FAQ gives the general online opening as one month before travel at midnight JST. For eligible direct tickets, previous-day cancellation rules apply; do not assume a refund or rebooking after missing your train. Follow the terms on your order.",
+      "connection": "For C, book the train and shared boat separately. Leave {buffer} minutes from the train’s scheduled arrival to the boat booking time, and finish check-in by that time. The boat can depart within a window after the booked time. If delayed, contact the booking provider promptly and follow your ticket’s cancellation terms.",
+      "fallback": "Disruptions and alternatives",
+      "weather": "Rain alone may not stop the boat, but high water or severe weather can. The boat normally closes from December 29 through January 4. Route 39 is suspended if either the railway or boat is suspended. Check all three operators on the day.",
+      "escape": "If you miss the bus or your boat is cancelled, use JR Umahori from Torokko Kameoka. If you are already at the boat pier, walk to JR Kameoka North Exit instead. If the sightseeing railway is suspended, start your Arashiyama walk at JR Saga-Arashiyama; for an existing boat booking, contact the boat operator and confirm whether you can reach the pier via JR Kameoka. If you miss the train, ask about a later ticket or use the walking plan, and contact the boat provider if you booked C.",
+      "access": "Children and accessible travel",
+      "accessRail": "Use Torokko Saga if stairs are difficult: Torokko Arashiyama has about 60 steps. The old train has dedicated wheelchair spaces booked separately with the operator; its published dimensions and carriage numbers do not establish the new train’s arrangements. Confirm wheelchair space, boarding assistance and stroller handling for your travel date. Allow extra walking time; the JR path and transfer have not been assessed as step-free.",
+      "accessBoat": "The boat operator’s fare page bars children under {min} cm. For a child exactly at that height, confirm directly before buying because the FAQ wording differs. Life jackets are required. Strollers must fold; wheelchair users need an accompanying person and must be able to transfer to a backless bench. If this is unsuitable, use A or B.",
+      "garden": "Optional Tenryu-ji garden",
+      "gardenFee": "Garden only (adult / elementary and middle school)",
+      "gardenTime": "Garden hours / last admission",
+      "gardenExtra": "Extra time, separate from routes B and C",
+      "gardenNote": "Allow for the entrance detour. Temple buildings and special exhibitions may have separate fees or closures.",
+      "modes": {
+        "walk": "Walk",
+        "train": "Train",
+        "wait": "Wait and transfer",
+        "bus": "Bus",
+        "boat": "Boat",
+        "visit": "Visit",
+        "meal": "Lunch"
+      },
+      "photoNote": "Historical photograph of the original train, taken in 2007. It does not show the 2027 train."
+    },
+    "ja": {
+      "loop": "往復",
+      "duration": "B・基本ルート",
+      "via": "C・舟下りで戻る",
+      "durationUnit": "時間",
+      "check": "公式の運行日を確認",
+      "steps": "トロッコ列車で亀岡へ",
+      "condition": "JR嵯峨嵐山駅から出発。週末・祝日や紅葉期はさらに余裕を持ってください。所要時間には乗り換えと、B・Cの昼食を含みます。",
+      "timing": "分の追加の余裕",
+      "planning": "余裕を持つなら",
+      "planningDirect": "B",
+      "planningExtension": "C",
+      "return": "帰り方を選ぶ",
+      "minutes": "分",
+      "sources": "出典と鉄道案内",
+      "verified": "資料確認日",
+      "rail": "嵯峨野トロッコ列車の案内へ",
+      "direct": "B・JRで戻って嵐山散策（おすすめ）",
+      "boat": "C・バスと舟下りで嵐山へ",
+      "choices": "ルートの比較",
+      "short": "A・鉄道だけの短縮ルート",
+      "shortNote": "AはBの途中、JR嵯峨嵐山駅に戻った時点で終了です。CはJRで戻る代わりに舟下りを利用し、下船後に嵐山を歩きます。各ルートは別々の所要時間です。",
+      "ranges": "待ち時間を含む各区間の合計",
+      "fareTitle": "大人の交通費と適用期間",
+      "current": "2026年の通常運賃（運転日のみ）",
+      "future": "2027年発表の一般指定席での試算",
+      "archived": "2026年の運賃（参考）",
+      "legacyParts": "2026年片道運賃（大人／子ども）",
+      "plannedParts": "2027年発表の片道運賃（大人／子ども）",
+      "seat": "2027年の指定料金の加算（大人／子ども）",
+      "cabin": "2027年の特別室「嵐峡」1室料金（人数分の運賃別）",
+      "jrPrice": "JR馬堀→JR嵯峨嵐山",
+      "busPrice": "39系統バス（大人／子ども）",
+      "boatPrice": "乗合船（大人／対象の小学生以下）",
+      "deck": "2027年の屋根付きの半屋外デッキは運賃のみで、指定席は付きません。特別室「嵐峡」はトロッコ嵯峨かトロッコ亀岡から乗車。購入方法は商品ごとにご確認ください。",
+      "excludes": "将来の合計額には今回確認時点のJR・バス・舟下りの料金を使っています。変更の可能性があり、昼食・庭園・京都市中心部との往復は含みません。",
+      "legacyStatus": "旧型列車の運賃は{end}までの運転日に適用。日付と空席を確認してください。",
+      "winterStatus": "{winterEnd}まで冬季運休。トロッコ列車は運転しません。JR嵯峨嵐山駅から歩く嵐山散策に切り替えてください。",
+      "afterStatus": "新型列車は{start}から運行予定と発表されています。旅行日の運行・運賃・空席は最新案内でご確認ください。",
+      "booking": "列車と舟下りの予約",
+      "first": "{start}の初列車はトロッコ嵯峨{departure}発の嵯峨野{train}号。初日のきっぷは{booking}の{time}頃（日本時間）に発売予定です。",
+      "advance": "2027年は乗車日の{days}日前の午前0時（日本時間）からウェブ発売と発表されています。初日は上記の特例です。駅窓口で前売りはなく、当日券はトロッコ保津峡駅を除く窓口で空きがある場合のみ。変更・払戻しやデッキの販売方法は商品ごとの案内をご確認ください。",
+      "oldBooking": "2026年の案内では原則として乗車日の1か月前の午前0時（日本時間）にウェブ発売。対象の公式購入券には前日までの払戻し条件があります。乗り遅れた場合の返金や振替は保証されません。購入時の案内に従ってください。",
+      "connection": "Cは列車と乗合船を別々に予約。列車到着予定から船の予約時刻まで{buffer}分を目安にし、予約時刻までに受付を済ませます。船は予約時刻から一定の幅を持って出航します。遅れそうなら購入先へ早めに連絡し、取消条件を確認してください。",
+      "fallback": "運休・乗り遅れ時の代替",
+      "weather": "雨でも運航する場合がありますが、増水や荒天では運休します。舟下りは例年12月29日〜1月4日休み。鉄道か舟下りのどちらかが運休すると39系統は全便運休です。当日に各社の案内をご確認ください。",
+      "escape": "バスに乗り遅れたり船が欠航した場合、トロッコ亀岡駅からはJR馬堀駅へ。乗船場まで来ていれば、JR亀岡駅北口へ歩きます。観光鉄道が運休ならJR嵯峨嵐山駅から散策。船を予約済みなら運航会社に連絡し、JR亀岡駅経由で間に合うか確認してください。観光列車に乗り遅れたら後続の空席を確認するか散策に変更し、Cの船を予約済みなら購入先に連絡します。",
+      "access": "子ども連れとバリアフリー",
+      "accessRail": "階段が難しい方はトロッコ嵯峨駅へ。トロッコ嵐山駅は階段が約60段あります。旧型車の車いすスペースは別途鉄道会社に確認してください。旧型車の寸法や号車を新型車に当てはめず、旅行日のスペース、乗降介助、ベビーカーの扱いを事前に確認してください。JRとの乗り換え道も段差がないとは限らないため、時間に余裕を持ってください。",
+      "accessBoat": "船の料金案内では身長{min}cm未満は乗船不可。FAQと表現が異なるため、ちょうど{min}cmの場合は購入前に船会社へ確認してください。救命胴衣の着用が必要。ベビーカーは折りたたみ、車いす利用者は付き添いの方と背もたれのない座席への移乗が必要です。難しい場合はA・Bへ。",
+      "garden": "時間があれば天龍寺の庭園へ",
+      "gardenFee": "庭園のみ（大人／小中学生）",
+      "gardenTime": "庭園の時間／最終受付",
+      "gardenExtra": "B・Cの所要時間に含まない追加時間",
+      "gardenNote": "入口までの寄り道を見込んでください。諸堂や特別公開には別料金や休止日があります。",
+      "modes": {
+        "walk": "徒歩",
+        "train": "列車",
+        "wait": "待ち時間・乗り換え",
+        "bus": "バス",
+        "boat": "舟下り",
+        "visit": "散策",
+        "meal": "昼食"
+      },
+      "photoNote": "2007年撮影の初代車両。2027年の新型車両の写真ではありません。"
+    },
+    "zh-TW": {
+      "loop": "往返",
+      "duration": "B・推薦路線",
+      "via": "C・遊船返程",
+      "durationUnit": "小時",
+      "check": "查詢官方行駛日曆",
+      "steps": "搭小火車前往龜岡",
+      "condition": "從 JR 嵯峨嵐山站出發。週末、假日及賞楓季請多留時間；估算包含轉乘，B、C 路線另含午餐時段。",
+      "timing": "分鐘額外緩衝",
+      "planning": "寬裕預算",
+      "planningDirect": "B",
+      "planningExtension": "C",
+      "return": "選擇返程方式",
+      "minutes": "分鐘",
+      "sources": "資料來源及鐵道指南",
+      "verified": "資料查核日期",
+      "rail": "閱讀嵯峨野遊覽小火車指南",
+      "direct": "B・搭 JR 返回並遊覽嵐山（推薦）",
+      "boat": "C・搭接駁巴士及遊船返回嵐山",
+      "choices": "路線選擇",
+      "short": "A・鐵道短程往返",
+      "shortNote": "A 在 B 路線回到 JR 嵯峨嵐山站時結束。C 改搭遊船返回嵐山，下船後再散步。兩種返程時間分開計算。",
+      "ranges": "各段加總，包含候車",
+      "fareTitle": "成人交通費及適用日期",
+      "current": "2026 年舊車一般票（僅營運日）",
+      "future": "2027 年公告一般對號座，規劃估算",
+      "archived": "2026 年舊車票價（僅供參考）",
+      "legacyParts": "2026 年單程車資（成人／兒童）",
+      "plannedParts": "2027 年公告單程車資（成人／兒童）",
+      "seat": "2027 年另收對號座費（成人／兒童）",
+      "cabin": "2027 年「嵐峽」包廂，每間另加每人車資",
+      "jrPrice": "JR 馬堀 → JR 嵯峨嵐山",
+      "busPrice": "39 號巴士（成人／兒童）",
+      "boatPrice": "共乘遊船（成人／符合資格的小學生及以下兒童）",
+      "deck": "2027 年有頂半戶外平台只收車資，沒有對號座。「嵐峽」包廂須從小火車嵯峨站或龜岡站上車，出發前請確認各票種的購買方式。",
+      "excludes": "未來總額以此次查核的 JR、巴士及遊船票價試算，費用可能調整。不含午餐、庭園及京都市中心往返交通。",
+      "legacyStatus": "2026 年舊車票價適用至 {end} 的實際行駛班次，請確認日期及空位。",
+      "winterStatus": "冬季停駛至 {winterEnd}，觀光小火車不營運。可改從 JR 嵯峨嵐山站步行遊覽嵐山。",
+      "afterStatus": "公告規劃新車自 {start} 起行駛。請確認旅行當日的最新班次、票價及空位。",
+      "booking": "小火車及遊船預約",
+      "first": "公告首日 {start} 由嵯峨野 {train} 號於 {departure} 自小火車嵯峨站首發。首日票預計於 {booking} 約 {time}（日本時間）開售。",
+      "advance": "2027 年公告為乘車日前 {days} 天日本時間午夜起線上開售，首日適用上述例外。車站窗口不預售，小火車保津峽站不售當日票，其餘車站視餘位販售。改退及平台區購票細節請查閱各票種。",
+      "oldBooking": "2026 年舊車原則於乘車日前一個月、日本時間午夜線上開賣。符合條件的官方訂單有前一日退票規則；錯過班次不保證退費或改搭，請依訂單條款辦理。",
+      "connection": "C 的鐵路和共乘遊船須分開預約。列車表定抵達至遊船預約時間建議預留 {buffer} 分鐘，並在預約時間前完成報到。遊船可能在預約時段內陸續出發，預計遲到請儘早聯絡售票方並查看取消條款。",
+      "fallback": "停駛及錯過班次的備案",
+      "weather": "一般降雨仍可能開船，河水上漲或惡劣天氣則可能停航。遊船例行於 12 月 29 日至 1 月 4 日停航；鐵路或遊船任一停駛，39 號巴士全線停駛。請在當日確認三方公告。",
+      "escape": "錯過巴士或遊船取消時，若仍在小火車龜岡站，步行到 JR 馬堀站；若已到乘船處，則步行至 JR 龜岡站北口。小火車停駛可從 JR 嵯峨嵐山站開始散步；已訂遊船的人應先聯絡營運方，確認能否從 JR 龜岡站趕到碼頭。錯過小火車可詢問後續班次或改為散步；如已訂 C 的船票，請聯絡售票方。",
+      "access": "兒童與無障礙乘車",
+      "accessRail": "不便走階梯者建議使用小火車嵯峨站；嵐山站約有 60 級樓梯。舊車輪椅空間需另與營運方確認，舊車尺寸或車廂編號不適用於新車。請事先詢問旅行當日的輪椅位置、上下車協助與嬰兒車處理。轉乘 JR 的步行路線未確認全程無階梯，請多留時間。",
+      "accessBoat": "遊船票價頁說明未滿 {min} 公分不得乘船。FAQ 措辭有異，剛好 {min} 公分者請先向船方確認。須穿救生衣；嬰兒車須可折疊；輪椅旅客須有人陪同，並能移坐無靠背長椅。如不適合，建議選 A 或 B。",
+      "garden": "可選景點：天龍寺庭園",
+      "gardenFee": "僅庭園（成人／中小學生）",
+      "gardenTime": "庭園開放時間／最後入場",
+      "gardenExtra": "額外時間，未計入 B、C 路線",
+      "gardenNote": "另預留繞往入口的時間。諸堂與特別展覽可能另收費或暫停開放。",
+      "modes": {
+        "walk": "步行",
+        "train": "列車",
+        "wait": "候車與轉乘",
+        "bus": "巴士",
+        "boat": "遊船",
+        "visit": "遊覽",
+        "meal": "午餐"
+      },
+      "photoNote": "2007 年拍攝的初代車輛，並非 2027 年啟用的新車。"
+    }
+  }
+}

@@ -12,4 +12,5 @@ export const getRailTripRoute: (path: string) => RailTripRoute | undefined
 
 export const hakoneTripRoute: RailTripRoute
 export const enodenTripRoute: RailTripRoute
+export const saganoTripRoute: RailTripRoute
 export default hakoneTripRoute

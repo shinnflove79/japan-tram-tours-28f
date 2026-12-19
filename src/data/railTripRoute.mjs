@@ -33,6 +33,17 @@ export const enodenTripRoute = {
   },
 }
 
-export const railTripRoutes = [hakoneTripRoute, enodenTripRoute]
+export const saganoTripRoute = {
+  path: '/insights/sagano-romantic-train-one-day',
+  railId: 'sagano-romantic-train',
+  insightsLabel: hakoneTripRoute.insightsLabel,
+  copy: {
+    en: { title: 'Sagano Romantic Train and Arashiyama day trip', excerpt: 'Ride from Saga to Kameoka, then return by JR for the Bamboo Grove and Togetsukyo Bridge, or book a Hozugawa River boat ride back.', cta: 'Plan a Sagano Romantic Train day trip' },
+    ja: { title: '嵯峨野トロッコ列車と嵐山の日帰り旅', excerpt: '嵯峨から亀岡へ。JRで戻って竹林の小径や渡月橋を散策するか、保津川下りを予約して嵐山へ戻ります。', cta: '嵯峨野トロッコ列車の日帰り旅を計画する' },
+    'zh-TW': { title: '嵯峨野遊覽小火車與嵐山一日遊', excerpt: '從嵯峨搭小火車到龜岡，返回嵐山後走訪竹林小徑及渡月橋，也可預約保津川遊船返程。', cta: '規劃嵯峨野小火車一日遊' },
+  },
+}
+
+export const railTripRoutes = [hakoneTripRoute, enodenTripRoute, saganoTripRoute]
 export const getRailTripRoute = (path) => railTripRoutes.find((route) => route.path === path)
 export default hakoneTripRoute
