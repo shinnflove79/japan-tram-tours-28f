@@ -86,25 +86,6 @@
             {{ hasFilters ? $t('home.filters.results', { count: filteredTrams.length + filteredGuides.length }) : $t('home.filters.browseAll') }}
           </summary>
           <div class="mt-6">
-    <section v-if="!hasFilters" id="featured-routes" class="my-8">
-      <div class="max-w-7xl mx-auto">
-        <div class="text-center mb-5 sm:mb-8">
-          <h2 class="font-heading text-4xl sm:text-5xl font-bold text-primary mb-4">{{ $t('home.featuredTitle') }}</h2>
-          <p class="font-body text-lg text-gray-600 max-w-2xl mx-auto">
-            {{ $t('home.featuredDescription') }}
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <TramCard
-            v-for="tram in featuredTrams"
-            :key="tram.id"
-            :tram="tram"
-            lazy-image
-          />
-        </div>
-      </div>
-    </section>
 
 
             <div class="flex flex-wrap justify-center gap-2 mb-3" role="group" :aria-label="$t('home.byLocationTitle')">
@@ -186,6 +167,26 @@
           </details>
         </div>
         </details>
+      </div>
+    </section>
+
+    <section v-if="!hasFilters" id="featured-routes" class="my-8 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-5 sm:mb-8">
+          <h2 class="font-heading text-4xl sm:text-5xl font-bold text-primary mb-4">{{ $t('home.featuredTitle') }}</h2>
+          <p class="font-body text-lg text-gray-600 max-w-2xl mx-auto">
+            {{ $t('home.featuredDescription') }}
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <TramCard
+            v-for="tram in featuredTrams"
+            :key="tram.id"
+            :tram="tram"
+            lazy-image
+          />
+        </div>
       </div>
     </section>
 
