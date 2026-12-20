@@ -11,6 +11,8 @@ export function buildLocalizedPath(path: string, locale: SupportedLocale): strin
 export function isIndexablePath(path: string): boolean
 
 export interface PageMetadata {
+  twitterTitle?: string
+  twitterDescription?: string
   title: string
   description: string
   image: string

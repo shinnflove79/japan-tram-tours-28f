@@ -1,14 +1,25 @@
 {
+  "brand": {
+    "slogan": "鉄道で、日本をもっと深く知る。",
+    "homeSubtitle": "個性豊かな鉄道を探し、モデルコースと鉄道旅ガイドで次の旅を計画しましょう。"
+  },
+  "railwayDirectory": {
+    "description": "日本各地の特色ある鉄道と交通ガイドを、地域・列車の種類・予約条件から探せます。",
+    "viewAll": "すべての鉄道路線を見る"
+  },
   "nav": {
+    "railways": "特色鉄道",
     "home": "ホーム",
     "gallery": "ギャラリー",
     "about": "サイトについて",
     "guides": "鉄道旅ガイド",
     "itineraries": "モデルコース",
     "menu": "メニュー",
+    "closeMenu": "メニューを閉じる",
     "language": "言語を選択"
   },
   "travelIA": {
+    "featuredGuides": "おすすめの鉄道旅ガイド",
     "heroRailways": "鉄道を探す",
     "heroItineraries": "モデルコースを見る",
     "railItinerary": "モデルコースを見る",
@@ -27,11 +38,8 @@
     "tripIntro": "立ち寄り先、所要時間、費用、予約の目安をもとに、出発から帰りまでの鉄道旅を計画できます。",
     "article": "記事を読む",
     "readGuides": "鉄道旅ガイドを読む",
-    "explore": "日本の鉄道を探す",
-    "exploreText": "豪華列車や観光列車から地域の路面電車まで、日本各地ならではの鉄道旅を探せます。",
-    "exploreLink": "特色ある鉄道を探す",
-    "guidesText": "列車の特色、乗り方、きっぷの選び方や予約方法を知り、日本の鉄道旅に備えましょう。",
-    "tripsText": "沿線の見どころや交通手段、所要時間、費用から、自分に合う鉄道旅を見つけましょう。"
+    "featuredGuideIntro": "観光列車を比較し、路面電車の乗り方や運賃の支払い方、予約の確認先を旅の前に押さえましょう。",
+    "featuredItineraryIntro": "沿線の見どころや乗り継ぎ、所要時間、費用、予約の目安を参考に、鉄道で巡る一日を計画しましょう。"
   },
   "transportGuides": {
     "category": "交通ガイド",
@@ -42,7 +50,7 @@
     "heroSubtitle": "日本で最も象徴的な電車路線の魅力と優雅さを体験してください。山岳鉄道から歴史的な路面電車まで、各旅は物語を語っています。",
     "heroButton": "今すぐ探索",
     "featuredTitle": "編集部が選んだ鉄道の旅",
-    "featuredDescription": "車窓の風景や沿線へのアクセス、個性ある車両を楽しめる7つの路線を選びました。",
+    "featuredDescription": "豪華列車や観光列車、地域の路面電車から、沿線の景色や乗り継ぎ、車窓の楽しさで選んだ七つの鉄道を紹介します。",
     "galleryTitle": "ギャラリーハイライト",
     "galleryDescription": "日本の象徴的な電車路線から撮られた美しい瞬間",
     "galleryButton": "フルギャラリーを表示",
@@ -90,8 +98,10 @@
     "tabLocationHint": "関東・関西・九州など、エリア別に路線を探せます。",
     "tabAllHint": "条件に合う列車と交通ガイドをまとめて表示します。",
     "seo": {
+      "metadataTitle": "日本の鉄道旅｜路線・モデルコース・鉄道旅ガイド",
+      "metadataDescription": "日本各地の観光列車、路面電車、ローカル線を探せます。モデルコースで立ち寄り先を選び、鉄道旅ガイドで出発前の準備を。",
       "introTitle": "日本の観光電車・観光列車ルートガイド",
-      "introBody": "Japan Lux Train では、日本各地の観光列車、路面電車、ローカル線を紹介しています。地域や列車の種類から、旅に合う路線を探せます。",
+      "introBody": "観光列車、路面電車、ローカル線を入り口に、日本各地を巡る旅へ。気になる路線を選んだら、モデルコースで立ち寄り先を探し、鉄道旅ガイドで旅の準備を進めましょう。",
       "quickLinksTitle": "目的から先に探す",
       "quickLinksDesc": "地域・車両タイプ・旅行知識のどこからでも、目的に合わせてすぐに探せます。",
       "openSection": "セクションを見る",
@@ -178,7 +188,7 @@
   },
   "footer": {
     "brand": "Japan Lux Train",
-    "brandDesc": "日本の象徴的な電車路線の魅力と歴史を発見してください",
+    "brandDesc": "日本の鉄道、モデルコース、旅の準備に役立つ情報を届ける独立系ガイドです。",
     "quickLinks": "クイックリンク",
     "followUs": "お問い合わせ",
     "copyright": "© {year} Japan Lux Train. All rights reserved."

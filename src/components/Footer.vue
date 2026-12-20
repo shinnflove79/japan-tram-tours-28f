@@ -7,6 +7,7 @@
             <img src="/images/jlt-logo-mark.svg" alt="Japan Lux Train logo" class="h-6 w-6 rounded-md" />
             <h3 class="font-heading text-lg font-bold text-white">{{ brandText }}</h3>
           </div>
+          <p class="mb-1 font-body text-sm font-semibold text-white">{{ t('brand.slogan') }}</p>
           <p class="font-body text-sm text-gray-400">{{ brandDescText }}</p>
         </div>
 
@@ -14,7 +15,7 @@
           <h4 class="mb-4 font-heading font-bold text-white">{{ quickLinksText }}</h4>
           <nav :aria-label="quickLinksText">
             <ul class="space-y-2 font-body text-sm md:flex md:flex-wrap md:items-center md:gap-4 md:space-y-0">
-              <li v-for="link in quickLinks" :key="link.path">
+              <li v-for="link in siteNavigation" :key="link.path">
                 <router-link :to="buildLocalizedRoute(link.path, locale)"
                   class="rounded-sm text-gray-400 transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-secondary">
                   {{ t(link.label) }}
@@ -68,6 +69,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { siteNavigation } from '@/data/coreNavigation'
 import { imageCreditsCopy } from '@/data/railPhotos'
 import { privacyCopy } from '@/data/privacy'
 import { siteContactEmail, siteContactHref } from '@/data/siteContact'
@@ -95,12 +97,6 @@ const brandText = computed(() => asText(t('footer.brand'), 'Japan Lux Train'))
 const brandDescText = computed(() => asText(t('footer.brandDesc')))
 const quickLinksText = computed(() => asText(t('footer.quickLinks'), 'Quick Links'))
 const contactTitleText = computed(() => asText(t('footer.followUs'), 'Contact Us'))
-const quickLinks = [
-  { path: '/', label: 'nav.home' },
-  { path: '/insights', label: 'nav.guides' },
-  { path: '/travel-guides', label: 'nav.itineraries' },
-  { path: '/about', label: 'nav.about' },
-]
 const disclaimerText = computed(() => {
   if (locale.value === 'ja') return '著作権・免責事項'
   if (locale.value === 'zh-TW') return '版權與免責聲明'

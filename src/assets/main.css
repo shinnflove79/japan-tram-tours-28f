@@ -45,6 +45,62 @@
     @apply bg-white rounded-3xl shadow-md hover:shadow-lg transition-shadow;
   }
 
+  .content-card-grid {
+    @apply grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3;
+  }
+
+  .content-card {
+    @apply flex min-w-0 flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition-shadow hover:shadow-md focus-within:shadow-md motion-reduce:transition-none;
+  }
+
+  .content-card-media {
+    @apply aspect-video overflow-hidden bg-[#203545];
+  }
+
+  .content-card-image {
+    @apply h-full w-full object-contain;
+  }
+
+  .content-card-body {
+    @apply space-y-2 px-4 pt-4 sm:px-5;
+  }
+
+  .content-card-title {
+    @apply break-words font-heading text-xl font-bold leading-snug text-primary;
+  }
+
+  .content-card-summary {
+    @apply break-words font-body text-sm leading-relaxed text-gray-700;
+  }
+
+  .content-card-credit {
+    @apply space-y-1 border-t border-gray-200 bg-slate-50 px-4 py-3 leading-snug text-slate-700 sm:px-5;
+  }
+
+  .content-card-action {
+    @apply inline-flex items-center gap-1 rounded-md border border-[#9c703e] bg-accent/10 px-3 py-2 text-sm font-bold leading-snug text-primary hover:bg-accent/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
+  }
+
+  .featured-section {
+    @apply scroll-mt-4 px-4 py-8 sm:px-6 sm:py-12 lg:px-8;
+  }
+
+  .featured-section-heading {
+    @apply mb-5 space-y-2;
+  }
+
+  .featured-section-title {
+    @apply font-heading text-2xl font-bold text-primary sm:text-3xl;
+  }
+
+  .featured-section-summary {
+    @apply max-w-2xl font-body leading-relaxed text-gray-700;
+  }
+
+  .featured-section-link {
+    @apply inline-flex items-center gap-1 rounded-sm py-2 font-semibold text-primary underline decoration-accent underline-offset-4 hover:decoration-current focus-visible:outline focus-visible:outline-2;
+  }
+
   .section-heading {
     @apply font-heading text-4xl sm:text-5xl font-bold text-primary;
   }

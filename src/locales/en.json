@@ -1,14 +1,25 @@
 {
+  "brand": {
+    "slogan": "Discover Japan by Rail.",
+    "homeSubtitle": "Find distinctive railways, follow practical itineraries and prepare for your journey with rail guides."
+  },
+  "railwayDirectory": {
+    "description": "Explore Japan’s distinctive railways and transport guides. Find routes by region, train category, or reservation requirements.",
+    "viewAll": "Explore all railways"
+  },
   "nav": {
+    "railways": "Railways",
     "home": "Home",
     "gallery": "Gallery",
     "about": "About",
     "guides": "Rail Guides",
     "itineraries": "Rail Itineraries",
     "menu": "Menu",
+    "closeMenu": "Close menu",
     "language": "Select language"
   },
   "travelIA": {
+    "featuredGuides": "Featured Rail Guides",
     "heroRailways": "Explore Railways",
     "heroItineraries": "Explore Itineraries",
     "railItinerary": "View Itinerary",
@@ -27,11 +38,8 @@
     "tripIntro": "Plan a rail trip from start to finish with stops, travel times, costs and reservation advice.",
     "article": "Read article",
     "readGuides": "Read rail guides",
-    "explore": "Explore Japan by Rail",
-    "exploreText": "Discover distinctive rail journeys across Japan, from luxury and sightseeing trains to local streetcars.",
-    "exploreLink": "Explore railways",
-    "guidesText": "Get ready to travel by rail in Japan with advice on choosing trains, boarding, tickets and reservations.",
-    "tripsText": "Find a rail itinerary that suits you, with stops, connections, travel times and costs."
+    "featuredGuideIntro": "Compare sightseeing trains, learn how to ride local trams, and find advice on paying fares and checking reservation requirements.",
+    "featuredItineraryIntro": "Plan a day on the rails with sights along the way, transport and transfers, travel times, costs and reservation tips."
   },
   "transportGuides": {
     "category": "Transport Guide",
@@ -42,7 +50,7 @@
     "heroSubtitle": "Experience the charm and elegance of Japan's most iconic tram lines. From mountain railways to historic streetcars, each journey tells a story.",
     "heroButton": "Explore Now",
     "featuredTitle": "Featured Rail Trips",
-    "featuredDescription": "Seven trips selected for their scenery, local connections, or distinctive railway experiences.",
+    "featuredDescription": "Seven picks, from luxury and sightseeing trains to local streetcars, chosen for their scenery, connections or distinctive railway experiences.",
     "galleryTitle": "Gallery Highlights",
     "galleryDescription": "Beautiful moments captured from Japan's iconic tram lines",
     "galleryButton": "View Full Gallery",
@@ -90,8 +98,10 @@
     "infoCard3Title": "Cultural Experience",
     "infoCard3Desc": "Every tram journey is a window into Japanese culture, connecting travelers with local communities and historical landmarks.",
     "seo": {
+      "metadataTitle": "Japan Rail Travel: Trains, Itineraries & Guides",
+      "metadataDescription": "Explore Japan's sightseeing trains, streetcars and local railways. Plan your journey with rail itineraries and practical travel guides.",
       "introTitle": "Japan Scenic Trains and Trams Guide",
-      "introBody": "Use Japan Lux Train to compare sightseeing trains, streetcars, and local railways across Japan. Browse by region or train type to plan your next ride.",
+      "introBody": "Explore Japan through its sightseeing trains, streetcars and local railways. Choose a route, see where to stop and use our guides to prepare for the journey.",
       "quickLinksTitle": "Start With Search Intent",
       "quickLinksDesc": "Pick your preferred intent first: region browsing, route type, or planning knowledge.",
       "openSection": "Open section",
@@ -178,7 +188,7 @@
   },
   "footer": {
     "brand": "Japan Lux Train",
-    "brandDesc": "Discover the charm and history of Japan's iconic sightseeing tram lines",
+    "brandDesc": "An independent guide to Japan’s railways, rail itineraries and travel planning.",
     "quickLinks": "Quick Links",
     "followUs": "Contact Us",
     "copyright": "© {year} Japan Lux Train. All rights reserved."

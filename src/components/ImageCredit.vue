@@ -3,7 +3,7 @@
     <span :class="compact ? 'block' : undefined">
       {{ copy.photoBy }} <ExternalLink class="underline" :href="photo.authorUrl">{{ photo.author }}</ExternalLink>
       · <ExternalLink class="underline" rel="license" :href="photo.licenseUrl">{{ photo.licenseName }}</ExternalLink>
-      · <ExternalLink class="underline" :href="photo.source">{{ 'showTitleInCredit' in photo && photo.showTitleInCredit ? photo.title : compact ? sourceLabel : copy.source }}</ExternalLink>.
+      · <ExternalLink class="underline" :href="photo.source">{{ showSourceTitle || ('showTitleInCredit' in photo && photo.showTitleInCredit) ? photo.title : compact ? sourceLabel : copy.source }}</ExternalLink>.
     </span>
     {{ 'uncropped' in photo && photo.uncropped ? copy.uncropped : copy.changes }}
     <span v-if="'framed' in photo && photo.framed">{{ copy.frame }}</span>
@@ -18,7 +18,7 @@ import { useI18n } from 'vue-i18n'
 import { imageCreditsCopy, type RailPhoto } from '@/data/railPhotos'
 import { asSupportedLocale } from '@/utils/localeRouting'
 
-defineProps<{ photo: RailPhoto; compact?: boolean }>()
+defineProps<{ photo: RailPhoto; compact?: boolean; showSourceTitle?: boolean }>()
 
 const { locale } = useI18n()
 const compactSource = { en: 'Original', ja: '原典', 'zh-TW': '原作' }

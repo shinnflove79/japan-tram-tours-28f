@@ -28,6 +28,33 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://japanluxtrain.com/railways</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/railways" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/railways" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/railways" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/railways" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/railways</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/railways" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/railways" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/railways" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/railways" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/railways</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/railways" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/railways" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/railways" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/railways" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://japanluxtrain.com/about</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/about" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/about" />

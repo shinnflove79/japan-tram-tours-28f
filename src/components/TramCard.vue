@@ -1,31 +1,31 @@
 ﻿<template>
-  <article class="group flex h-full min-w-0 flex-col overflow-hidden rounded-3xl bg-white shadow-md transition-shadow duration-300 hover:shadow-xl">
+  <article class="group content-card h-full">
     <router-link
       :to="buildLocalizedRoute(`/tram/${tram.id}`, locale)"
       class="block flex-1 focus-visible:outline focus-visible:-outline-offset-2 focus-visible:outline-primary"
       @click="trackTramDetailClick"
     >
-      <div class="aspect-video overflow-hidden bg-[#203545]">
+      <div class="content-card-media">
         <img
           :src="photo?.variants.card.src ?? illustration?.src ?? tram.imageUrl"
           :alt="photo?.alt ?? imageNotice ?? tram.name"
           :width="photo?.variants.card.width"
           :height="photo?.variants.card.height"
           :loading="lazyImage ? 'lazy' : undefined"
-          class="h-full w-full object-contain"
+          class="content-card-image"
           @error="handleImageError"
         />
       </div>
 
-      <div class="space-y-2 px-4 pb-4 pt-4 sm:px-5">
-        <component :is="railway ? 'h3' : 'h4'" class="break-words font-heading text-xl font-bold leading-snug text-primary group-hover:text-accent">
+      <div class="content-card-body pb-4">
+        <component :is="railway ? 'h3' : 'h4'" class="content-card-title group-hover:text-[#825321]">
           {{ tram.name }}
         </component>
         <p v-if="itinerary" class="w-fit rounded-md bg-accent/15 px-2 py-1 text-sm font-semibold text-primary">{{ t('travelIA.badge') }}</p>
         <p v-if="railway" class="break-words font-body text-sm font-semibold text-accent">{{ railway.nameJa }}</p>
         <p v-if="categoryLabel" class="font-body text-sm text-primary/80">{{ categoryLabel }}</p>
         <p v-if="railway" class="break-words font-body text-sm text-gray-600">{{ t('tramDetails.location') }}: {{ tram.location }}</p>
-        <p class="break-words font-body text-sm leading-relaxed text-gray-700">{{ tram.description }}</p>
+        <p class="content-card-summary">{{ tram.description }}</p>
         <p v-if="imageNotice && !photo" class="w-fit rounded bg-slate-100 px-2 py-1 text-sm leading-snug text-slate-700">
           {{ imageNotice }}
         </p>
@@ -41,11 +41,11 @@
     </router-link>
     <div v-if="itinerary" class="px-4 pb-3 sm:px-5">
       <router-link :to="buildLocalizedRoute(itinerary.path, locale)" :aria-label="t('travelIA.railItinerary') + ' · ' + tram.name"
-        class="inline-flex rounded-md border border-[#9c703e] bg-accent/10 px-3 py-2 text-sm font-bold leading-snug text-primary hover:bg-accent/20 focus-visible:outline focus-visible:outline-2">
+        class="content-card-action">
         {{ t('travelIA.railItinerary') }} <span aria-hidden="true" class="ml-1">→</span>
       </router-link>
     </div>
-    <div v-if="photo" class="space-y-1 border-t border-gray-200 bg-slate-50 px-4 py-3 leading-snug text-slate-700 sm:px-5">
+    <div v-if="photo" class="content-card-credit">
       <p class="break-words text-sm font-semibold">{{ photo.caption }}</p>
       <ImageCredit :photo="photo" compact />
     </div>

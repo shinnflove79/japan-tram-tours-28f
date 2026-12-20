@@ -2,6 +2,8 @@ import { mount, RouterLinkStub } from '@vue/test-utils'
 import { createI18n } from 'vue-i18n'
 import { describe, expect, it } from 'vitest'
 import HomePage from '@/pages/HomePage.vue'
+import RailGuideCard from '@/components/RailGuideCard.vue'
+import RailwayDirectoryPage from '@/pages/RailwayDirectoryPage.vue'
 import { getRailPhoto } from '@/data/railPhotos'
 import en from '@/locales/en.json'
 import ja from '@/locales/ja.json'
@@ -33,21 +35,28 @@ describe('homepage curated railway list', () => {
     })
     try {
       const quickLinks = wrapper.get('[data-hero-quick-links]').findAll('a')
-      expect(quickLinks.map(link => link.attributes('href'))).toEqual(['#route-explorer', '#featured-itineraries'])
-      for (const href of ['#route-explorer', '#featured-itineraries']) {
+      expect(quickLinks.map(link => link.attributes('href'))).toEqual(['#featured-routes', '#featured-itineraries', '#featured-guides'])
+      for (const href of ['#featured-routes', '#featured-itineraries', '#featured-guides']) {
         const target = wrapper.get(href)
         expect(target.attributes('tabindex')).toBe('-1')
       }
       const featured = wrapper.get('#featured-itineraries')
       expect([...wrapper.element.children].filter(el => el.tagName === 'SECTION').map(el => el.id))
-        .toEqual(['', 'featured-itineraries', 'route-explorer', 'featured-routes', 'home-core-links'])
+        .toEqual(['', 'featured-routes', 'featured-itineraries', 'featured-guides', 'faq'])
       expect(featured.findAll('[data-itinerary-card]').map(card => routePath(card.getComponent(RouterLinkStub).props('to'))))
         .toEqual(['hakone-tozan-one-day', 'enoden-one-day', 'sagano-romantic-train-one-day'].map(slug => prefix + '/insights/' + slug))
-      const core = wrapper.get('#home-core-links')
-      expect(core.get('a[href]').attributes('href')).toBe('#route-explorer')
-      expect(core.findAllComponents(RouterLinkStub).map((link: { props: (key: 'to') => string | { path?: string } }) => routePath(link.props('to'))))
-        .toEqual([prefix + '/insights', prefix + '/travel-guides'])
-      expect(wrapper.get('#rail-directory').attributes('open')).toBeUndefined()
+      const guides = wrapper.get('#featured-guides')
+      expect(guides.findAll('article').map(card => routePath(card.getComponent(RouterLinkStub).props('to'))))
+        .toEqual(['plan-a-scenic-tram-day', 'tram-etiquette-in-japan', 'best-sightseeing-trains-in-japan'].map(slug => prefix + '/insights/' + slug))
+      expect(guides.findAll('img')).toHaveLength(1)
+      expect(guides.get('img').attributes('src')).toBe(getRailPhoto('sagano-romantic-train', locale)?.variants.card.src)
+      const faq = wrapper.get('#faq')
+      expect(faq.findAll('details details')).toHaveLength(5)
+      expect(wrapper.find('#featured-routes #faq').exists()).toBe(false)
+      expect(wrapper.get('a[href="#main-content"]').classes()).not.toContain('fixed')
+      expect(wrapper.find('#featured-routes #home-core-links').exists()).toBe(true)
+      expect(wrapper.get('#route-explorer').getComponent(RouterLinkStub).props('to')).toEqual({ path: prefix + '/railways' })
+      expect(wrapper.find('input[type="search"]').exists()).toBe(false)
       expect(wrapper.find('#rail-directory #featured-routes').exists()).toBe(false)
       const cards = wrapper.get('#featured-routes').findAll('article')
       expect(cards.map(card => card.findAllComponents(RouterLinkStub).length)).toEqual([1, 1, 1, 2, 2, 1, 2])
@@ -75,15 +84,19 @@ it.each([
   ['ja', '/ja', 'いの町', '土佐市', '富士回遊'],
   ['zh-TW', '/zh-tw', '南國市', '土佐市', '甲斐路號'],
 ] as const)('searches verified places and service aliases in %s', async (locale, prefix, place, obsolete, name) => {
-  const wrapper = mount(HomePage, {
+  const wrapper = mount(RailwayDirectoryPage, {
     global: {
       plugins: [createI18n({ legacy: false, locale, messages: { en, ja, 'zh-TW': zhTW } })],
       stubs: { RouterLink: RouterLinkStub, HeroSection: true },
     },
   })
   const input = wrapper.get('#route-explorer input[type="search"]')
-  const routes = () => wrapper.get('#route-explorer').findAllComponents(RouterLinkStub).map((link: { props: (key: 'to') => string | { path?: string } }) => routePath(link.props('to')))
+  const routes = (): string[] => wrapper.get('#route-explorer').findAllComponents(RouterLinkStub).map((link: { props: (key: 'to') => string | { path?: string } }) => routePath(link.props('to')))
   try {
+    expect(wrapper.find('#featured-routes').exists()).toBe(false)
+    expect(wrapper.get('#rail-directory').attributes('open')).toBeDefined()
+    const allRoutes = routes()
+    expect(new Set(allRoutes.filter(path => path.startsWith(prefix + '/tram/'))).size).toBe(41)
     await input.setValue(place)
     expect(wrapper.get('#rail-directory').attributes('open')).toBeDefined()
     expect(wrapper.find('#featured-routes').exists()).toBe(false)
@@ -94,9 +107,34 @@ it.each([
     expect(routes()).toContain(prefix + '/tram/jr-azusa-kaiji-fuji')
     await wrapper.get('#route-explorer button:not([disabled])').trigger('click')
     expect(wrapper.get('#rail-directory').attributes('open')).toBeDefined()
-    expect(wrapper.get('#featured-routes').findAll('article')).toHaveLength(expected.length)
+    expect(routes()).toEqual(allRoutes)
   } finally {
     await input.setValue('')
+    wrapper.unmount()
+  }
+})
+
+it('renders optional guide covers with responsive variants and the existing license credit', () => {
+  const photo = getRailPhoto('sagano-romantic-train', 'ja')!
+  const wrapper = mount(RailGuideCard, {
+    props: { slug: 'best-sightseeing-trains-in-japan', title: '日本でおすすめの観光列車', summary: '各地の観光列車を比較' },
+    global: {
+      plugins: [createI18n({ legacy: false, locale: 'ja', messages: { ja } })],
+      stubs: { RouterLink: RouterLinkStub },
+    },
+  })
+  try {
+    const image = wrapper.get('img')
+    expect(image.attributes()).toMatchObject({
+      src: photo.variants.card.src,
+      alt: photo.alt,
+      width: String(photo.variants.card.width),
+      height: String(photo.variants.card.height),
+      loading: 'lazy',
+    })
+    expect(image.attributes('srcset')).toContain(photo.variants.medium.src + ' 960w')
+    expect(wrapper.get('[rel~="license"]').attributes('href')).toBe(photo.licenseUrl)
+  } finally {
     wrapper.unmount()
   }
 })

@@ -1,14 +1,25 @@
 {
+  "brand": {
+    "slogan": "以鐵道為起點，深度探索日本。",
+    "homeSubtitle": "探索各地特色鐵道，參考旅遊攻略安排行程，出發前再用旅行指南做好準備。"
+  },
+  "railwayDirectory": {
+    "description": "探索日本各地的特色鐵道與交通指南，依地區、列車類別或預約條件尋找路線。",
+    "viewAll": "查看全部鐵道路線"
+  },
   "nav": {
+    "railways": "特色鐵道",
     "home": "首頁",
     "gallery": "相冊",
     "about": "關於",
     "guides": "旅行指南",
     "itineraries": "旅遊攻略",
     "menu": "選單",
+    "closeMenu": "關閉選單",
     "language": "選擇語言"
   },
   "travelIA": {
+    "featuredGuides": "精選旅行指南",
     "heroRailways": "探索特色鐵道",
     "heroItineraries": "查看旅遊攻略",
     "railItinerary": "查看旅遊攻略",
@@ -27,11 +38,8 @@
     "tripIntro": "依照沿線景點、轉乘、時間、費用及預約提示，規劃從出發到返程的鐵道行程。",
     "article": "閱讀文章",
     "readGuides": "閱讀旅行指南",
-    "explore": "探索日本鐵道",
-    "exploreText": "從豪華列車、觀光列車到地方路面電車，探索日本各地獨具特色的鐵道旅程。",
-    "exploreLink": "探索特色鐵道",
-    "guidesText": "了解列車特色、乘車方式、車票選擇及預約資訊，為日本鐵道旅行做好準備。",
-    "tripsText": "從沿線景點、交通安排到行程時間與費用，找到適合自己的鐵道旅行路線。"
+    "featuredGuideIntro": "比較觀光列車，認識路面電車的乘車方式與車資支付，也可查找出發前應確認的預約資訊。",
+    "featuredItineraryIntro": "從沿線景點、交通與轉乘安排，到所需時間、費用和預約提醒，規劃一趟鐵道一日遊。"
   },
   "transportGuides": {
     "category": "交通指南",
@@ -42,7 +50,7 @@
     "heroSubtitle": "體驗日本最具標誌性的電車線路的魅力和優雅。從山區鐵路到歷史悠久的街頭電車，每次旅程都訴說著一個故事。",
     "heroButton": "立即探索",
     "featuredTitle": "編輯精選鐵道之旅",
-    "featuredDescription": "從沿線風景、旅遊接駁與搭乘特色出發，挑選了七個值得探索的路線。",
+    "featuredDescription": "從豪華列車、觀光列車到地方路面電車，依沿途風景、轉乘便利性及乘車特色選出七條路線。",
     "galleryTitle": "相冊亮點",
     "galleryDescription": "從日本標誌性電車線路拍攝的美麗時刻",
     "galleryButton": "查看完整相冊",
@@ -90,8 +98,10 @@
     "tabLocationHint": "依關東、關西、九州等地區分類瀏覽路線。",
     "tabAllHint": "一併查看符合條件的列車與交通指南。",
     "seo": {
+      "metadataTitle": "日本鐵道旅行｜特色鐵道・旅遊攻略・旅行指南",
+      "metadataDescription": "探索日本各地的觀光列車、路面電車與地方鐵路，參考旅遊攻略規劃停留與交通，再用旅行指南做好行前準備。",
       "introTitle": "日本觀光電車與列車路線指南",
-      "introBody": "在 Japan Lux Train 比較日本各地的觀光列車、路面電車與地方鐵路，依地區或列車類型規劃行程。",
+      "introBody": "從觀光列車、路面電車到地方鐵路，搭著鐵道探索日本各地。找到想搭的路線後，可參考旅遊攻略規劃沿途停留，再用旅行指南做好出發前的準備。",
       "quickLinksTitle": "先從搜尋意圖開始",
       "quickLinksDesc": "可先依地區、列車類型或旅行知識切入，更快找到適合你的路線。",
       "openSection": "查看區塊",
@@ -178,7 +188,7 @@
   },
   "footer": {
     "brand": "Japan Lux Train",
-    "brandDesc": "發現日本標誌性電車線路的魅力和歷史",
+    "brandDesc": "獨立整理日本特色鐵道、旅遊攻略與行前準備資訊。",
     "quickLinks": "快速鏈接",
     "followUs": "聯絡我們",
     "copyright": "© {year} Japan Lux Train. All rights reserved."

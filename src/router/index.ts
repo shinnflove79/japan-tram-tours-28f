@@ -37,6 +37,11 @@ const routeDefinitions: RouteDefinition[] = [
     component: HomePage,
   },
   {
+    path: '/railways',
+    name: 'RailwayDirectory',
+    component: () => import('@/pages/RailwayDirectoryPage.vue'),
+  },
+  {
     path: '/tram/:id',
     name: 'TramDetails',
     component: () => import('@/pages/TramDetailsPage.vue'),
@@ -144,7 +149,7 @@ const router = createRouter({
     }
 
     if (stripLocalePrefix(to.path).basePath === '/' &&
-        (to.hash === '#route-explorer' || to.hash === '#featured-itineraries')) {
+        ['#route-explorer', '#rail-directory', '#featured-routes', '#featured-itineraries', '#featured-guides', '#home-core-links', '#faq'].includes(to.hash)) {
       return { el: to.hash, top: 16, behavior: 'auto' }
     }
 

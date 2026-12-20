@@ -43,7 +43,9 @@ it('uses the current localized head for initial, SPA and browser-history page vi
   try {
     await router.push('/zh-tw?utm_source=example&other=discard#start')
     const homeTitle = document.title
-    expect(homeTitle).toContain('探索日本')
+    expect(homeTitle).toBe('日本鐵道旅行｜特色鐵道・旅遊攻略・旅行指南 | Japan Lux Train')
+    expect(document.head.querySelector('meta[property="og:title"]')?.getAttribute('content')).toBe(homeTitle)
+    expect(document.head.querySelector('meta[name="twitter:title"]')?.getAttribute('content')).toContain('探索日本')
     setAnalyticsChoice('granted')
     expect(document.querySelector('script[src*="googletagmanager"]')).toBeNull()
     await router.replace('/zh-tw')
@@ -134,6 +136,23 @@ it('uses the current localized head for initial, SPA and browser-history page vi
     cleanup?.()
     await new Promise((resolve) => setTimeout(resolve, 0))
     vi.unstubAllEnvs()
+    vi.unstubAllGlobals()
+  }
+})
+
+it('resolves the three railway directories to canonical, indexable alternate pages', async () => {
+  const site = 'https://japanluxtrain.com'
+  jsdom.reconfigure({ url: site })
+  vi.stubGlobal('scrollTo', vi.fn())
+  try {
+    for (const prefix of ['', '/ja', '/zh-tw']) {
+      await router.push(prefix + '/railways')
+      expect(router.currentRoute.value.meta.pageName).toBe('RailwayDirectory')
+      expect(canonical()).toBe(site + prefix + '/railways')
+      expect(document.head.querySelector('meta[name="robots"]')?.getAttribute('content')).toBe('index, follow')
+      expect(alternates()).toEqual({ en: site + '/railways', ja: site + '/ja/railways', 'zh-Hant': site + '/zh-tw/railways', 'x-default': site + '/railways' })
+    }
+  } finally {
     vi.unstubAllGlobals()
   }
 })

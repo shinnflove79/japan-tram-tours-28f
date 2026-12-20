@@ -61,8 +61,8 @@ export function updateDocumentHead(page: PageMetadata | null, locale: SupportedL
   setMeta('property', 'og:url', page.canonical)
   setMeta('property', 'og:image', page.image)
   setMeta('name', 'twitter:card', 'summary_large_image')
-  setMeta('name', 'twitter:title', page.title)
-  setMeta('name', 'twitter:description', page.description)
+  setMeta('name', 'twitter:title', page.twitterTitle ?? page.title)
+  setMeta('name', 'twitter:description', page.twitterDescription ?? page.description)
   setMeta('name', 'twitter:image', page.image)
   for (const [key, name, value] of shareImageAttributes(page)) {
     if (value === undefined) document.head.querySelector(`meta[${key}="${name}"]`)?.remove()

@@ -414,3 +414,15 @@ export const getInsightBySlug = (slug: string, locale: InsightsLocale) => {
     content: article.content[locale] || article.content.en,
   }
 }
+
+const featuredGuideSlugs = [
+  'plan-a-scenic-tram-day',
+  'tram-etiquette-in-japan',
+  'best-sightseeing-trains-in-japan',
+] as const
+
+export const getFeaturedGuides = (locale: InsightsLocale) =>
+  featuredGuideSlugs.flatMap(slug => {
+    const guide = getInsightBySlug(slug, locale)
+    return guide ? [guide] : []
+  })

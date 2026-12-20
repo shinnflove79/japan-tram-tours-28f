@@ -10,14 +10,13 @@ export const SITE_NAME = 'Japan Lux Train'
 export const SUPPORTED_LOCALES = ['en', 'ja', 'zh-TW']
 
 export const SITE_URL = 'https://japanluxtrain.com'
-export const STATIC_PAGE_PATHS = ['/', '/about', '/gallery', '/insights', '/travel-guides', '/disclaimer', '/privacy', '/image-credits']
+export const STATIC_PAGE_PATHS = ['/', '/railways', '/about', '/gallery', '/insights', '/travel-guides', '/disclaimer', '/privacy', '/image-credits']
 export const HOME_HERO_IMAGE = '/images/hero-home.jpg'
 export const HOME_HERO_MOBILE_IMAGE = '/images/hero-home-1280.webp'
 export const HOME_HERO_MOBILE_MEDIA = '(width < 640px)'
 const DEFAULT_IMAGE = HOME_HERO_IMAGE
 const languageByLocale = { en: 'en', ja: 'ja', 'zh-TW': 'zh-Hant' }
 const segmentByLocale = { en: '', ja: '/ja', 'zh-TW': '/zh-tw' }
-const homeByLocale = { en: enMessages.home, ja: jaMessages.home, 'zh-TW': zhTWMessages.home }
 const messages = { en: enMessages, ja: jaMessages, 'zh-TW': zhTWMessages }
 const conanByLocale = {
   en: enMessages.trams.detectiveConanTrain,
@@ -135,9 +134,17 @@ export const shareImageAttributes = (page) => [
 export const getPageMetadata = (path, locale, content) => {
   const railTripRoute = getRailTripRoute(path)
   let copy
-  if (path === '/') {
-    const home = homeByLocale[locale]
-    copy = { title: `${home.heroTitle} | ${SITE_NAME}`, description: home.heroSubtitle }
+  if (path === '/railways') {
+    const { nav, railwayDirectory } = messages[locale]
+    copy = { title: nav.railways + ' | ' + SITE_NAME, description: railwayDirectory.description }
+  } else if (path === '/') {
+    const home = messages[locale].home
+    copy = {
+      title: `${home.seo.metadataTitle} | ${SITE_NAME}`,
+      description: home.seo.metadataDescription,
+      twitterTitle: `${home.heroTitle} | ${SITE_NAME}`,
+      twitterDescription: home.heroSubtitle,
+    }
   } else if (path === '/insights' || path === '/travel-guides') {
     const { nav, travelIA } = messages[locale]
     const guides = path === '/insights'
@@ -201,6 +208,8 @@ export const getPageMetadata = (path, locale, content) => {
   return {
     title: copy.title,
     description: copy.description,
+    twitterTitle: copy.twitterTitle,
+    twitterDescription: copy.twitterDescription,
     image: absoluteUrl(shareImage?.path || copy.image || DEFAULT_IMAGE),
     shareImage,
     language,
