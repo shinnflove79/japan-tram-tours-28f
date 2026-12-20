@@ -1,5 +1,5 @@
 <template>
-  <article class="content-card" data-guide-card>
+  <article class="content-card" :class="{ 'self-start': featured && !photo }" data-guide-card>
     <div v-if="photo" class="content-card-media">
       <img :src="photo.variants.card.src" :alt="photo.alt"
         :srcset="[`${photo.variants.card.src} ${photo.variants.card.width}w`, `${photo.variants.medium.src} ${photo.variants.medium.width}w`, `${photo.variants.detail.src} ${photo.variants.detail.width}w`].join(', ')"
@@ -31,7 +31,7 @@ import ImageCredit from '@/components/ImageCredit.vue'
 import { getGuideCover } from '@/data/guideCovers'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 
-const props = defineProps<{ slug: string; title: string; summary: string; heading?: 'h2' | 'h3' }>()
+const props = defineProps<{ slug: string; title: string; summary: string; heading?: 'h2' | 'h3'; featured?: boolean }>()
 const { locale, t } = useI18n()
-const photo = computed(() => getGuideCover(props.slug, locale.value))
+const photo = computed(() => getGuideCover(props.slug, locale.value, props.featured))
 </script>

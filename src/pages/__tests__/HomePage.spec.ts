@@ -48,8 +48,17 @@ describe('homepage curated railway list', () => {
       const guides = wrapper.get('#featured-guides')
       expect(guides.findAll('article').map(card => routePath(card.getComponent(RouterLinkStub).props('to'))))
         .toEqual(['plan-a-scenic-tram-day', 'tram-etiquette-in-japan', 'best-sightseeing-trains-in-japan'].map(slug => prefix + '/insights/' + slug))
-      expect(guides.findAll('img')).toHaveLength(1)
-      expect(guides.get('img').attributes('src')).toBe(getRailPhoto('sagano-romantic-train', locale)?.variants.card.src)
+      const [tramDay, etiquette, sightseeing] = guides.findAll('article')
+      for (const [card, railId] of [[tramDay, 'toyohashi-tram'], [sightseeing, 'sagano-romantic-train']] as const) {
+        const photo = getRailPhoto(railId, locale)!
+        expect(card.get('img').attributes()).toMatchObject({
+          src: photo.variants.card.src, alt: photo.alt, loading: 'lazy',
+        })
+        expect(card.get('[rel~="license"]').attributes('href')).toBe(photo.licenseUrl)
+        expect(card.text()).toContain(photo.caption)
+      }
+      expect(etiquette.find('img').exists()).toBe(false)
+      expect(etiquette.classes()).toContain('self-start')
       const faq = wrapper.get('#faq')
       expect(faq.findAll('details details')).toHaveLength(5)
       expect(wrapper.find('#featured-routes #faq').exists()).toBe(false)

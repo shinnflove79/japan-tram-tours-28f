@@ -70,7 +70,7 @@
         </header>
         <div class="content-card-grid">
           <RailGuideCard v-for="guide in featuredGuides" :key="guide.slug" :slug="guide.slug"
-            :title="guide.content.title" :summary="guide.content.excerpt" />
+            :title="guide.content.title" :summary="guide.content.excerpt" featured />
         </div>
         <router-link :to="buildLocalizedRoute('/insights', locale)" class="featured-section-link mt-5">
           {{ t('travelIA.readGuides') }} <span aria-hidden="true">→</span>
