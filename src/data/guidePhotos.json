@@ -44,5 +44,97 @@
         "height": 720
       }
     }
+  },
+  {
+    "id": "mizukaze-2017-test-run",
+    "entryId": "best-luxury-trains-in-japan",
+    "title": "Twilight Express Mizukaze 20170604.jpg",
+    "author": "khws4v1",
+    "authorUrl": "https://www.flickr.com/people/134752888@N05/",
+    "source": "https://commons.wikimedia.org/wiki/File:Twilight_Express_Mizukaze_20170604.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1305656214",
+    "creditSourceName": "Wikimedia Commons",
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "captured": "2017-06-04",
+    "uncropped": false,
+    "showTitleInCredit": true,
+    "copy": {
+      "en": {
+        "alt": "Dark green TWILIGHT EXPRESS Mizukaze on a curving railway during a test run",
+        "caption": "TWILIGHT EXPRESS Mizukaze during a 2017 test run before entering passenger service"
+      },
+      "ja": {
+        "alt": "試運転でカーブを走る深緑色のTWILIGHT EXPRESS 瑞風",
+        "caption": "営業運転開始前の試運転中のTWILIGHT EXPRESS 瑞風（2017年）"
+      },
+      "zh-TW": {
+        "alt": "深綠色暮光特快瑞風號在試運轉時駛過彎道",
+        "caption": "正式載客前試運轉中的暮光特快瑞風號（2017 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/mizukaze-2017-test-run-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/mizukaze-2017-test-run-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/mizukaze-2017-test-run-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "kyoto-preserved-tram-2001",
+    "entryId": "history-of-japan-streetcars",
+    "title": "A preserved tram (streetcar) outside the Kyoto Railway Museum (48743497736).jpg",
+    "author": "shankar s.",
+    "authorUrl": "https://www.flickr.com/people/77742560@N06/",
+    "source": "https://commons.wikimedia.org/wiki/File:A_preserved_tram_(streetcar)_outside_the_Kyoto_Railway_Museum_(48743497736).jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1266455408",
+    "creditSourceName": "Wikimedia Commons",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "captured": "2019-04-16",
+    "uncropped": false,
+    "showTitleInCredit": true,
+    "copy": {
+      "en": {
+        "alt": "Preserved green and cream Kyoto city tram No. 2001 in Umekoji Park",
+        "caption": "Preserved Kyoto city tram No. 2001 in Umekoji Park, photographed in 2019"
+      },
+      "ja": {
+        "alt": "梅小路公園に保存されている緑とクリーム色の京都市電2001号",
+        "caption": "梅小路公園の保存車両、京都市電2001号（2019年撮影）"
+      },
+      "zh-TW": {
+        "alt": "梅小路公園保存的綠色與米白色京都市電 2001 號",
+        "caption": "梅小路公園保存的京都市電 2001 號（2019 年攝）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/kyoto-preserved-tram-2001-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/kyoto-preserved-tram-2001-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/kyoto-preserved-tram-2001-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
   }
 ]

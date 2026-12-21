@@ -7,6 +7,7 @@ export type GuidePhoto = (typeof guidePhotos)[number] & { alt: string; caption: 
 
 const coverRailIds: Partial<Record<string, string>> = {
   'best-sightseeing-trains-in-japan': 'sagano-romantic-train',
+  'best-tram-rides-in-japan': 'sapporo-streetcar',
   'plan-a-scenic-tram-day': 'toyohashi-tram',
 }
 
