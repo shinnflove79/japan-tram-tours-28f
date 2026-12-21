@@ -3,6 +3,7 @@
     <HeroSection
       :title="slogan"
       :subtitle="t('brand.homeSubtitle')"
+      :balance-subtitle="language !== 'en'"
       :image-url="homeHero.desktop.src"
       :mobile-background="homeHero.mobile"
       :background-size="homeHero.desktop"
