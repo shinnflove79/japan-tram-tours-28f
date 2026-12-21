@@ -3,8 +3,10 @@
     <HeroSection
       :title="t('brand.slogan')"
       :subtitle="t('brand.homeSubtitle')"
-      :image-url="HOME_HERO_IMAGE"
-      :mobile-background="{ src: HOME_HERO_MOBILE_IMAGE, media: HOME_HERO_MOBILE_MEDIA }"
+      :image-url="homeHero.desktop.src"
+      :mobile-background="homeHero.mobile"
+      :background-size="homeHero.desktop"
+      :background-overlay="homeHero.overlay"
     >
       <template #actions>
         <div class="flex max-w-full flex-wrap justify-center gap-2" data-hero-quick-links>
@@ -20,6 +22,9 @@
         </div>
       </template>
     </HeroSection>
+    <div class="container mx-auto px-4 py-2 text-center text-gray-700">
+      <ImageCredit :photo="homeHero" />
+    </div>
 
     <section class="border-y border-gray-200 bg-white px-4 py-5 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-7xl">
@@ -119,7 +124,8 @@ import RailGuideCard from '@/components/RailGuideCard.vue'
 import { coreSections } from '@/data/coreNavigation'
 import { getFeaturedGuides, type InsightsLocale } from '@/data/insights'
 import { featuredRailTrips } from '@/data/railTripRoute.mjs'
-import { HOME_HERO_IMAGE, HOME_HERO_MOBILE_IMAGE, HOME_HERO_MOBILE_MEDIA } from '@/seo/pageMetadata.mjs'
+import ImageCredit from '@/components/ImageCredit.vue'
+import homeHero from '@/data/homeHero.json'
 import { getTramWithTranslations } from '@/utils/tramHelper'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 

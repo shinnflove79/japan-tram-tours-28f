@@ -6,9 +6,6 @@ import jaMessages from '../src/locales/ja.json' with { type: 'json' }
 import zhTWMessages from '../src/locales/zh-TW.json' with { type: 'json' }
 import { loadStaticRenderer } from './static-html.mjs'
 import {
-  HOME_HERO_IMAGE,
-  HOME_HERO_MOBILE_IMAGE,
-  HOME_HERO_MOBILE_MEDIA,
   SITE_NAME,
   SUPPORTED_LOCALES,
   STATIC_PAGE_PATHS,
@@ -19,6 +16,8 @@ import {
 } from '../src/seo/pageMetadata.mjs'
 
 const LOCALE_MESSAGES = { en: enMessages, ja: jaMessages, 'zh-TW': zhTWMessages }
+import homeHero from '../src/data/homeHero.json' with { type: 'json' }
+
 const previewBuild = process.env.CF_PAGES === '1' && process.env.CF_PAGES_BRANCH !== 'main'
 const root = process.cwd()
 const distDir = resolve(root, 'dist')
@@ -150,8 +149,8 @@ const writePage = async (path, locale, content) => {
   let html = renderPage(metadata.language, buildHeadMarkup(metadata))
   if (path === '/') {
     const preload = [
-      [HOME_HERO_MOBILE_IMAGE, HOME_HERO_MOBILE_MEDIA],
-      [HOME_HERO_IMAGE, '(width >= 640px)'],
+      [homeHero.mobile.src, homeHero.mobile.media],
+      [homeHero.desktop.src, '(width >= 640px)'],
     ].map(([src, media]) => `<link rel="preload" as="image" href="${escapeHtml(src)}" media="${escapeHtml(media)}" fetchpriority="high" />`)
       .join('\n    ')
     html = html.replace(/<meta name="viewport"[^>]*>/, markup => `${markup}\n    ${preload}`)

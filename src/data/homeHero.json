@@ -1,0 +1,30 @@
+{
+  "id": "tadami-third-bridge-home-hero",
+  "title": "Tadami-Line-Third-Bridge-Summer.jpg",
+  "author": "MaedaAkihiko",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+  "source": "https://commons.wikimedia.org/wiki/File:Tadami-Line-Third-Bridge-Summer.jpg",
+  "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1170025593",
+  "creditSourceName": "Wikimedia Commons",
+  "licenseName": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "captured": "2018-05-26",
+  "showTitleInCredit": true,
+  "copy": {
+    "en": "A Tadami Line KiHa 40 train crossing the third Tadami River bridge, Fukushima (2018)",
+    "ja": "福島県・第三只見川橋梁を渡る只見線のキハ40形（2018年撮影）",
+    "zh-TW": "福島縣第三只見川橋梁上的只見線 KiHa 40 型列車（2018 年攝）"
+  },
+  "desktop": {
+    "src": "/images/tadami-third-bridge-hero-1600.webp",
+    "width": 1600,
+    "height": 668
+  },
+  "mobile": {
+    "src": "/images/tadami-third-bridge-hero-864.webp",
+    "width": 864,
+    "height": 864,
+    "media": "(width < 640px)"
+  },
+  "overlay": "linear-gradient(180deg, rgb(15 15 15 / 22%) 0%, rgb(15 15 15 / 54%) 15%, rgb(15 15 15 / 61%) 25%, rgb(15 15 15 / 64%) 41% 66%, rgb(15 15 15 / 44%) 100%)"
+}

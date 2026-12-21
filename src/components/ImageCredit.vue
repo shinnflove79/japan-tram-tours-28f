@@ -14,12 +14,13 @@
 <script setup lang="ts">
 import ExternalLink from '@/components/ExternalLink.vue'
 import type { GuidePhoto } from '@/data/guideCovers'
+import type homeHero from '@/data/homeHero.json'
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { imageCreditsCopy, type RailPhoto } from '@/data/railPhotos'
 import { asSupportedLocale } from '@/utils/localeRouting'
 
-defineProps<{ photo: RailPhoto | GuidePhoto; compact?: boolean; showSourceTitle?: boolean }>()
+defineProps<{ photo: RailPhoto | GuidePhoto | typeof homeHero; compact?: boolean; showSourceTitle?: boolean }>()
 
 const { locale } = useI18n()
 const compactSource = { en: 'Original', ja: '原典', 'zh-TW': '原作' }
