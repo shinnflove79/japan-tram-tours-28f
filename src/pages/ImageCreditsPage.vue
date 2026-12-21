@@ -5,6 +5,7 @@
     <section :id="homeHero.id" class="mb-8 scroll-mt-24 border-b border-gray-200 pb-6">
       <h2 class="mb-2 font-heading text-2xl font-semibold text-primary">{{ homeHero.copy[language] }}</h2>
       <ImageCredit :photo="homeHero" />
+      <p class="mt-2 text-sm"><ExternalLink class="text-primary underline" :href="homeHero.originalSource">{{ copy.publishedSource }}</ExternalLink></p>
       <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
         <li v-for="variant in heroVariants" :key="variant.src">
           <a class="text-primary underline" :href="variant.src">WebP · {{ variant.width }} × {{ variant.height }}</a>

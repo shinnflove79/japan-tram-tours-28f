@@ -21,6 +21,15 @@
           </a>
         </div>
       </template>
+      <template #location>
+        <router-link
+          data-hero-location
+          :to="buildLocalizedRoute(homeHero.railPath, locale)"
+          class="absolute bottom-1 right-2 max-w-[calc(100%-1rem)] rounded border border-white/50 bg-primary-dark/95 px-2 py-1 text-right text-xs font-semibold leading-tight text-white underline underline-offset-2 hover:bg-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-white sm:bottom-4 sm:right-4 sm:py-1.5"
+        >
+          {{ homeHero.labels[asSupportedLocale(locale) ?? 'en'] }}
+        </router-link>
+      </template>
     </HeroSection>
     <div class="container mx-auto px-4 py-2 text-center text-gray-700">
       <ImageCredit :photo="homeHero" />
@@ -127,7 +136,7 @@ import { featuredRailTrips } from '@/data/railTripRoute.mjs'
 import ImageCredit from '@/components/ImageCredit.vue'
 import homeHero from '@/data/homeHero.json'
 import { getTramWithTranslations } from '@/utils/tramHelper'
-import { buildLocalizedRoute } from '@/utils/localeRouting'
+import { asSupportedLocale, buildLocalizedRoute } from '@/utils/localeRouting'
 
 const { locale, t } = useI18n()
 

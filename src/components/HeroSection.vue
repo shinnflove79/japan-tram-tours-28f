@@ -44,7 +44,7 @@
           :width="backgroundSize?.width ?? 1600"
           :height="backgroundSize?.height ?? 900"
           fetchpriority="high"
-          class="absolute inset-0 h-full w-full object-cover object-top sm:object-center"
+          class="absolute inset-0 h-full w-full object-cover object-right-top sm:object-center"
         />
       </picture>
       <div aria-hidden="true" class="absolute inset-0" :style="{ backgroundImage: backgroundOverlay ?? heroOverlay }"></div>
@@ -69,6 +69,7 @@
         {{ ctaText }}
       </button>
     </div>
+    <slot name="location" />
   </section>
 </template>
 

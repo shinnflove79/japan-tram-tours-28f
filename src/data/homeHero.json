@@ -1,30 +1,37 @@
 {
-  "id": "tadami-third-bridge-home-hero",
-  "title": "Tadami-Line-Third-Bridge-Summer.jpg",
-  "author": "MaedaAkihiko",
-  "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
-  "source": "https://commons.wikimedia.org/wiki/File:Tadami-Line-Third-Bridge-Summer.jpg",
-  "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1170025593",
+  "id": "hozukyo-from-train-home-hero",
+  "title": "Hozukyo Station seen from Sagano Scenic Railway train 2016-08-26.jpg",
+  "author": "pang yu liu",
+  "authorUrl": "https://www.flickr.com/people/75442282@N00/",
+  "source": "https://commons.wikimedia.org/wiki/File:Hozukyo_Station_seen_from_Sagano_Scenic_Railway_train_2016-08-26.jpg",
+  "originalSource": "https://www.flickr.com/photos/pangyuliu/29307753666/",
+  "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1304366608",
   "creditSourceName": "Wikimedia Commons",
-  "licenseName": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "captured": "2018-05-26",
+  "licenseName": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "captured": "2016-08-26",
   "showTitleInCredit": true,
+  "railPath": "/tram/sagano-romantic-train",
+  "labels": {
+    "en": "Hozukyo, Kyoto · Sagano Romantic Train",
+    "ja": "京都・保津峡｜嵯峨野トロッコ列車",
+    "zh-TW": "京都保津峽・嵯峨野觀光小火車"
+  },
   "copy": {
-    "en": "A Tadami Line KiHa 40 train crossing the third Tadami River bridge, Fukushima (2018)",
-    "ja": "福島県・第三只見川橋梁を渡る只見線のキハ40形（2018年撮影）",
-    "zh-TW": "福島縣第三只見川橋梁上的只見線 KiHa 40 型列車（2018 年攝）"
+    "en": "Hozu River and JR Hozukyo Station seen from the Sagano Romantic Train, Kyoto (2016)",
+    "ja": "嵯峨野トロッコ列車から望む保津川とJR保津峡駅（京都、2016年撮影）",
+    "zh-TW": "從嵯峨野觀光小火車望向保津川與 JR 保津峽站（京都，2016 年攝）"
   },
   "desktop": {
-    "src": "/images/tadami-third-bridge-hero-1600.webp",
+    "src": "/images/hozukyo-hero-1600.webp",
     "width": 1600,
     "height": 668
   },
   "mobile": {
-    "src": "/images/tadami-third-bridge-hero-864.webp",
+    "src": "/images/hozukyo-hero-864.webp",
     "width": 864,
     "height": 864,
     "media": "(width < 640px)"
   },
-  "overlay": "linear-gradient(180deg, rgb(15 15 15 / 22%) 0%, rgb(15 15 15 / 54%) 15%, rgb(15 15 15 / 61%) 25%, rgb(15 15 15 / 64%) 41% 66%, rgb(15 15 15 / 44%) 100%)"
+  "overlay": "linear-gradient(180deg, rgb(15 15 15 / 29%) 0%, rgb(15 15 15 / 58%) 15%, rgb(15 15 15 / 64%) 30% 70%, rgb(15 15 15 / 38%) 100%)"
 }
