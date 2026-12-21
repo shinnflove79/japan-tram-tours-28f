@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import HomePage from '@/pages/HomePage.vue'
 import RailGuideCard from '@/components/RailGuideCard.vue'
 import RailwayDirectoryPage from '@/pages/RailwayDirectoryPage.vue'
+import { getGuideCover } from '@/data/guideCovers'
 import { getRailPhoto } from '@/data/railPhotos'
 import en from '@/locales/en.json'
 import ja from '@/locales/ja.json'
@@ -49,16 +50,16 @@ describe('homepage curated railway list', () => {
       expect(guides.findAll('article').map(card => routePath(card.getComponent(RouterLinkStub).props('to'))))
         .toEqual(['plan-a-scenic-tram-day', 'tram-etiquette-in-japan', 'best-sightseeing-trains-in-japan'].map(slug => prefix + '/insights/' + slug))
       const [tramDay, etiquette, sightseeing] = guides.findAll('article')
-      for (const [card, railId] of [[tramDay, 'toyohashi-tram'], [sightseeing, 'sagano-romantic-train']] as const) {
-        const photo = getRailPhoto(railId, locale)!
+      for (const [card, slug] of [[tramDay, 'plan-a-scenic-tram-day'], [etiquette, 'tram-etiquette-in-japan'], [sightseeing, 'best-sightseeing-trains-in-japan']] as const) {
+        const photo = getGuideCover(slug, locale)!
         expect(card.get('img').attributes()).toMatchObject({
           src: photo.variants.card.src, alt: photo.alt, loading: 'lazy',
         })
         expect(card.get('[rel~="license"]').attributes('href')).toBe(photo.licenseUrl)
         expect(card.text()).toContain(photo.caption)
       }
-      expect(etiquette.find('img').exists()).toBe(false)
-      expect(etiquette.classes()).toContain('self-start')
+      expect(etiquette.text()).toContain('Wikimedia Commons')
+      expect(etiquette.classes()).not.toContain('self-start')
       const faq = wrapper.get('#faq')
       expect(faq.findAll('details details')).toHaveLength(5)
       expect(wrapper.find('#featured-routes #faq').exists()).toBe(false)

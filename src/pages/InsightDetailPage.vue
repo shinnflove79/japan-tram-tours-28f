@@ -13,6 +13,15 @@
           <p class="font-body text-lg leading-8 text-gray-700">{{ article.content.intro }}</p>
         </header>
 
+        <figure v-if="cover" class="content-card mb-8" data-guide-cover>
+          <GuideCoverImage :photo="cover"
+            sizes="(min-width: 1024px) 896px, (min-width: 640px) calc(100vw - 3rem), calc(100vw - 2rem)" />
+          <figcaption class="content-card-credit">
+            <p class="break-words text-sm font-semibold">{{ cover.caption }}</p>
+            <ImageCredit :photo="cover" compact show-source-title />
+          </figcaption>
+        </figure>
+
         <article class="rounded-2xl border border-gray-200 bg-white p-6 md:p-8">
           <section class="mb-8">
             <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ article.content.sec1Title }}</h2>
@@ -53,6 +62,9 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
+import GuideCoverImage from '@/components/GuideCoverImage.vue'
+import ImageCredit from '@/components/ImageCredit.vue'
+import { getGuideCover } from '@/data/guideCovers'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 
@@ -85,4 +97,5 @@ const pageText = computed(() => {
 
 const slug = computed(() => (typeof route.params.slug === 'string' ? route.params.slug : ''))
 const article = computed(() => (slug.value ? getInsightBySlug(slug.value, locale.value as InsightsLocale) : undefined))
+const cover = computed(() => getGuideCover(slug.value, locale.value))
 </script>

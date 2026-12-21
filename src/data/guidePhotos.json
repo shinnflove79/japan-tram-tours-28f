@@ -1,0 +1,48 @@
+[
+  {
+    "id": "toden-arakawa-platform",
+    "entryId": "tram-etiquette-in-japan",
+    "title": "Toden-SA03-Arakawa-kuyakushomae-station-platform-20210102-143718.jpg",
+    "author": "LERK",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:LERK",
+    "source": "https://commons.wikimedia.org/wiki/File:Toden-SA03-Arakawa-kuyakushomae-station-platform-20210102-143718.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/974017604",
+    "creditSourceName": "Wikimedia Commons",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "captured": "2021-01-02",
+    "uncropped": true,
+    "showTitleInCredit": true,
+    "copy": {
+      "en": {
+        "alt": "Two Tokyo Sakura Tram platforms with shelters, stop signs and boarding-area railings",
+        "caption": "Tokyo Sakura Tram platforms at Arakawa-kuyakushomae, Tokyo (2021)"
+      },
+      "ja": {
+        "alt": "都電荒川線の線路両側にある乗り場。屋根、停留場名標、柵が見える",
+        "caption": "東京さくらトラム（都電荒川線）の荒川区役所前停留場の乗り場（2021年）"
+      },
+      "zh-TW": {
+        "alt": "東京櫻花路面電車軌道兩側的月台，可見候車棚、站名牌及護欄",
+        "caption": "東京櫻花路面電車（都電荒川線）荒川區役所前停留場月台（2021 年）"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/toden-arakawa-platform-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/toden-arakawa-platform-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/toden-arakawa-platform-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  }
+]

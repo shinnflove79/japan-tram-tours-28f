@@ -25,6 +25,7 @@ import ExternalLink from '@/components/ExternalLink.vue'
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import ImageCredit from '@/components/ImageCredit.vue'
+import { guidePhotos } from '@/data/guideCovers'
 import { imageCreditsCopy, railPhotos } from '@/data/railPhotos'
 import { asSupportedLocale } from '@/utils/localeRouting'
 import shareImages from '@/data/shareImages.json' with { type: 'json' }
@@ -34,7 +35,7 @@ const { locale } = useI18n()
 const language = computed(() => asSupportedLocale(locale.value) ?? 'en')
 const copy = computed(() => imageCreditsCopy[language.value])
 const sharedPhotoIds = new Set<string>(Object.values(shareImages.photoIds))
-const photos = computed(() => railPhotos.map((photo) => ({
+const photos = computed(() => [...railPhotos, ...guidePhotos].map((photo) => ({
   ...photo,
   ...photo.copy[language.value],
   sharePath: sharedPhotoIds.has(photo.id) ? getRailShareImage(`/tram/${photo.entryId}`, language.value)?.path : undefined,
