@@ -23,15 +23,35 @@
     "zh-TW": "從嵯峨野觀光小火車望向保津川與 JR 保津峽站（京都，2016 年攝）"
   },
   "desktop": {
-    "src": "/images/hozukyo-hero-1600.webp",
+    "src": "/images/hozukyo-r1-desktop.webp",
     "width": 1600,
     "height": 668
   },
   "mobile": {
-    "src": "/images/hozukyo-hero-864.webp",
+    "src": "/images/hozukyo-r1-mobile.webp",
     "width": 864,
     "height": 864,
     "media": "(width < 640px)"
   },
-  "overlay": "linear-gradient(180deg, rgb(15 15 15 / 29%) 0%, rgb(15 15 15 / 58%) 15%, rgb(15 15 15 / 64%) 30% 70%, rgb(15 15 15 / 38%) 100%)"
+  "overlay": {
+    "desktop": "radial-gradient(ellipse 37% 36% at 50% 49%, rgb(15 15 15 / .69) 0 62%, rgb(15 15 15 / .52) 77%, rgb(15 15 15 / .19) 93%, rgb(15 15 15 / .03) 125%)",
+    "mobile": "radial-gradient(ellipse 66% 49% at 43% 48%, rgb(15 15 15 / .73) 0 53%, rgb(15 15 15 / .60) 68%, rgb(15 15 15 / .20) 90%, rgb(15 15 15 / .04) 124%)",
+    "narrow": "linear-gradient(180deg, transparent 6%, rgb(15 15 15 / .62) 12% 61%, transparent 78%), radial-gradient(ellipse 66% 49% at 43% 48%, rgb(15 15 15 / .73) 0 53%, rgb(15 15 15 / .60) 68%, rgb(15 15 15 / .20) 90%, rgb(15 15 15 / .04) 124%)",
+    "tablet": "radial-gradient(ellipse 76% 43% at 50% 49%, rgb(15 15 15 / .69) 0 67%, rgb(15 15 15 / .57) 80%, rgb(15 15 15 / .2) 98%, rgb(15 15 15 / .03) 125%)"
+  },
+  "titleFirstLine": {
+    "en": "",
+    "ja": "鉄道で、日本を",
+    "zh-TW": "以鐵道為起點，"
+  },
+  "creditShort": {
+    "en": "Hozukyo photograph",
+    "ja": "保津峡の車窓写真",
+    "zh-TW": "保津峽車上實景"
+  },
+  "changes": {
+    "en": "Cropped, resized, locally anonymized and converted to WebP.",
+    "ja": "トリミング・リサイズ・部分的な匿名化を行い、WebPに変換。",
+    "zh-TW": "已裁切、調整尺寸、局部去識別並轉為 WebP。"
+  }
 }

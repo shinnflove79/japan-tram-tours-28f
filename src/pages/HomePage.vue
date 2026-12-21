@@ -1,13 +1,17 @@
 <template>
   <div class="flex flex-col bg-background">
     <HeroSection
-      :title="t('brand.slogan')"
+      :title="slogan"
       :subtitle="t('brand.homeSubtitle')"
       :image-url="homeHero.desktop.src"
       :mobile-background="homeHero.mobile"
       :background-size="homeHero.desktop"
       :background-overlay="homeHero.overlay"
     >
+      <template #title>
+        <template v-if="sloganFirstLine"><span class="max-sm:block">{{ sloganFirstLine }}</span><span class="max-sm:block">{{ slogan.slice(sloganFirstLine.length) }}</span></template>
+        <span v-else class="max-sm:[text-wrap:balance]">{{ slogan }}</span>
+      </template>
       <template #actions>
         <div class="flex max-w-full flex-wrap justify-center gap-2" data-hero-quick-links>
           <a
@@ -25,14 +29,14 @@
         <router-link
           data-hero-location
           :to="buildLocalizedRoute(homeHero.railPath, locale)"
-          class="absolute bottom-1 right-2 max-w-[calc(100%-1rem)] rounded border border-white/50 bg-primary-dark/95 px-2 py-1 text-right text-xs font-semibold leading-tight text-white underline underline-offset-2 hover:bg-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-white sm:bottom-4 sm:right-4 sm:py-1.5"
+          class="absolute bottom-2.5 left-3 inline-flex min-h-8 max-w-[calc(100%-1.5rem)] items-center rounded bg-[rgb(11_18_15_/_0.66)] px-2 py-1 text-xs font-semibold leading-tight text-white underline underline-offset-2 hover:bg-primary-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-white"
         >
-          {{ homeHero.labels[asSupportedLocale(locale) ?? 'en'] }}
+          {{ homeHero.labels[language] }}
         </router-link>
       </template>
     </HeroSection>
     <div class="container mx-auto px-4 py-2 text-center text-gray-700">
-      <ImageCredit :photo="homeHero" />
+      <ImageCredit :photo="homeHero" :short-source-label="homeHero.creditShort[language]" :changes="homeHero.changes[language]" />
     </div>
 
     <section class="border-y border-gray-200 bg-white px-4 py-5 sm:px-6 lg:px-8">
@@ -139,6 +143,12 @@ import { getTramWithTranslations } from '@/utils/tramHelper'
 import { asSupportedLocale, buildLocalizedRoute } from '@/utils/localeRouting'
 
 const { locale, t } = useI18n()
+const language = computed(() => asSupportedLocale(locale.value) ?? 'en')
+const slogan = computed(() => t('brand.slogan'))
+const sloganFirstLine = computed(() => {
+  const firstLine = homeHero.titleFirstLine[language.value]
+  return slogan.value.startsWith(firstLine) ? firstLine : ''
+})
 
 const featuredGuides = computed(() => getFeaturedGuides(locale.value as InsightsLocale))
 const featuredIds = [

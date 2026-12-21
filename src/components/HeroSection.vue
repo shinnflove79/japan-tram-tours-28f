@@ -44,17 +44,28 @@
           :width="backgroundSize?.width ?? 1600"
           :height="backgroundSize?.height ?? 900"
           fetchpriority="high"
-          class="absolute inset-0 h-full w-full object-cover object-right-top sm:object-center"
+          class="absolute inset-0 h-full w-full object-cover object-center"
         />
       </picture>
-      <div aria-hidden="true" class="absolute inset-0" :style="{ backgroundImage: backgroundOverlay ?? heroOverlay }"></div>
+      <div
+        v-if="backgroundOverlay"
+        aria-hidden="true"
+        class="absolute inset-0 [background-image:var(--hero-mobile-overlay)] max-[339px]:[background-image:var(--hero-narrow-overlay)] sm:[background-image:var(--hero-tablet-overlay)] xl:[background-image:var(--hero-desktop-overlay)]"
+        :style="{
+          '--hero-desktop-overlay': backgroundOverlay.desktop,
+          '--hero-tablet-overlay': backgroundOverlay.tablet,
+          '--hero-mobile-overlay': backgroundOverlay.mobile,
+          '--hero-narrow-overlay': backgroundOverlay.narrow,
+        }"
+      ></div>
+      <div v-else aria-hidden="true" class="absolute inset-0" :style="{ backgroundImage: heroOverlay }"></div>
     </template>
     <div
       class="flex w-full flex-col items-center justify-center px-4 text-center"
-      :class="$slots.actions ? 'relative py-5' : 'absolute inset-0'"
+      :class="$slots.actions ? ['relative py-5', $slots.location && 'max-[339px]:pb-11'] : 'absolute inset-0'"
     >
-      <h1 class="mb-4 font-heading text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
-        {{ title }}
+      <h1 class="mb-4 font-heading text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl" :class="$slots.title && 'max-sm:[text-wrap:balance]'">
+        <slot name="title">{{ title }}</slot>
       </h1>
       <p v-if="subtitle" class="max-w-2xl font-body text-lg text-gray-200 sm:text-xl"
         :class="$slots.actions ? 'mb-4' : 'mb-8'">
@@ -84,7 +95,7 @@ interface Props {
   subtitle?: string
   imageUrl: string
   mobileBackground?: { src: string; media: string }
-  backgroundOverlay?: string
+  backgroundOverlay?: { desktop: string; tablet: string; mobile: string; narrow: string }
   backgroundSize?: { width: number; height: number }
   imageNotice?: string
   photo?: RailPhoto
