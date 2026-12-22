@@ -61,6 +61,9 @@ const tramKeyMap: Record<string, keyof typeof enMessages['trams']> = {
   'twilight-express-mizukaze': 'twilightExpressMizukaze',
   'hello-kitty-haruka': 'helloKittyHaruka',
   'berumonta-train': 'berumontaTrain',
+  'jr-hokkaido-akai-hoshi': 'jr-hokkaido-akai-hoshi',
+  'luna-azul': 'luna-azul',
+  'jr-hokkaido-aoi-hoshi': 'jr-hokkaido-aoi-hoshi',
 }
 
 export function getRailContentWithTranslations(id: string, locale: string): Tram | TransportGuide | undefined {

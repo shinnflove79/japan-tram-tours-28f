@@ -184,6 +184,7 @@
     "Shikoku": "Shikoku",
     "Hokuriku": "Hokuriku",
     "Hokkaido": "Hokkaido",
+    "Tohoku": "Tohoku",
     "Other": "Other"
   },
   "footer": {
@@ -194,6 +195,257 @@
     "copyright": "© {year} Japan Lux Train. All rights reserved."
   },
   "trams": {
+    "jr-hokkaido-akai-hoshi": {
+      "name": "Akai Hoshi (Red Star)",
+      "location": "Hokkaido · Sapporo, Abashiri and Kushiro",
+      "description": "JR Hokkaido’s Red Star links Sapporo and Abashiri in winter, then runs through eastern Hokkaido from spring into summer. Debut planned for February 2027.",
+      "aliases": [
+        "Akai Hoshi",
+        "Red Star",
+        "オホーツクの風",
+        "雪華の風",
+        "湿原のいぶき",
+        "山麓のめぶき",
+        "北海道紅星",
+        "網走",
+        "釧路"
+      ],
+      "route": "Winter: Sapporo–Abashiri. Spring–summer: Kushiro–Shiretoko-Shari.",
+      "operatingHours": "First winter departures planned for 3–4 February 2027. Winter lunch packages are on sale.",
+      "highlights": [
+        "Winter rail journey with region-specific lunch plans",
+        "Spring and summer wetland service with separate lunch and tea packages"
+      ],
+      "history": "JR Hokkaido developed the Red Star by rebuilding KiHa 143 vehicles for its Star Train project.",
+      "seo": {
+        "title": "Akai Hoshi Red Star: Routes, Fares and Booking",
+        "description": "Plan a ride on JR Hokkaido’s Red Star, due to debut in February 2027. Compare the Sapporo–Abashiri and Kushiro–Shiretoko-Shari routes, meal plans and pass supplements."
+      },
+      "tripGuide": {
+        "intro": "Book this train if you want the journey to be part of your day. The four-car train, rebuilt from KiHa 143 vehicles, has viewing areas, a salon, a lounge, booth seating and some private compartments. Its winter route takes most of a day. The spring and summer route is shorter and gives you time to see the Kushiro wetlands or explore around Kawayu Onsen. As of 22 December 2026, passenger service has yet to begin. Winter lunch packages have gone on sale.",
+        "bookingLabel": "Book a meal package",
+        "bookingUrl": "https://www.jrhokkaido.co.jp/startrain/reservation/",
+        "scheduleLabel": "Check the official timetable and operating days",
+        "scheduleUrl": "https://www.jrhokkaido.co.jp/startrain/plan/",
+        "sourceUrl": "https://www.jrhokkaido.co.jp/startrain/plan/",
+        "imageNotice": "Generic train illustration · not a photo of this train",
+        "sections": [
+          {
+            "heading": "Pick the route and direction first",
+            "paragraphs": [
+              "Sapporo to Abashiri — Okhotsk no Kaze. The first run is planned for 3 February 2027. Sapporo 09:07 → Abashiri 15:59 (6h 52m), via Asahikawa, Aibetsu, Engaru, Kitami and Memanbetsu.",
+              "Abashiri to Sapporo — Sekka no Kaze. The first run is planned for 4 February. Abashiri 10:00 → Sapporo 17:22 (7h 22m), via Bihoro, Kitami, Engaru, Kamikawa, Toma and Asahikawa. The winter schedule lists one one-way run per operating day. Check dates in both directions and plan an overnight stay if you want to ride both ways.",
+              "Kushiro to Shiretoko-Shari and back. One round trip per operating day is planned from late April to mid-July. The outbound Shitsugen no Ibuki is scheduled for roughly 09:50–13:43 via Kushiro-Shitsugen, Toro, Mashu and Kawayu Onsen. The return Sanroku no Mebuki is scheduled for roughly 14:23–17:48 via Kiyosatocho, Kawayu Onsen, Mashu, Shibecha and Toro. The meal packages are lunch outbound and afternoon tea on the return."
+            ],
+            "links": []
+          },
+          {
+            "heading": "Fares, booking and rail passes",
+            "paragraphs": [
+              "Published full-route adult one-way fares are ¥23,340 ride-only or ¥39,000–100,000 per person with lunch between Sapporo and Abashiri. Between Kushiro and Shiretoko-Shari, published fares are ¥14,350 ride-only, ¥29,000–80,000 with lunch and ¥25,000–76,000 with afternoon tea. Private rooms are sold as a unit. Per-person examples assume full occupancy, so check your party’s total. On the winter lunch package, Asahikawa is available for boarding toward Abashiri and alighting toward Sapporo. Ride-only tickets can be booked between scheduled stops.",
+              "Use JR Hokkaido’s official booking page for meal packages. Winter lunch packages went on sale on 4 November 2026. Spring and summer meal bookings are planned for late January 2027. Ride-only tickets are scheduled to go on sale one month before each departure at JR ticket offices or reserved-seat machines, starting 3 January for the first winter departure. Winter reserved seats are unavailable through JR-EAST Train Reservation.",
+              "The nationwide JAPAN RAIL PASS requires both a separate limited express charge and the Red Star Green Car charge. Ask JR about the handling of regional passes and keep meal-package pricing separate.",
+              "Spring and summer ride-only tickets are expected to start rolling out in late March 2027, one month before each departure."
+            ],
+            "links": [
+              {
+                "label": "Boarding and booking FAQ",
+                "url": "https://www.jrhokkaido.co.jp/startrain/faq/"
+              },
+              {
+                "label": "JAPAN RAIL PASS: eligible trains and supplements",
+                "url": "https://japanrailpass.net/about_jrp/vehicle/index.html"
+              }
+            ]
+          },
+          {
+            "heading": "Official information and last check",
+            "paragraphs": [
+              "22 December 2026. Confirm operating days, seats and prices before travel.",
+              "The image shows scenery from the route area, not the new train. Views from the train vary with route, light and weather."
+            ],
+            "links": [
+              {
+                "label": "Routes and fares",
+                "url": "https://www.jrhokkaido.co.jp/startrain/plan/"
+              },
+              {
+                "label": "Book a meal package",
+                "url": "https://www.jrhokkaido.co.jp/startrain/reservation/"
+              },
+              {
+                "label": "Boarding and booking FAQ",
+                "url": "https://www.jrhokkaido.co.jp/startrain/faq/"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "jr-hokkaido-aoi-hoshi",
+          "label": "Compare Aoi Hoshi (Blue Star)"
+        }
+      }
+    },
+    "luna-azul": {
+      "name": "Luna Azul Night Train",
+      "location": "Tokyo to northern Tohoku · Shinagawa–Aomori",
+      "description": "Spend the night in a private compartment between Tokyo and northern Tohoku. JR East’s Luna Azul is due to debut in April 2027, with travel packages sold by lottery.",
+      "aliases": [
+        "Luna Azul",
+        "ルナ・アズール",
+        "青い月",
+        "品川",
+        "青森",
+        "Shinagawa",
+        "Aomori",
+        "秋田",
+        "夜行特急",
+        "藍月"
+      ],
+      "route": "Night: Shinagawa–Aomori via the Jōetsu and Uetsu Main lines. Winter daytime: Shinagawa–Naganohara-Kusatsuguchi (planned).",
+      "operatingHours": "First night departure planned for 16 April 2027. The April package lottery is scheduled for 8–14 February.",
+      "highlights": [
+        "Private Green Car compartments and a shared lounge",
+        "Overnight views and optional arrival experiences"
+      ],
+      "history": "JR East announced plans to rebuild E657-series vehicles in 2025 and named the train Luna Azul in June 2026.",
+      "seo": {
+        "title": "Luna Azul Night Train: Tokyo–Aomori Fares and Lottery",
+        "description": "JR East plans to launch the private-room Luna Azul on 16 April 2027. Check the Shinagawa–Aomori timetable, boarding rules, package prices and booking lottery."
+      },
+      "tripGuide": {
+        "intro": "Luna Azul is for travellers who want the overnight ride to be part of the trip. JR East plans to run a ten-car train rebuilt from E657-series vehicles, with Green Car compartments for one, two or four passengers and a shared lounge. Some seats convert to a flat sleeping position. Car 6 has wheelchair-accessible compartments. As of 22 December 2026, the train is pre-launch and the first booking lottery has yet to open.",
+        "bookingLabel": "Timetable, package prices and lottery notice",
+        "bookingUrl": "https://www.jreast.co.jp/railway/joyful/luna_azul.html/",
+        "scheduleLabel": "Check the official timetable and operating days",
+        "scheduleUrl": "https://www.jreast.co.jp/railway/joyful/luna_azul.html/",
+        "sourceUrl": "https://www.jreast.co.jp/railway/joyful/luna_azul.html/",
+        "imageNotice": "Generic train illustration · not a photo of this train",
+        "sections": [
+          {
+            "heading": "The overnight route and the separate winter daytime plan",
+            "paragraphs": [
+              "The first passenger run is planned to leave Shinagawa for Aomori on 16 April 2027. The overnight train takes the Joetsu and Uetsu Main Line route. JR East plans roughly two round trips a week, with actual departures listed in its calendar.",
+              "Toward Aomori: Shinagawa 20:48 → Aomori 09:28 next day (12h 40m). Board at Shinagawa, Tokyo, Ueno, Omiya or Takasaki. Alight at Akita, Hirosaki, Shin-Aomori or Aomori.",
+              "Toward Shinagawa: Aomori 16:09 → Shinagawa 06:58 next day (14h 49m). Board at Aomori, Shin-Aomori, Hirosaki or Akita. Alight at Omiya, Ueno, Tokyo or Shinagawa. There is no Takasaki stop in this direction.",
+              "Shinagawa–Naganohara-Kusatsuguchi is a separate winter daytime service planned from December 2027 or later. Wait for its detailed timetable, fares and sales announcement before making a Kusatsu plan around it."
+            ],
+            "links": []
+          },
+          {
+            "heading": "The package, the lottery and what to budget",
+            "paragraphs": [
+              "JR East View Tourism & Sales will sell the overnight trip as a travel package. Its new booking site is scheduled to open on 1 February 2027. The lottery for April departures runs 8 February at 14:00 to 14 February at 23:59 JST, as announced. Apply during that window, look for the result by email, complete payment by credit card within the stated period if selected, and present the digital boarding pass on your travel day. Until the booking site opens, use the JR East service page for official instructions.",
+              "Published adult prices per person are ¥29,000 standard / ¥35,000 premium for the applicable section between the Tokyo-area boarding group and Akita, and ¥31,000 / ¥37,000 for Hirosaki through Aomori. A two-person room has no single-use option. Four-person rooms can be sold for three people at separate prices. One- or two-person use is unavailable. The package includes the rail charges and a ¥1,000 NewDays voucher. Breakfast tickets and local activities are optional extras.",
+              "These are one-way prices per adult for the stated compartment class, assuming the applicable occupancy. A flat seat is a feature of the compartment; book it as a Green Car compartment in the travel package.",
+              "No official confirmation was found that a JAPAN RAIL PASS or JR EAST PASS can offset the package. Budget for the published travel package until the operator specifies otherwise."
+            ],
+            "links": []
+          },
+          {
+            "heading": "Official information and last check",
+            "paragraphs": [
+              "22 December 2026. Check later notices for June-and-later sales, overseas application details and the winter daytime service.",
+              "The image shows scenery from the route area, not the new train. Views from the train vary with route, light and weather."
+            ],
+            "links": [
+              {
+                "label": "Timetable, package prices and lottery notice",
+                "url": "https://www.jreast.co.jp/railway/joyful/luna_azul.html/"
+              },
+              {
+                "label": "New booking-site announcement",
+                "url": "https://www.jre-vts.com/mt/press_20261215.pdf"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "west-express-ginga",
+          "label": "Compare WEST EXPRESS GINGA"
+        }
+      }
+    },
+    "jr-hokkaido-aoi-hoshi": {
+      "name": "Aoi Hoshi (Blue Star)",
+      "location": "Hokkaido · Asahikawa, Biei and Furano",
+      "description": "A summer sightseeing train from Asahikawa through Biei to Furano, with viewing areas and reserved Green Car seats. Debut planned for early July 2027.",
+      "aliases": [
+        "Aoi Hoshi",
+        "Blue Star",
+        "青い星 丘のいろどり",
+        "北海道藍星",
+        "富良野",
+        "美瑛",
+        "Furano",
+        "Biei"
+      ],
+      "route": "Summer: Asahikawa–Biei–Furano. Winter from 2028: Abashiri–Shiretoko-Shari (planned).",
+      "operatingHours": "Furano Line debut planned for early July 2027. Ticket sales are expected from early June.",
+      "highlights": [
+        "Scenic stops in Biei and at Lavender Farm",
+        "Reserved Green Car seats and viewing areas"
+      ],
+      "history": "JR Hokkaido’s autumn 2026 update moved the Blue Star’s Furano Line debut from June to July 2027.",
+      "seo": {
+        "title": "Aoi Hoshi Blue Star: Furano Route, Fares and Tickets",
+        "description": "JR Hokkaido’s Blue Star is due to start in July 2027. See its Asahikawa–Biei–Furano stops, reserved Green Car fare and expected ticket release."
+      },
+      "tripGuide": {
+        "intro": "The Blue Star is a four-car sightseeing train rebuilt from KiHa 143 vehicles. It is designed for travellers who want to take in the hills and the Tokachi mountains, with booth seating, tables and viewing areas in each car. The initial Furano Line service is ride-only. If you want time in Biei or at the lavender fields, plan your onward train and ticket before choosing where to get off.",
+        "bookingLabel": "Dates, timetable and ticket release",
+        "bookingUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261028_KO_aoihoshi.pdf",
+        "scheduleLabel": "Check the official timetable and operating days",
+        "scheduleUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261028_KO_aoihoshi.pdf",
+        "sourceUrl": "https://www.jrhokkaido.co.jp/startrain/plan/",
+        "imageNotice": "Generic train illustration · not a photo of this train",
+        "sections": [
+          {
+            "heading": "What runs in 2027?",
+            "paragraphs": [
+              "Aoi Hoshi Oka no Irodori is planned for selected dates from early July to early September 2027. As of 22 December 2026, service and reservations have yet to begin. JR Hokkaido moved the Blue Star’s start from June to July. On selected June dates, the separate Kunpu no Oka limited express is planned to use the Hamanasu trainset.",
+              "The route is Asahikawa → Biei → Bibaushi → Kami-Furano → Lavender Farm → Naka-Furano → Furano, with service in both directions and two round trips on operating days. Example published times are about 09:20–10:47 Asahikawa to Furano and 12:00–13:25 in the other direction. Allow roughly 68–89 minutes for the full ride, depending on the departure.",
+              "The Blue Star’s Abashiri–Shiretoko-Shari Ryuhyo Monogatari is a separate winter plan from 2028. For winter 2027, use the timetable for the existing Ryuhyo Monogatari service."
+            ],
+            "links": []
+          },
+          {
+            "heading": "Reserved seats and rail passes",
+            "paragraphs": [
+              "All seats are reserved Green Car seats. The announced adult one-way fare from Asahikawa to Furano is ¥4,880. Sales are expected from early June 2027, one month before each departure. Check JR Hokkaido’s updates for the booking channel and shorter-section prices.",
+              "The nationwide JAPAN RAIL PASS still requires the Blue Star Green Car charge. Check the conditions for any regional pass, including the Sapporo–Furano Area Pass, before relying on it for this train."
+            ],
+            "links": [
+              {
+                "label": "JAPAN RAIL PASS: eligible trains and supplements",
+                "url": "https://japanrailpass.net/about_jrp/vehicle/index.html"
+              }
+            ]
+          },
+          {
+            "heading": "Official information and last check",
+            "paragraphs": [
+              "22 December 2026. The final booking channel, shorter-section fares and winter 2028 details are follow-up items.",
+              "The image shows scenery from the route area, not the new train. Views from the train vary with route, light and weather."
+            ],
+            "links": [
+              {
+                "label": "Dates, timetable and ticket release",
+                "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261028_KO_aoihoshi.pdf"
+              },
+              {
+                "label": "Routes and fares",
+                "url": "https://www.jrhokkaido.co.jp/startrain/plan/"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "jr-hokkaido-akai-hoshi",
+          "label": "Compare Akai Hoshi (Red Star)"
+        }
+      }
+    },
     "hakoneTozanRailway": {
       "name": "Hakone Tozan Railway",
       "location": "Hakone, Kanagawa Prefecture",

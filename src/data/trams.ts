@@ -42,6 +42,9 @@ export const tramIds = [
   'twilight-express-mizukaze',
   'hello-kitty-haruka',
   'berumonta-train',
+  'jr-hokkaido-akai-hoshi',
+  'luna-azul',
+  'jr-hokkaido-aoi-hoshi',
 ]
 
 export interface TramBasic {
@@ -527,6 +530,33 @@ export const trams: RailContentBasic[] = [
     region: 'Hokuriku',
     company: 'JR West',
     sourceUrl: 'https://www.westjr.co.jp/global/tc/train/berumonta/',
+    bookingType: 'jr_site',
+  },
+  {
+    id: 'jr-hokkaido-akai-hoshi',
+    imageUrl: '/images/trams/rail-illustration.png',
+    region: 'Hokkaido',
+    company: 'JR Hokkaido',
+    sourceUrl: 'https://www.jrhokkaido.co.jp/startrain/plan/',
+    category: 'luxury_train',
+    bookingType: 'jr_site',
+  },
+  {
+    id: 'luna-azul',
+    imageUrl: '/images/trams/rail-illustration.png',
+    region: 'Tohoku',
+    company: 'JR East',
+    sourceUrl: 'https://www.jreast.co.jp/railway/joyful/luna_azul.html/',
+    category: 'luxury_train',
+    bookingType: 'travel_agency',
+  },
+  {
+    id: 'jr-hokkaido-aoi-hoshi',
+    imageUrl: '/images/trams/rail-illustration.png',
+    region: 'Hokkaido',
+    company: 'JR Hokkaido',
+    sourceUrl: 'https://www.jrhokkaido.co.jp/startrain/plan/',
+    category: 'sightseeing_train',
     bookingType: 'jr_site',
   },
 ]

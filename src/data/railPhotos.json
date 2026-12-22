@@ -1770,5 +1770,137 @@
       }
     },
     "showTitleInCredit": true
+  },
+  {
+    "id": "kushiro-wetland-hosooka",
+    "entryId": "jr-hokkaido-akai-hoshi",
+    "title": "Kushiroshitsugen.jpg",
+    "author": "欅",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:%E6%AC%85",
+    "source": "https://commons.wikimedia.org/wiki/File:Kushiroshitsugen.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1268007776",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "captured": "2008-09-05",
+    "showTitleInCredit": true,
+    "copy": {
+      "en": {
+        "alt": "Kushiro River winding through the wetland below Hosooka Observatory",
+        "caption": "Kushiro Wetland from Hosooka Observatory (2008), near the spring–summer route only. Landscape reference."
+      },
+      "ja": {
+        "alt": "細岡展望台から見た釧路湿原を蛇行する釧路川",
+        "caption": "細岡展望台から望む釧路湿原（2008年）。春夏ルート周辺の参考風景。"
+      },
+      "zh-TW": {
+        "alt": "從細岡展望台所見蜿蜒穿過釧路濕原的釧路川",
+        "caption": "從細岡展望台遠眺釧路濕原（2008 年），僅為春夏路線周邊景觀參考。"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/kushiro-wetland-hosooka-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/kushiro-wetland-hosooka-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/kushiro-wetland-hosooka-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "uetsu-mount-chokai-yuza",
+    "entryId": "luna-azul",
+    "title": "View of Mount Chokai from Uetsu Line, Yuza - Apr 30, 2014.jpg",
+    "author": "Kzaral",
+    "authorUrl": "https://www.flickr.com/photos/kzaral/",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Chokai_from_Uetsu_Line%2C_Yuza_-_Apr_30%2C_2014.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1306180581",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "captured": "2014-04-30",
+    "showTitleInCredit": true,
+    "copy": {
+      "en": {
+        "alt": "Snow-covered Mount Chokai beside the Uetsu Main Line in Yuza",
+        "caption": "Mount Chokai from the Uetsu Main Line in Yuza (2014), a historical landscape reference along the overnight route."
+      },
+      "ja": {
+        "alt": "遊佐を通る羽越本線から望む雪の鳥海山",
+        "caption": "羽越本線の車窓から望む遊佐の鳥海山（2014年）。夜行ルートの沿線参考写真。"
+      },
+      "zh-TW": {
+        "alt": "從山形縣遊佐町羽越本線望向積雪的鳥海山",
+        "caption": "從羽越本線車窗望向遊佐的鳥海山（2014 年），夜行路線沿途的歷史景觀參考。"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/uetsu-mount-chokai-yuza-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/uetsu-mount-chokai-yuza-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/uetsu-mount-chokai-yuza-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  },
+  {
+    "id": "biei-colorful-fields",
+    "entryId": "jr-hokkaido-aoi-hoshi",
+    "title": "Biei colorful crop fields, Hokkaido; July 2017 (03).jpg",
+    "author": "雷太 (Raita Futo)",
+    "authorUrl": "https://www.flickr.com/people/raita/",
+    "source": "https://commons.wikimedia.org/wiki/File:Biei_colorful_crop_fields%2C_Hokkaido%3B_July_2017_(03).jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/896476180",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "captured": "2017-07-14",
+    "showTitleInCredit": true,
+    "copy": {
+      "en": {
+        "alt": "Bands of green and yellow crops spread over the hills of Biei",
+        "caption": "Colourful crop fields in Biei (July 2017), a landscape reference from the Furano Line area."
+      },
+      "ja": {
+        "alt": "美瑛のなだらかな丘に広がる緑と黄色の畑",
+        "caption": "美瑛の色とりどりの畑（2017年7月）。富良野線沿線地域の参考風景。"
+      },
+      "zh-TW": {
+        "alt": "美瑛起伏山丘上的綠色與黃色農田",
+        "caption": "美瑛的彩色農田（2017 年 7 月），富良野線沿線地區景觀參考。"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/biei-colorful-fields-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/biei-colorful-fields-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/biei-colorful-fields-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
   }
 ]

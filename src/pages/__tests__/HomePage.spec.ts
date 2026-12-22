@@ -106,7 +106,7 @@ it.each([
     expect(wrapper.find('#featured-routes').exists()).toBe(false)
     expect(wrapper.get('#rail-directory').attributes('open')).toBeDefined()
     const allRoutes = routes()
-    expect(new Set(allRoutes.filter(path => path.startsWith(prefix + '/tram/'))).size).toBe(41)
+    expect(new Set(allRoutes.filter(path => path.startsWith(prefix + '/tram/'))).size).toBe(44)
     await input.setValue(place)
     expect(wrapper.get('#rail-directory').attributes('open')).toBeDefined()
     expect(wrapper.find('#featured-routes').exists()).toBe(false)

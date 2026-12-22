@@ -153,7 +153,8 @@ export const getPageMetadata = (path, locale, content) => {
     const trip = railTripRoute.copy[locale]
     copy = { title: trip.title + ' | ' + SITE_NAME, description: trip.excerpt }
   } else if (content) {
-    copy = { ...content, title: `${content.title} | ${SITE_NAME}` }
+    const railCopy = path.startsWith('/tram/') ? messages[locale].trams[path.slice('/tram/'.length)]?.seo : undefined
+    copy = { ...content, description: railCopy?.description ?? content.description, title: `${railCopy?.title ?? content.title} | ${SITE_NAME}` }
     if (path === '/tram/detective-conan-train') {
       const conan = conanByLocale[locale]
       copy.title = `${conan.detailHeading} | ${SITE_NAME}`

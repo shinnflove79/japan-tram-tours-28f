@@ -16,7 +16,7 @@
               <h2 class="mb-2 font-heading text-4xl font-bold text-primary sm:text-5xl">{{ tram.name }}</h2>
               <p class="text-lg font-body font-semibold text-accent">{{ tram.nameJa }}</p>
             </div>
-            <div class="mt-4 text-right sm:mt-0">
+            <div v-if="tram.currentNameSince || tram.yearEstablished" class="mt-4 text-right sm:mt-0">
               <p class="text-sm font-body text-gray-600">{{ serviceDateLabel }}</p>
               <p class="font-heading text-3xl font-bold text-primary">{{ tram.currentNameSince ?? tram.yearEstablished }}</p>
             </div>

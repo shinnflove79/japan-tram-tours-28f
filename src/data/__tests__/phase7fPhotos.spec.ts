@@ -21,7 +21,8 @@ const locales = ['en', 'ja', 'zh-TW'] as const
 
 describe('Phase 7-F photographs', () => {
   it('registers only the approved originals and budgeted derivatives', () => {
-    expect(railPhotos.filter((photo) => photo.entryId !== 'okayama-tram')).toHaveLength(40)
+    const phase7GLastPhoto = railPhotos.findIndex((photo) => photo.entryId === 'okayama-tram')
+    expect(phase7GLastPhoto).toBe(40)
     for (const [entry, [id, date, license]] of Object.entries(entries)) {
       const photo = getRailPhoto(entry, 'en')!
       expect([photo.id, photo.captured, photo.licenseName]).toEqual([id, date, license])

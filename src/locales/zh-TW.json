@@ -184,6 +184,7 @@
     "Shikoku": "四國",
     "Hokuriku": "北陸",
     "Hokkaido": "北海道",
+    "Tohoku": "????",
     "Other": "其他"
   },
   "footer": {
@@ -194,6 +195,257 @@
     "copyright": "© {year} Japan Lux Train. All rights reserved."
   },
   "trams": {
+    "jr-hokkaido-akai-hoshi": {
+      "name": "紅星（赤い星）",
+      "location": "北海道・札幌、網走、釧路",
+      "description": "冬季串連札幌與網走，春夏行經釧路濕原。JR 北海道紅星預計 2027 年 2 月首發。",
+      "aliases": [
+        "Akai Hoshi",
+        "Red Star",
+        "オホーツクの風",
+        "雪華の風",
+        "湿原のいぶき",
+        "山麓のめぶき",
+        "北海道紅星",
+        "網走",
+        "釧路"
+      ],
+      "route": "冬季：札幌—網走。春夏：釧路—知床斜里。",
+      "operatingHours": "冬季首班預定 2027 年 2 月 3 日及 4 日。冬季午餐方案已開賣。",
+      "highlights": [
+        "冬季兩方向分別提供在地午餐",
+        "春夏濕原路線提供午餐或下午茶"
+      ],
+      "history": "JR 北海道在 Star Train 計畫中以 KiHa 143 型改造紅星。",
+      "seo": {
+        "title": "北海道紅星觀光列車｜札幌・網走班次、票價與預約",
+        "description": "JR 北海道紅星預計 2027 年 2 月首發。查閱札幌至網走冬季班次、釧路至知床斜里春夏路線、餐食方案與 JR Pass 補費。"
+      },
+      "tripGuide": {
+        "intro": "JR 北海道以 KiHa 143 型改造這列四車編組觀光列車，設有展望空間、沙龍、休息區、對坐席及部分包廂。冬季可由札幌一路往鄂霍次克地區，春夏則走釧路濕原與川湯溫泉一帶。截至 2026 年 12 月 22 日，列車尚未正式營運，冬季午餐方案已開始銷售。",
+        "bookingLabel": "預約餐食方案",
+        "bookingUrl": "https://www.jrhokkaido.co.jp/startrain/reservation/",
+        "scheduleLabel": "查看官方時刻與運行日",
+        "scheduleUrl": "https://www.jrhokkaido.co.jp/startrain/plan/",
+        "sourceUrl": "https://www.jrhokkaido.co.jp/startrain/plan/",
+        "imageNotice": "通用列車示意圖，並非實車照片",
+        "sections": [
+          {
+            "heading": "先選季節，再選方向",
+            "paragraphs": [
+              "冬季札幌往網走「鄂霍次克海風號」預定 2027 年 2 月 3 日首發。札幌 09:07 出發，經旭川、愛別、遠輕、北見、女滿別，15:59 抵達網走，約 6 小時 52 分。",
+              "冬季網走往札幌「雪華之風號」預定 2 月 4 日首發。網走 10:00 出發，經美幌、北見、遠輕、上川、當麻、旭川，17:22 抵達札幌，約 7 小時 22 分。公告為每個運行日單向一班。若要來回搭乘，請分別查兩個方向與住宿。",
+              "春夏釧路—知床斜里預定 4 月下旬至 7 月中旬於指定日開行，每日一往返。去程「湿原のいぶき」約 09:50 從釧路出發，經釧路濕原、塘路、摩周、川湯溫泉，約 13:43 抵達。返程「山麓のめぶき」約 14:23 從知床斜里出發，經清里町、川湯溫泉、摩周、標茶、塘路，約 17:48 抵釧路。去程規劃午餐商品，回程規劃下午茶商品。"
+            ],
+            "links": []
+          },
+          {
+            "heading": "票價、買票與周遊券",
+            "paragraphs": [
+              "成人單程全段公告價：札幌—網走僅乘車（ご乗車のみ） ¥23,340，午餐方案（ランチプラン） ¥39,000–100,000／人。釧路—知床斜里僅乘車 ¥14,350、午餐（ランチプラン） ¥29,000–80,000／人、下午茶（ティータイムプラン） ¥25,000–76,000／人。包廂按間販售，每人標示價按滿額使用計算。少人使用請看總價。冬季午餐商品往網走可在旭川上車、往札幌可在旭川下車。僅乘車可買停靠站間的車票。勿把停站清單當成餐食商品的上下車清單。",
+              "餐食方案走 JR 北海道專用預約頁。冬季午餐自 2026 年 11 月 4 日起銷售，春夏餐食預計 2027 年 1 月下旬開放。僅乘車預定於各班次一個月前在 JR 綠色窗口或指定席售票機等開賣，冬季首批預計 1 月 3 日。冬季班次無法透過 JR-EAST Train Reservation 劃位。",
+              "持全國版 JAPAN RAIL PASS 搭乘紅星，仍須另付特急費及紅星適用的 Green 車廂費。北海道地區周遊券如何出票、餐食方案是否可抵扣，請在購買前向官方確認。",
+              "春夏僅乘車票預定從 2027 年 3 月下旬起，按各班次出發日前一個月陸續開賣。"
+            ],
+            "links": [
+              {
+                "label": "搭乘與上下車說明",
+                "url": "https://www.jrhokkaido.co.jp/startrain/faq/"
+              },
+              {
+                "label": "JAPAN RAIL PASS 適用範圍",
+                "url": "https://japanrailpass.net/about_jrp/vehicle/index.html"
+              }
+            ]
+          },
+          {
+            "heading": "官方資訊與資料查核",
+            "paragraphs": [
+              "2026 年 12 月 22 日。出發前請再查看班表、空位和實際報價。",
+              "圖片為沿線地區參考景觀，並非新列車實拍。實際車窗景色會隨運行路線、時間與天候而異。"
+            ],
+            "links": [
+              {
+                "label": "查看班次與票價",
+                "url": "https://www.jrhokkaido.co.jp/startrain/plan/"
+              },
+              {
+                "label": "預約餐食方案",
+                "url": "https://www.jrhokkaido.co.jp/startrain/reservation/"
+              },
+              {
+                "label": "搭乘與上下車說明",
+                "url": "https://www.jrhokkaido.co.jp/startrain/faq/"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "jr-hokkaido-aoi-hoshi",
+          "label": "比較藍星（青い星）"
+        }
+      }
+    },
+    "luna-azul": {
+      "name": "Luna Azul 夜行特急",
+      "location": "東京至北東北・品川—青森",
+      "description": "從品川搭全包廂夜行特急前往秋田或青森。JR 東日本 Luna Azul 預計 2027 年 4 月首發，採旅行商品抽籤。",
+      "aliases": [
+        "Luna Azul",
+        "ルナ・アズール",
+        "青い月",
+        "品川",
+        "青森",
+        "Shinagawa",
+        "Aomori",
+        "秋田",
+        "夜行特急",
+        "藍月"
+      ],
+      "route": "夜行：品川—青森，經上越線、羽越本線。冬季日間：品川—長野原草津口（計畫）。",
+      "operatingHours": "夜行首班預定 2027 年 4 月 16 日。4 月班次抽籤預定於 2 月 8 日至 14 日受理。",
+      "highlights": [
+        "Green 私人包廂及公共休息區",
+        "晨間車窗風景與抵達後的付費體驗"
+      ],
+      "history": "JR 東日本在 2025 年公布 E657 系改造計畫，2026 年 6 月公布 Luna Azul 名稱。",
+      "seo": {
+        "title": "Luna Azul 夜行特急｜品川至青森時刻、票價與抽籤",
+        "description": "JR 東日本 Luna Azul 預計於 2027 年 4 月 16 日首發。查看品川至青森夜行路線、全包廂票價、上下車限制與旅行商品抽籤方式。"
+      },
+      "tripGuide": {
+        "intro": "Luna Azul 適合想在私人包廂休息、隔天早上抵達秋田或青森的旅客。JR 東日本以 E657 系改造，夜行計畫採 10 車編組，設 1 人、2 人及 4 人 Green 包廂與公共休息區。部分座席可以放平，6 號車配置輪椅適用包廂。截至 2026 年 12 月 22 日，列車尚未正式營運，首輪抽籤也尚未開放。",
+        "bookingLabel": "查閱班期、價格及抽籤公告",
+        "bookingUrl": "https://www.jreast.co.jp/railway/joyful/luna_azul.html/",
+        "scheduleLabel": "查看官方時刻與運行日",
+        "scheduleUrl": "https://www.jreast.co.jp/railway/joyful/luna_azul.html/",
+        "sourceUrl": "https://www.jreast.co.jp/railway/joyful/luna_azul.html/",
+        "imageNotice": "通用列車示意圖，並非實車照片",
+        "sections": [
+          {
+            "heading": "品川—青森夜行與冬季草津日間班次",
+            "paragraphs": [
+              "夜行首班預定 2027 年 4 月 16 日由品川開往青森，行經上越線與羽越本線。基本規劃為每週 2 個往返，出發日以官方月曆為準。",
+              "往青森：品川 20:48 出發、青森次日 09:28 抵達（12 小時 40 分）。品川、東京、上野、大宮、高崎僅供上車。秋田、弘前、新青森、青森僅供下車。",
+              "往品川：青森 16:09 出發、品川次日 06:58 抵達（14 小時 49 分）。青森、新青森、弘前、秋田僅供上車。大宮、上野、東京、品川僅供下車。此方向不停高崎。",
+              "冬季「品川—長野原草津口」是另一個日間服務計畫，預定 2027 年 12 月以後開行。日間詳細時刻、票價和購票安排仍待官方公布。"
+            ],
+            "links": []
+          },
+          {
+            "heading": "如何抽籤、選房及付款",
+            "paragraphs": [
+              "夜行以 JR 東日本 View Tourism & Sales 的旅行商品販售。新版預約網站預計 2027 年 2 月 1 日開放，4 月出發班次的申請時間為 2 月 8 日 14:00 至 2 月 14 日 23:59（日本時間）。先申請抽籤，等候電郵通知，中籤後於指定期間刷卡完成手續。乘車時出示數位乘車證。新版網站開放前，請從列車官方頁查閱購票公告。",
+              "成人每人公告例：自品川至高崎一帶搭往秋田或反方向的適用單程，標準包廂 ¥29,000、高級包廂 ¥35,000。弘前至青森區間相應為 ¥31,000／¥37,000。2 人房不接受單人使用。4 人房不能由 1–2 人使用，3 人使用另有價格。商品含列車運費、相關費用及 ¥1,000 NewDays 購物券。早餐券、目的地體驗等依選項另收。",
+              "上述為符合房型人數條件時，每位成人的單程商品價。可放平的是包廂內座席，申請時請選擇旅行商品的 Green 包廂。",
+              "目前尚未核實 JAPAN RAIL PASS 或 JR EAST PASS 能否抵扣旅行商品，請先按公告的旅行商品金額安排預算。"
+            ],
+            "links": []
+          },
+          {
+            "heading": "官方資訊與資料查核",
+            "paragraphs": [
+              "2026 年 12 月 22 日。6 月以後乘車的銷售日程、草津日間班次與海外旅客申請細節，請依後續公告。",
+              "圖片為沿線地區參考景觀，並非新列車實拍。實際車窗景色會隨運行路線、時間與天候而異。"
+            ],
+            "links": [
+              {
+                "label": "查閱班期、價格及抽籤公告",
+                "url": "https://www.jreast.co.jp/railway/joyful/luna_azul.html/"
+              },
+              {
+                "label": "預約網站開放公告",
+                "url": "https://www.jre-vts.com/mt/press_20261215.pdf"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "west-express-ginga",
+          "label": "比較 WEST EXPRESS 銀河"
+        }
+      }
+    },
+    "jr-hokkaido-aoi-hoshi": {
+      "name": "藍星（青い星）",
+      "location": "北海道・旭川、美瑛、富良野",
+      "description": "從旭川經美瑛前往富良野，沿途看丘陵與薰衣草田。JR 北海道藍星預計 2027 年 7 月上旬首發。",
+      "aliases": [
+        "Aoi Hoshi",
+        "Blue Star",
+        "青い星 丘のいろどり",
+        "北海道藍星",
+        "富良野",
+        "美瑛",
+        "Furano",
+        "Biei"
+      ],
+      "route": "夏季：旭川—美瑛—富良野。2028 年起冬季：網走—知床斜里（計畫）。",
+      "operatingHours": "富良野線預定 2027 年 7 月上旬首發，6 月上旬起預定開賣。",
+      "highlights": [
+        "停靠美瑛及薰衣草花田站",
+        "全車 Green 指定席及展望空間"
+      ],
+      "history": "JR 北海道於 2026 年秋季公告，富良野線初次運行由原訂的 2027 年 6 月改至 7 月。",
+      "seo": {
+        "title": "北海道藍星「丘のいろどり」｜富良野、美瑛班次與票價",
+        "description": "JR 北海道藍星預計 2027 年 7 月於富良野線首發。查閱旭川、美瑛、富良野停靠站、Green 指定席票價及售票時程。"
+      },
+      "tripGuide": {
+        "intro": "「藍星」是 JR 北海道由 KiHa 143 型改造的四車編組。車內配置帶桌子的對坐席，各車設有展望空間，適合慢慢欣賞丘陵與十勝岳山脈。富良野線首季販售純乘車方案。如果要在薰衣草花田站或美瑛下車，請先把景點停留時間和後續車票一起排進行程。",
+        "bookingLabel": "查詢運行日、時刻與發售計畫",
+        "bookingUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261028_KO_aoihoshi.pdf",
+        "scheduleLabel": "查看官方時刻與運行日",
+        "scheduleUrl": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261028_KO_aoihoshi.pdf",
+        "sourceUrl": "https://www.jrhokkaido.co.jp/startrain/plan/",
+        "imageNotice": "通用列車示意圖，並非實車照片",
+        "sections": [
+          {
+            "heading": "2027 年 7 月上旬首發計畫",
+            "paragraphs": [
+              "「青い星 丘のいろどり」預計於 2027 年 7 月上旬至 9 月上旬的指定日運行。截至 2026 年 12 月 22 日尚未正式營運，也尚未開賣指定席。早期資料曾列 6 月首發，JR 北海道已改為 7 月。6 月指定日預定由「はまなす」編組的臨時特急「薫風の丘」行駛。",
+              "去程依序停靠旭川、美瑛、美馬牛、上富良野、薰衣草花田、中富良野、富良野，回程反向停靠。營運日規劃每日 2 往返。時刻例：旭川約 09:20 出發、富良野約 10:47 抵達，富良野約 12:00 出發、旭川約 13:25 抵達。全段約 68–89 分鐘，依班次而異。",
+              "網走—知床斜里的「藍星 流氷物語」另列為2028 年起的冬季計畫，2027 年冬季前往道東請另外查現行流冰物語號。"
+            ],
+            "links": []
+          },
+          {
+            "heading": "如何預留票價與購票時間",
+            "paragraphs": [
+              "全車為 Green 指定席，旭川—富良野成人單程公告價 ¥4,880。預定 2027 年 6 月上旬起，依各班次提前一個月售票。短區間票價、實際網路或窗口購票方式，待發售前以官方公布為準。",
+              "持全國版 JAPAN RAIL PASS 也須另外支付藍星的 Green 車廂費。札幌—富良野地區周遊券等的實際出票及補費方式，請另外向官方確認。"
+            ],
+            "links": [
+              {
+                "label": "JAPAN RAIL PASS 適用範圍",
+                "url": "https://japanrailpass.net/about_jrp/vehicle/index.html"
+              }
+            ]
+          },
+          {
+            "heading": "官方資訊與資料查核",
+            "paragraphs": [
+              "2026 年 12 月 22 日。指定席銷售入口、短區間票價及 2028 冬季細節列為後續更新。",
+              "圖片為沿線地區參考景觀，並非新列車實拍。實際車窗景色會隨運行路線、時間與天候而異。"
+            ],
+            "links": [
+              {
+                "label": "查詢運行日、時刻與發售計畫",
+                "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261028_KO_aoihoshi.pdf"
+              },
+              {
+                "label": "查看季節路線與票價",
+                "url": "https://www.jrhokkaido.co.jp/startrain/plan/"
+              }
+            ]
+          }
+        ],
+        "relatedTram": {
+          "id": "jr-hokkaido-akai-hoshi",
+          "label": "比較紅星（赤い星）"
+        }
+      }
+    },
     "hakoneTozanRailway": {
       "name": "箱根登山鐵道",
       "location": "箱根，神奈川縣",

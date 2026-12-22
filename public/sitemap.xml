@@ -1539,4 +1539,85 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://japanluxtrain.com/tram/jr-hokkaido-akai-hoshi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/jr-hokkaido-akai-hoshi" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/tram/jr-hokkaido-akai-hoshi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/jr-hokkaido-akai-hoshi" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/tram/jr-hokkaido-akai-hoshi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/jr-hokkaido-akai-hoshi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/jr-hokkaido-akai-hoshi" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/tram/luna-azul</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/luna-azul" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/tram/luna-azul</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/luna-azul" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/tram/luna-azul</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/luna-azul" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/luna-azul" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/tram/jr-hokkaido-aoi-hoshi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/jr-hokkaido-aoi-hoshi" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/tram/jr-hokkaido-aoi-hoshi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/jr-hokkaido-aoi-hoshi" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/tram/jr-hokkaido-aoi-hoshi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/tram/jr-hokkaido-aoi-hoshi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/tram/jr-hokkaido-aoi-hoshi" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

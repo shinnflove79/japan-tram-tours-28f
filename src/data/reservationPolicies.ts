@@ -45,6 +45,9 @@ export const reservationByEntry: Readonly<Record<string, ReservationPolicy>> = {
   'twilight-express-mizukaze': 'required',
   'hello-kitty-haruka': 'optional',
   'berumonta-train': 'required',
+  'jr-hokkaido-akai-hoshi': 'required',
+  'luna-azul': 'required',
+  'jr-hokkaido-aoi-hoshi': 'required',
 }
 
 export function matchesReservationPolicy(id: string, filter: ReservationPolicy | 'all') {
