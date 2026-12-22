@@ -2,8 +2,7 @@
   <div class="flex flex-col bg-background">
     <HeroSection
       :title="slogan"
-      :subtitle="t('brand.homeSubtitle')"
-      :balance-subtitle="language !== 'en'"
+      :subtitle="subtitle"
       :image-url="homeHero.desktop.src"
       :mobile-background="homeHero.mobile"
       :background-size="homeHero.desktop"
@@ -12,6 +11,9 @@
       <template #title>
         <template v-if="sloganFirstLine"><span class="max-sm:block">{{ sloganFirstLine }}</span><span class="max-sm:block">{{ slogan.slice(sloganFirstLine.length) }}</span></template>
         <span v-else class="max-sm:[text-wrap:balance]">{{ slogan }}</span>
+      </template>
+      <template v-if="subtitleLines.length" #subtitle>
+        <span v-for="(line, index) in subtitleLines" :key="index" class="lg:block"><span v-for="phrase in line" :key="phrase" class="inline-block whitespace-nowrap">{{ phrase }}</span></span>
       </template>
       <template #actions>
         <div class="flex max-w-full flex-wrap justify-center gap-2" data-hero-quick-links>
@@ -146,6 +148,29 @@ import { asSupportedLocale, buildLocalizedRoute } from '@/utils/localeRouting'
 const { locale, t } = useI18n()
 const language = computed(() => asSupportedLocale(locale.value) ?? 'en')
 const slogan = computed(() => t('brand.slogan'))
+const subtitle = computed(() => t('brand.homeSubtitle'))
+const subtitlePhraseEndings = {
+  en: [],
+  ja: [['鉄道を', '探し、'], ['モデルコースと', '鉄道旅ガイドで', '次の旅を', 'しましょう。']],
+  'zh-TW': [['鐵道，', '旅遊攻略', '行程，'], ['出發前', '旅行指南', '準備。']],
+}
+
+const subtitleLines = computed(() => {
+  const lines: string[][] = []
+  let start = 0
+  for (const endings of subtitlePhraseEndings[language.value]) {
+    const line: string[] = []
+    for (const ending of endings) {
+      const index = subtitle.value.indexOf(ending, start)
+      if (index < 0) return []
+      const end = index + ending.length
+      line.push(subtitle.value.slice(start, end))
+      start = end
+    }
+    lines.push(line)
+  }
+  return start === subtitle.value.length ? lines : []
+})
 const sloganFirstLine = computed(() => {
   const firstLine = homeHero.titleFirstLine[language.value]
   return slogan.value.startsWith(firstLine) ? firstLine : ''

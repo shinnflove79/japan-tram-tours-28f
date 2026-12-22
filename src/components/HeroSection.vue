@@ -67,14 +67,12 @@
       <h1 class="mb-4 font-heading text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl" :class="$slots.title && 'max-sm:[text-wrap:balance]'">
         <slot name="title">{{ title }}</slot>
       </h1>
-      <p v-if="subtitle" class="font-body text-lg text-gray-200 sm:text-xl"
-        :class="[
-          $slots.actions ? 'mb-4' : 'mb-8',
-          balanceSubtitle
-            ? 'max-w-xl supports-[text-wrap:balance]:max-w-2xl supports-[text-wrap:balance]:[text-wrap:balance]'
-            : 'max-w-2xl',
-        ]">
-        {{ subtitle }}
+      <p
+        v-if="subtitle"
+        class="max-w-2xl font-body text-lg text-gray-200 sm:text-xl"
+        :class="[$slots.actions ? 'mb-4' : 'mb-8', $slots.subtitle && 'max-lg:[text-wrap:balance]']"
+      >
+        <slot name="subtitle">{{ subtitle }}</slot>
       </p>
       <slot name="actions" />
       <button
@@ -98,7 +96,6 @@ import type { RailPhoto } from '@/data/railPhotos'
 interface Props {
   title: string
   subtitle?: string
-  balanceSubtitle?: boolean
   imageUrl: string
   mobileBackground?: { src: string; media: string }
   backgroundOverlay?: { desktop: string; tablet: string; mobile: string; narrow: string }
