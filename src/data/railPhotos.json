@@ -1902,5 +1902,49 @@
         "height": 720
       }
     }
+  },
+  {
+    "id": "jr-east-satono-ah2",
+    "entryId": "jr-east-satono",
+    "title": "Series HB-E300 AH2 Date-SATONO.jpg",
+    "author": "MaedaAkihiko",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:MaedaAkihiko",
+    "source": "https://commons.wikimedia.org/wiki/File:Series_HB-E300_AH2_Date-SATONO.jpg",
+    "revision": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1276886003",
+    "licenseName": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "captured": "2025-01-25",
+    "showTitleInCredit": true,
+    "copy": {
+      "en": {
+        "alt": "The green and blue two-car Date SATONO running on the Senseki Line",
+        "caption": "Date SATONO bound for Sendai between Hebita and Ishinomaki Ayumino on the Senseki Line (25 January 2025)."
+      },
+      "ja": {
+        "alt": "仙石線を走る緑と青の2両編成「だてSATONO」",
+        "caption": "仙石線の蛇田〜石巻あゆみ野間を走る仙台行き「だてSATONO」（2025年1月25日撮影）。"
+      },
+      "zh-TW": {
+        "alt": "綠藍雙色的伊達 SATONO 雙節列車行駛於仙石線",
+        "caption": "2025 年 1 月 25 日，仙台方向的伊達 SATONO 行駛於仙石線蛇田站與石卷步野站之間。"
+      }
+    },
+    "variants": {
+      "card": {
+        "src": "/images/rail-media/jr-east-satono-ah2-card-v1.webp",
+        "width": 640,
+        "height": 360
+      },
+      "medium": {
+        "src": "/images/rail-media/jr-east-satono-ah2-medium-v1.webp",
+        "width": 960,
+        "height": 540
+      },
+      "detail": {
+        "src": "/images/rail-media/jr-east-satono-ah2-detail-v1.webp",
+        "width": 1280,
+        "height": 720
+      }
+    }
   }
 ]

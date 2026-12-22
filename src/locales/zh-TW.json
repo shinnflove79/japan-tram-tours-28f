@@ -195,6 +195,142 @@
     "copyright": "© {year} Japan Lux Train. All rights reserved."
   },
   "trams": {
+    "jr-east-satono": {
+      "name": "SATONO 觀光列車",
+      "location": "南東北・福島縣、山形縣及宮城縣",
+      "description": "JR 東日本全車指定席的南東北觀光列車。依出遊日期比較會津、仙山線及宮城路線，並查詢預約方式。",
+      "aliases": [
+        "SATONO",
+        "ＳＡＴＯＮＯ",
+        "あいづSATONO",
+        "あいづ SATONO",
+        "いろどりSATONO",
+        "いろどり SATONO",
+        "だてSATONO",
+        "だて SATONO",
+        "だてＳＡＴＯＮＯ",
+        "Aizu SATONO",
+        "Irodori SATONO",
+        "Date SATONO",
+        "Date-SATONO",
+        "會津SATONO",
+        "會津 SATONO",
+        "伊達SATONO",
+        "伊達 SATONO",
+        "仙山線 SATONO",
+        "仙台 女川",
+        "東北觀光列車"
+      ],
+      "route": "依公告日期行駛郡山至喜多方、仙台至山形或仙台至女川。",
+      "operatingHours": "僅於指定日期行駛。冬季伊達 SATONO 已公布至 2027 年 2 月 28 日。",
+      "highlights": [
+        "大車窗的雙節柴油混合動力列車",
+        "附桌的 Green Car 座席",
+        "伊達 SATONO 往返可欣賞不同風景"
+      ],
+      "history": "JR 東日本以 HB-E300 系「リゾートあすなろ」改造，於 2024 年 4 月 6 日開始行駛。",
+      "seo": {
+        "title": "SATONO 觀光列車｜班次、指定席與伊達 SATONO 預約",
+        "description": "比較 JR 東日本 SATONO 的會津、仙山線與宮城路線，查詢行駛日期、指定席費用、伊達 SATONO 預約及鐵路通票用法。"
+      },
+      "tripGuide": {
+        "intro": "SATONO 是具有大車窗的雙節柴油混合動力列車。1 號車為 25 席 Green Car，主要是帶桌的對坐座位，可能與其他旅客併桌。2 號車設有 34 席可後仰的普通車座位。透過「うけとりっぷ」預訂的餐點需另外購買，品項與截止時間依路線及班次而異。",
+        "bookingLabel": "前往 JR 東日本網路訂票",
+        "bookingUrl": "https://www.eki-net.com/jreast-train-reservation/Top/Index",
+        "scheduleLabel": "查詢官方時刻表與行駛日期",
+        "scheduleUrl": "https://www.jreast.co.jp/multi/joyful/satono_timetable.html",
+        "sourceUrl": "https://www.jreast.co.jp/zh-CHT/multi/joyful/satono.html",
+        "sections": [
+          {
+            "heading": "會津 SATONO（あいづSATONO）｜郡山至喜多方",
+            "paragraphs": [
+              "行駛磐越西線，停靠磐梯熱海、豬苗代與會津若松。可從會津若松前往鶴城，或到喜多方品嚐當地拉麵。若要中途下車，先查好後續班車。",
+              "2026 年春夏公告中的班次已結束。截至 2026 年 12 月 22 日，尚未從官方資料確認 2027 年行駛日期。"
+            ],
+            "links": [
+              {
+                "label": "2026 年春季公告（日文 PDF）",
+                "url": "https://www.jreast.co.jp/press/2025/sendai/20260227_s.pdf"
+              },
+              {
+                "label": "2026 年夏季公告（日文 PDF）",
+                "url": "https://www.jreast.co.jp/press/2026/sendai/20260515_s01.pdf"
+              }
+            ]
+          },
+          {
+            "heading": "Irodori SATONO（いろどりSATONO）｜仙台至山形",
+            "paragraphs": [
+              "行駛仙山線，停靠北仙台、作並與山寺。沿途以山林景致為主，若打算下車參訪山寺，請預留步行及搭乘下一班列車的時間。",
+              "2026 年秋季公告所列班次已結束。官方冬季行事曆顯示至 2027 年 2 月沒有此路線班次，下一季請以 JR 東日本公告為準。"
+            ],
+            "links": [
+              {
+                "label": "JR 東日本 2026 年秋季行駛資訊（日文）",
+                "url": "https://media.jreast.co.jp/articles/6686"
+              }
+            ]
+          },
+          {
+            "heading": "伊達 SATONO（だてSATONO）｜仙台至女川",
+            "paragraphs": [
+              "去程 09:57 從仙台出發，12:00 抵達女川，經東北本線、石卷線，停靠松島、小牛田、涌谷與石卷。回程 14:16 從女川出發，16:27 抵達仙台，經石卷線、仙石東北線，停靠石卷、陸前小野與高城町。去程可欣賞鄉間風景，回程可欣賞海岸景色。",
+              "官方公布的冬季行駛日（日本時間）：2026 年 12 月 4–7、11–14、18–20、26–28 日；2027 年 1 月 8–12、15–18、22–25、29–31 日；2 月 1、5–8、11–15、19–23、26–28 日。已過日期僅供參考，行駛異動及空位請查閱官方行事曆。",
+              "預約女川直達仙台的回程時，請在「えきねっと」的「のってたのしい列車」選擇「だてSATONO」。一般轉乘查詢可能顯示需在石卷換車。松島、涌谷、女川、陸前小野及高城町站無法購買指定席票或領取預約車票，請事先取票，或確認所購票種可否使用無紙票。"
+            ],
+            "links": [
+              {
+                "label": "冬季行駛時間及費用（日文 PDF）",
+                "url": "https://www.jreast.co.jp/railway/joyful/inc/pdf/topics20261030-06.pdf"
+              },
+              {
+                "label": "女川回程預約注意事項（日文 PDF）",
+                "url": "https://www.jreast.co.jp/railway/joyful/inc/pdf/topics20261124-01.pdf"
+              }
+            ]
+          },
+          {
+            "heading": "運費、指定席及鐵路通票",
+            "paragraphs": [
+              "已查核的班次，普通車指定席費成人 840 日圓、兒童 420 日圓。Green Car 指定席費成人與兒童均為 2,000 日圓。基本運費另計。三條路線各區間的實際總額尚無法由官方訂票報價確認，購票時請依上下車站、方向及日期查價。",
+              "指定席一般於乘車日前一個月的日本時間 10:00 開售，指定席售票機為 10:10。可透過 JR 東日本網路訂票、日文「えきねっと」或有提供服務的 JR 窗口查詢。含餐旅行商品與預訂餐點另售。",
+              "有效的全國版 JAPAN RAIL PASS 或 JR EAST PASS，可在適用區間預約普通車指定席，搭車前仍須取得座位。全國版 Green Car 通票適用於合資格的 Green Car 座位，使用全國版普通車通票改搭 Green Car 須補付適用費用。JR EAST PASS 涵蓋普通車，Green Car 另行收費。SATONO 的實際補費與購買方式請向 JR 東日本確認。"
+            ],
+            "links": [
+              {
+                "label": "えきねっと觀光列車訂票說明（日文）",
+                "url": "https://www.eki-net.com/top/jrticket/guide/reserve/joyful.html"
+              },
+              {
+                "label": "全國版通票使用規則（英文）",
+                "url": "https://japanrailpass.net/en/use/conditions-for-use/"
+              },
+              {
+                "label": "JR EAST PASS 使用條款（英文）",
+                "url": "https://www.jreast.co.jp/en/multi/pass/eastpass_terms.html"
+              }
+            ]
+          },
+          {
+            "heading": "資料查核日期",
+            "paragraphs": [
+              "2026 年 12 月 22 日（日本時間）。伊達 SATONO 已查到 2027 年 2 月的行駛安排，後續班次請以官方公告為準。"
+            ],
+            "links": [
+              {
+                "label": "JR 東日本 SATONO 繁中指南",
+                "url": "https://www.jreast.co.jp/zh-CHT/multi/joyful/satono.html"
+              },
+              {
+                "label": "官方行駛日曆",
+                "url": "https://www.jreast.co.jp/multi/joyful/satono_timetable.html"
+              }
+            ]
+          }
+        ],
+        "imageNotice": "通用列車示意圖"
+      }
+    },
     "jr-hokkaido-akai-hoshi": {
       "name": "紅星（赤い星）",
       "location": "北海道・札幌、網走、釧路",

@@ -106,7 +106,7 @@ it.each([
     expect(wrapper.find('#featured-routes').exists()).toBe(false)
     expect(wrapper.get('#rail-directory').attributes('open')).toBeDefined()
     const allRoutes = routes()
-    expect(new Set(allRoutes.filter(path => path.startsWith(prefix + '/tram/'))).size).toBe(44)
+    expect(new Set(allRoutes.filter(path => path.startsWith(prefix + '/tram/'))).size).toBe(45)
     await input.setValue(place)
     expect(wrapper.get('#rail-directory').attributes('open')).toBeDefined()
     expect(wrapper.find('#featured-routes').exists()).toBe(false)
@@ -172,3 +172,29 @@ it.each([
     wrapper.unmount()
   }
 })
+
+it.each([['en', ''], ['ja', '/ja'], ['zh-TW', '/zh-tw']] as const)(
+  'finds the single SATONO route by its brand and seasonal services in %s',
+  async (locale, prefix) => {
+    const wrapper = mount(RailwayDirectoryPage, {
+      global: {
+        plugins: [createI18n({ legacy: false, locale, messages: { en, ja, 'zh-TW': zhTW } })],
+        stubs: { RouterLink: RouterLinkStub, HeroSection: true },
+      },
+    })
+    const query = wrapper.get('input[type=search]')
+    try {
+      await wrapper.get('option[value=Tohoku]').setValue()
+      await wrapper.get('option[value=required]').setValue()
+      await wrapper.get('option[value=sightseeing_train]').setValue()
+      for (const keyword of ['SaToNo', 'あいづSATONO', 'いろどりSATONO', 'だてSATONO']) {
+        await query.setValue(keyword)
+        const links = wrapper.get('#rail-directory').findAllComponents(RouterLinkStub)
+        expect(links.map((link: { props: (key: 'to') => string | { path?: string } }) => routePath(link.props('to'))))
+          .toEqual([prefix + '/tram/jr-east-satono'])
+      }
+    } finally {
+      wrapper.unmount()
+    }
+  },
+)

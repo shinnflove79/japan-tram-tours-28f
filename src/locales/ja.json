@@ -195,6 +195,140 @@
     "copyright": "© {year} Japan Lux Train. All rights reserved."
   },
   "trams": {
+    "jr-east-satono": {
+      "name": "SATONO（さとの）",
+      "location": "南東北・福島県／山形県／宮城県",
+      "description": "JR東日本の全車指定席の観光列車。会津・仙山線・宮城の3ルートから、旅行日と目的地に合う便を確認できます。",
+      "aliases": [
+        "SATONO",
+        "ＳＡＴＯＮＯ",
+        "あいづSATONO",
+        "あいづ SATONO",
+        "いろどりSATONO",
+        "いろどり SATONO",
+        "だてSATONO",
+        "だて SATONO",
+        "だてＳＡＴＯＮＯ",
+        "Aizu SATONO",
+        "Irodori SATONO",
+        "Date SATONO",
+        "Date-SATONO",
+        "さとの",
+        "サトノ",
+        "郡山 喜多方",
+        "仙台 女川",
+        "仙台 山形 観光列車"
+      ],
+      "route": "運転日によって郡山〜喜多方、仙台〜山形、仙台〜女川のいずれか。",
+      "operatingHours": "指定日のみ運転。今冬のだてSATONOは2027年2月28日までの設定日。",
+      "highlights": [
+        "大きな窓の2両編成ディーゼルハイブリッド車",
+        "テーブル付きのグリーン車",
+        "往復で異なるだてSATONOの車窓"
+      ],
+      "history": "HB-E300系「リゾートあすなろ」を改造し、2024年4月6日に運行を開始しました。",
+      "seo": {
+        "title": "SATONO（さとの）｜運転日・指定席・だてSATONOの予約",
+        "description": "JR東日本の観光列車SATONO。会津・仙山線・宮城の3ルート、運転日、指定席料金、だてSATONOの予約方法を案内します。"
+      },
+      "tripGuide": {
+        "intro": "SATONOは大きな窓を備えた2両編成のディーゼルハイブリッド車です。1号車はテーブル付きボックス席を中心としたグリーン車25席で、相席になることがあります。2号車はリクライニング式の普通車34席です。「うけとりっぷ」の食事は別予約で、商品や締切は区間・運転日によって異なります。",
+        "bookingLabel": "えきねっとで指定席を予約",
+        "bookingUrl": "https://www.eki-net.com/top/jrticket/guide/reserve/joyful.html",
+        "scheduleLabel": "公式の運転日・時刻表を確認",
+        "scheduleUrl": "https://www.jreast.co.jp/multi/joyful/satono_timetable.html",
+        "sourceUrl": "https://www.jreast.co.jp/railway/joyful/satono.html",
+        "sections": [
+          {
+            "heading": "あいづSATONO｜郡山〜喜多方",
+            "paragraphs": [
+              "磐越西線の郡山〜喜多方を結び、磐梯熱海・猪苗代・会津若松に停車します。鶴ヶ城へは会津若松、ラーメンを楽しむなら喜多方が下車の目安です。途中下車する場合は後続列車を先に確認してください。",
+              "2026年の春・夏は設定日に運転されました。この日程は終了しており、2026年12月22日の確認時点で2027年の設定日は確認できていません。"
+            ],
+            "links": [
+              {
+                "label": "2026年春の運行案内（PDF）",
+                "url": "https://www.jreast.co.jp/press/2025/sendai/20260227_s.pdf"
+              },
+              {
+                "label": "2026年夏の臨時列車（PDF）",
+                "url": "https://www.jreast.co.jp/press/2026/sendai/20260515_s01.pdf"
+              }
+            ]
+          },
+          {
+            "heading": "いろどりSATONO｜仙台〜山形",
+            "paragraphs": [
+              "仙山線の仙台〜山形を結び、北仙台・作並・山寺に停車します。山あいの車窓を楽しめるコースで、山寺に立ち寄る場合は参拝と次の列車に必要な時間を見込んでください。",
+              "2026年秋の設定日は終了しました。公式カレンダーでは2027年2月までの冬季に設定がありません。次期の運転日は公式発表をご確認ください。"
+            ],
+            "links": [
+              {
+                "label": "JR東日本の2026年秋の運行案内",
+                "url": "https://media.jreast.co.jp/articles/6686"
+              }
+            ]
+          },
+          {
+            "heading": "だてSATONO｜仙台〜女川",
+            "paragraphs": [
+              "往路は仙台09:57発・女川12:00着。東北本線・石巻線経由で、松島・小牛田・涌谷・石巻に停車します。復路は女川14:16発・仙台16:27着。石巻線・仙石東北ライン経由で、石巻・陸前小野・高城町に停車します。往路は里山、復路は海辺の車窓が楽しめます。",
+              "公表済みの冬季運転日（日本時間）は、2026年12月4〜7日、11〜14日、18〜20日、26〜28日。2027年1月8〜12日、15〜18日、22〜25日、29〜31日。2月1日、5〜8日、11〜15日、19〜23日、26〜28日です。終了日は参考として記載しています。変更や空席は公式カレンダーでご確認ください。",
+              "女川発仙台行を直通で予約するには、えきねっとの「のってたのしい列車」から「だてSATONO」を選びます。通常の検索では石巻での乗換が表示されることがあります。松島・涌谷・女川・陸前小野・高城町では指定席券の購入・受取ができません。発券できる駅で先に受け取るか、予約がチケットレスに対応するかご確認ください。"
+            ],
+            "links": [
+              {
+                "label": "冬季の運転日・時刻・料金（PDF）",
+                "url": "https://www.jreast.co.jp/railway/joyful/inc/pdf/topics20261030-06.pdf"
+              },
+              {
+                "label": "女川発仙台行の予約時の注意（PDF）",
+                "url": "https://www.jreast.co.jp/railway/joyful/inc/pdf/topics20261124-01.pdf"
+              }
+            ]
+          },
+          {
+            "heading": "運賃・指定席・鉄道パス",
+            "paragraphs": [
+              "確認した運行では、普通車指定席料金はおとな840円、こども420円。グリーン車指定席料金はおとな・こどもともに2,000円です。別途乗車券が必要です。3ルートの区間別総額は公式の予約見積もりで確認できていないため、購入時に乗降駅、方向、日付を指定して確認してください。",
+              "指定席は原則、乗車日の1か月前の日本時間10:00から発売されます。指定席券売機は10:10からです。えきねっと、JR-EAST Train Reservation、対応するJR窓口で確認できます。食事付き旅行商品と事前注文の食事は別売りです。",
+              "全国版JAPAN RAIL PASSとJR EAST PASSは対象区間の普通車指定席に利用できます。事前に座席の指定を受けてください。全国版のグリーン車用パスは対象のグリーン車に利用でき、普通車用でグリーン車を使う場合は所定の追加料金が必要です。JR EAST PASSは普通車が対象で、グリーン車は別料金です。SATONOでの追加額と購入窓口はJR東日本でご確認ください。"
+            ],
+            "links": [
+              {
+                "label": "えきねっとの利用案内",
+                "url": "https://www.eki-net.com/top/jrticket/guide/reserve/joyful.html"
+              },
+              {
+                "label": "全国版パスの利用規則",
+                "url": "https://japanrailpass.net/use/conditions-for-use/"
+              },
+              {
+                "label": "JR EAST PASSの利用条件（英語）",
+                "url": "https://www.jreast.co.jp/en/multi/pass/eastpass_terms.html"
+              }
+            ]
+          },
+          {
+            "heading": "確認日",
+            "paragraphs": [
+              "2026年12月22日（日本時間）。公式カレンダーで確認しただてSATONOの運転日は2027年2月までです。以降は公式発表をご確認ください。"
+            ],
+            "links": [
+              {
+                "label": "JR東日本 SATONO 公式ページ",
+                "url": "https://www.jreast.co.jp/railway/joyful/satono.html"
+              },
+              {
+                "label": "運転日カレンダー",
+                "url": "https://www.jreast.co.jp/multi/joyful/satono_timetable.html"
+              }
+            ]
+          }
+        ],
+        "imageNotice": "鉄道車両のイメージイラスト"
+      }
+    },
     "jr-hokkaido-akai-hoshi": {
       "name": "赤い星",
       "location": "北海道・札幌、網走、釧路",

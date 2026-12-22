@@ -1,4 +1,4 @@
-﻿import type { BookingType, TramCategory } from '@/types/tram'
+import type { BookingType, TramCategory } from '@/types/tram'
 
 export const tramIds = [
   'hakone-tozan',
@@ -45,6 +45,7 @@ export const tramIds = [
   'jr-hokkaido-akai-hoshi',
   'luna-azul',
   'jr-hokkaido-aoi-hoshi',
+  'jr-east-satono',
 ]
 
 export interface TramBasic {
@@ -556,6 +557,16 @@ export const trams: RailContentBasic[] = [
     region: 'Hokkaido',
     company: 'JR Hokkaido',
     sourceUrl: 'https://www.jrhokkaido.co.jp/startrain/plan/',
+    category: 'sightseeing_train',
+    bookingType: 'jr_site',
+  },
+  {
+    id: 'jr-east-satono',
+    yearEstablished: 2024,
+    imageUrl: '/images/trams/rail-illustration.png',
+    region: 'Tohoku',
+    company: 'JR East',
+    sourceUrl: 'https://www.jreast.co.jp/railway/joyful/satono.html',
     category: 'sightseeing_train',
     bookingType: 'jr_site',
   },

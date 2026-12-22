@@ -16,6 +16,12 @@
 - 正式域 186 页均为 HTTP 200，铁路 44 组、Sitemap 180 条，6 个既有 noindex。237 项单测、类型检查和双模式构建沿用获批候选证据。正式域 canonical、hreflang、robots 和 GA4 同意、拒绝、撤回及 SPA 导航通过。合成统计请求已拦截，固定预览保持双重 noindex 与统计隔离。
 - 三套沿线参考景观的原件、文件级许可、裁切及 SHA-256 和各阶段证据归档于 `D:/Backups/JapanLuxTrain-New-Trains-PhaseD-20261222-JST/`。纯文档结项提交使用 [CF-Pages-Skip]，生产 SHA 以本表为准。复核窗口见 [ROADMAP.md](ROADMAP.md)。
 
+## 2026-12-22 · SATONO 三语候选
+
+- SATONO（さとの）调查获批后进入三语实施。使用一个稳定详情 ID，区分会津、仙山线与宫城冬季三条线路。归入东北地区、观光列车及必须预约。
+- 候选预期 45 组铁路、189 页、183 条 Sitemap URL、6 个既有正式 noindex 页面。图片采用 MaedaAkihiko 的 2025 年 CC0 实车照片，留存原件、许可证及裁切证据。正式生产以上表为准，待非生产预览审核和独立发布授权。
+- 复核官方后续季节运行日、具体区间总票价及 JR EAST PASS 乘坐 Green Car 的 SATONO 专项补费。禁止将已过期时刻列为可预约。
+
 ## Phase 10-G 结项（历史）
 
 **Phase 10-G 全部产品任务及生产验收已完成，无剩余阻断性开发任务。** 正式验收基线为 177 页、171 条 Sitemap、6 个既有 noindex 页面。摘要修正已正式上线，未触发回滚。

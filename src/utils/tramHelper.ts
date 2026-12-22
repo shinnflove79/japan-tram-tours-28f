@@ -64,6 +64,7 @@ const tramKeyMap: Record<string, keyof typeof enMessages['trams']> = {
   'jr-hokkaido-akai-hoshi': 'jr-hokkaido-akai-hoshi',
   'luna-azul': 'luna-azul',
   'jr-hokkaido-aoi-hoshi': 'jr-hokkaido-aoi-hoshi',
+  'jr-east-satono': 'jr-east-satono',
 }
 
 export function getRailContentWithTranslations(id: string, locale: string): Tram | TransportGuide | undefined {

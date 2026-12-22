@@ -195,6 +195,139 @@
     "copyright": "© {year} Japan Lux Train. All rights reserved."
   },
   "trams": {
+    "jr-east-satono": {
+      "name": "SATONO Sightseeing Train",
+      "location": "Southern Tohoku · Fukushima, Yamagata and Miyagi",
+      "description": "JR East’s all-reserved sightseeing train runs different routes by season. Compare Aizu, Irodori and Date SATONO before booking.",
+      "aliases": [
+        "SATONO",
+        "ＳＡＴＯＮＯ",
+        "あいづSATONO",
+        "あいづ SATONO",
+        "いろどりSATONO",
+        "いろどり SATONO",
+        "だてSATONO",
+        "だて SATONO",
+        "だてＳＡＴＯＮＯ",
+        "Aizu SATONO",
+        "Irodori SATONO",
+        "Date SATONO",
+        "Date-SATONO",
+        "Satono train",
+        "Sendai Onagawa",
+        "Koriyama Kitakata",
+        "Sendai Yamagata scenic train"
+      ],
+      "route": "Koriyama–Kitakata, Sendai–Yamagata or Sendai–Onagawa, depending on the schedule.",
+      "operatingHours": "Selected dates only. Date SATONO’s published winter schedule runs through 28 February 2027.",
+      "highlights": [
+        "Two-car diesel hybrid with large windows",
+        "Green Car seats with tables",
+        "Different scenery on the two Date SATONO journeys"
+      ],
+      "history": "SATONO entered service on 6 April 2024, using a refurbished HB-E300 series Resort Asunaro trainset.",
+      "seo": {
+        "title": "SATONO Train Guide: Routes, Tickets & Date SATONO",
+        "description": "Compare JR East’s Aizu, Irodori and Date SATONO routes. Check scheduled dates, reserved-seat fees, booking and rail pass coverage."
+      },
+      "tripGuide": {
+        "intro": "JR East’s SATONO has two diesel-hybrid cars with large windows. Car 1 has 25 reserved Green Car seats, mainly in groups around tables. You may share a table. Car 2 has 34 reclining seats in ordinary class. Meals offered through Uketorip are booked separately and vary by route and date.",
+        "bookingLabel": "Book with JR-EAST Train Reservation",
+        "bookingUrl": "https://www.eki-net.com/jreast-train-reservation/Top/Index",
+        "scheduleLabel": "Check operating dates and timetables",
+        "scheduleUrl": "https://www.jreast.co.jp/multi/joyful/satono_timetable.html",
+        "sourceUrl": "https://www.jreast.co.jp/en/multi/joyful/satono.html",
+        "sections": [
+          {
+            "heading": "Aizu SATONO · Koriyama to Kitakata",
+            "paragraphs": [
+              "The Ban’etsu West Line service stops at Bandai-Atami, Inawashiro and Aizu-Wakamatsu. Get off at Aizu-Wakamatsu to visit Tsuruga Castle, or continue to Kitakata for a ramen stop. Check onward trains if you leave SATONO partway through the trip.",
+              "JR East ran Aizu SATONO on selected dates in spring and summer 2026. Those dates have passed. No 2027 dates were confirmed in the official sources checked on 22 December 2026."
+            ],
+            "links": [
+              {
+                "label": "2026 spring announcement (Japanese PDF)",
+                "url": "https://www.jreast.co.jp/press/2025/sendai/20260227_s.pdf"
+              },
+              {
+                "label": "2026 summer announcement (Japanese PDF)",
+                "url": "https://www.jreast.co.jp/press/2026/sendai/20260515_s01.pdf"
+              }
+            ]
+          },
+          {
+            "heading": "Irodori SATONO · Sendai to Yamagata",
+            "paragraphs": [
+              "The Senzan Line service stops at Kita-Sendai, Sakunami and Yamadera. It is an option for mountain scenery and a visit to Yamadera if the timetable allows enough time.",
+              "The published autumn 2026 service has ended. The winter calendar lists no Irodori service through February 2027. Check JR East for the next season’s dates."
+            ],
+            "links": [
+              {
+                "label": "JR East’s autumn 2026 service guide (Japanese)",
+                "url": "https://media.jreast.co.jp/articles/6686"
+              }
+            ]
+          },
+          {
+            "heading": "Date SATONO · Sendai to Onagawa",
+            "paragraphs": [
+              "The outward train leaves Sendai at 09:57 and reaches Onagawa at 12:00 via the Tohoku Main and Ishinomaki lines, stopping at Matsushima, Kogota, Wakuya and Ishinomaki. The return leaves Onagawa at 14:16 and reaches Sendai at 16:27 via the Ishinomaki Line and Senseki-Tohoku Line, stopping at Ishinomaki, Rikuzen-Ono and Takagimachi. The two routes offer different inland and coastal scenery.",
+              "Published winter dates in Japan time: December 2026, 4–7, 11–14, 18–20 and 26–28. January 2027, 8–12, 15–18, 22–25 and 29–31. February 2027, 1, 5–8, 11–15, 19–23 and 26–28. Earlier dates are listed for reference. Check the official calendar for changes and seat availability.",
+              "For the direct Onagawa–Sendai return, choose Date SATONO under Joyful Trains on Eki-net. An ordinary journey search may show a transfer at Ishinomaki. You cannot buy a reserved-seat ticket or collect a booking at Matsushima, Wakuya, Onagawa, Rikuzen-Ono or Takagimachi. Arrange ticket collection in advance or check whether your booking supports ticketless travel."
+            ],
+            "links": [
+              {
+                "label": "Date SATONO winter timetable and fares (Japanese PDF)",
+                "url": "https://www.jreast.co.jp/railway/joyful/inc/pdf/topics20261030-06.pdf"
+              },
+              {
+                "label": "JR East’s return booking notice (Japanese PDF)",
+                "url": "https://www.jreast.co.jp/railway/joyful/inc/pdf/topics20261124-01.pdf"
+              }
+            ]
+          },
+          {
+            "heading": "Fares, seat reservations and rail passes",
+            "paragraphs": [
+              "For the published services, the ordinary reserved-seat fee is ¥840 for an adult or ¥420 for a child. The Green Car reserved-seat fee is ¥2,000 per person for adults and children. The base fare is separate. Exact totals for the three routes could not be verified against official booking quotes, so check the fare for your chosen stations, direction and date before buying.",
+              "Seats generally open one month before departure at 10:00 Japan time (10:10 at designated ticket machines). Use JR-EAST Train Reservation, Eki-net or a staffed JR ticket office. Restaurant packages and preordered meals are sold separately.",
+              "A valid nationwide JAPAN RAIL PASS or JR EAST PASS covers ordinary seating within its eligible area, with a seat reservation still required. The nationwide Green Car Pass covers eligible Green Car seats. An Ordinary nationwide pass needs the applicable supplement for Green Car. JR EAST PASS covers ordinary class and JR East charges separately for Green Car service. Confirm the SATONO-specific charge and purchase channel with JR East before choosing Car 1."
+            ],
+            "links": [
+              {
+                "label": "Eki-net’s Joyful Trains guide (Japanese)",
+                "url": "https://www.eki-net.com/top/jrticket/guide/reserve/joyful.html"
+              },
+              {
+                "label": "Nationwide JAPAN RAIL PASS conditions",
+                "url": "https://japanrailpass.net/en/use/conditions-for-use/"
+              },
+              {
+                "label": "JR EAST PASS terms",
+                "url": "https://www.jreast.co.jp/en/multi/pass/eastpass_terms.html"
+              }
+            ]
+          },
+          {
+            "heading": "Last checked",
+            "paragraphs": [
+              "22 December 2026 (Japan time). The official calendar lists Date SATONO through February 2027. No later dates are assumed."
+            ],
+            "links": [
+              {
+                "label": "JR East SATONO guide",
+                "url": "https://www.jreast.co.jp/en/multi/joyful/satono.html"
+              },
+              {
+                "label": "Official calendar",
+                "url": "https://www.jreast.co.jp/multi/joyful/satono_timetable.html"
+              }
+            ]
+          }
+        ],
+        "imageNotice": "Generic train illustration"
+      }
+    },
     "jr-hokkaido-akai-hoshi": {
       "name": "Akai Hoshi (Red Star)",
       "location": "Hokkaido · Sapporo, Abashiri and Kushiro",

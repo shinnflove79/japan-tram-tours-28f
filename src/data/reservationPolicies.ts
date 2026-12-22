@@ -48,6 +48,7 @@ export const reservationByEntry: Readonly<Record<string, ReservationPolicy>> = {
   'jr-hokkaido-akai-hoshi': 'required',
   'luna-azul': 'required',
   'jr-hokkaido-aoi-hoshi': 'required',
+  'jr-east-satono': 'required',
 }
 
 export function matchesReservationPolicy(id: string, filter: ReservationPolicy | 'all') {

@@ -15,8 +15,10 @@ const locales = ['en', 'ja', 'zh-TW'] as const
 
 describe('new sightseeing train entries', () => {
   it('registers all three routes once, in editorial order', () => {
-    expect(new Set(tramIds).size).toBe(44)
-    expect(tramIds.slice(-3)).toEqual(entries.map(([id]) => id))
+    expect(new Set(tramIds).size).toBe(tramIds.length)
+    const first = tramIds.indexOf(entries[0][0])
+    expect(first).toBeGreaterThanOrEqual(0)
+    expect(tramIds.slice(first, first + entries.length)).toEqual(entries.map(([id]) => id))
   })
 
   it.each(locales)('publishes localized content, related routes and distinct share assets in %s', (locale) => {
