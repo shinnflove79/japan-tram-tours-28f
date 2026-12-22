@@ -6,11 +6,17 @@
 
 | 记录 | Git SHA | Cloudflare 生产部署 | 完成时间（JST） |
 | --- | --- | --- | --- |
-| 当前生产 · SATONO 正式发布 | `1e5bc96978660098782b99bcddced7a320e5f5cb` | [cb636933-7aaf-4a36-8878-756a1dd8674b](https://cb636933.japan-tram-tours-28f.pages.dev/) | 2026-12-22 14:57:12 |
-| 稳定回滚目标 · 新观光列车收录 D 阶段 | `b1714dc80c2c754fe66419a4ddac72535e57e103` | [2fd4693b-d1bd-493f-bb03-a131791a7437](https://2fd4693b.japan-tram-tours-28f.pages.dev/) | 2026-12-22 10:43:21 |
+| 当前生产 · SATONO 日语标题一致性 | `ac44876a79012855588edd2e2581c84d2d9fe59e` | [782801b9-b1b2-45bc-9fff-69a8a69fd275](https://782801b9.japan-tram-tours-28f.pages.dev/) | 2026-12-22 15:17:30 |
+| 稳定回滚目标 · SATONO 首发版本 | `1e5bc96978660098782b99bcddced7a320e5f5cb` | [cb636933-7aaf-4a36-8878-756a1dd8674b](https://cb636933.japan-tram-tours-28f.pages.dev/) | 2026-12-22 14:57:12 |
+| 新观光列车收录 D 阶段 · 历史版本 | `b1714dc80c2c754fe66419a4ddac72535e57e103` | [2fd4693b-d1bd-493f-bb03-a131791a7437](https://2fd4693b.japan-tram-tours-28f.pages.dev/) | 2026-12-22 10:43:21 |
 | Hero 摘要语义断行 · 历史版本 | `a606ac1ce2e4e8e54b96c65198f8f6ca08e6422f` | [80013aaf-48e7-4ab1-b21f-26b81d2b02ae](https://80013aaf.japan-tram-tours-28f.pages.dev/) | 2026-12-22 09:34:06 |
 | Phase 10-G 主发布 · 历史版本 | `2533f16ddb86fa4413c23a593bfd6e082690ad8e` | [669ce5d6-66bf-4e0e-b9c5-d2a57686df16](https://669ce5d6.japan-tram-tours-28f.pages.dev/) | 2026-12-21 14:53:49 |
 | Phase 10-F-R1 · 10-G 启动时的历史基线 | `32ddffcf67f1ecef3b5ea6d3212bc504a57478ee` | [2ab9c65a-d439-4067-8a31-c1b00322ce0b](https://2ab9c65a.japan-tram-tours-28f.pages.dev/) | 2026-12-19 20:31:04 |
+
+- SATONO 日语标题一致性修复正式上线。日语目录卡片、详情 Hero 和正文标题读取同组数据，主标题为「SATONO」，副标题为「SATONO（さとの）」。原 SATONO Hero 专用分支已移除，既有搜索匹配和英繁显示保持原样。
+- 未改变图片、正文、SEO 或目录基线。生产验收通过 45 组铁路、189 页 HTTP 200、183 条 Sitemap、6 个既有 noindex。GA4 同意、拒绝、撤回和 SPA 去重通过，固定预览保持双重 noindex 与统计隔离。归档位于 `D:/Backups/JapanLuxTrain-SATONO-Title-Consistency-Production-20261222-JST/`。
+
+### SATONO 首发验收（历史）
 
 - SATONO 三语详情正式上线。一个稳定铁路 ID 承载会津、仙山线和宫城冬季路线，三语目录支持路线别名。日语主标题为 SATONO，副标题保留「SATONO（さとの）」。
 - 正式域核验 45 组铁路、189 页 HTTP 200、183 条 Sitemap、6 个既有 noindex。三语详情、目录和首页、图片许可、官方入口、GA4 同意及撤回通过。固定预览保持双重 noindex 与统计隔离。
