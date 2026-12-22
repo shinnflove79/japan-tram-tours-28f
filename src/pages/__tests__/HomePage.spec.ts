@@ -148,3 +148,27 @@ it('renders optional guide covers with responsive variants and the existing lice
     wrapper.unmount()
   }
 })
+
+it.each([
+  ['en', '', 'Tohoku'],
+  ['ja', '/ja', '東北'],
+  ['zh-TW', '/zh-tw', '東北地方'],
+] as const)('renders the Luna Azul region heading and filter label in %s', (locale, prefix, region) => {
+  const wrapper = mount(RailwayDirectoryPage, {
+    global: {
+      plugins: [createI18n({ legacy: false, locale, messages: { en, ja, 'zh-TW': zhTW } })],
+      stubs: { RouterLink: RouterLinkStub, HeroSection: true },
+    },
+  })
+
+  try {
+    const link = wrapper.get('#rail-directory').findAllComponents(RouterLinkStub)
+      .find((candidate: { props: (key: 'to') => string | { path?: string } }) => routePath(candidate.props('to')) === prefix + '/tram/luna-azul')
+    const heading = link?.element.closest('article')?.parentElement?.previousElementSibling
+    expect(heading?.tagName).toBe('H2')
+    expect(heading?.textContent?.trim()).toBe(region)
+    expect(wrapper.get('#route-explorer option[value="Tohoku"]').text()).toBe(region)
+  } finally {
+    wrapper.unmount()
+  }
+})
