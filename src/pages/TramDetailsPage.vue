@@ -1,7 +1,7 @@
 <template>
   <div v-if="tram" class="min-h-screen flex flex-col bg-background">
     <HeroSection
-      :title="conanDetails?.heading ?? tram.name"
+      :title="heroTitle"
       :subtitle="tram.nameJa"
       :imageUrl="tram.illustration?.src ?? tram.imageUrl"
       :photo="getRailPhoto(tram.id, locale)"
@@ -239,6 +239,13 @@ const conanDetails = computed(() => {
     themeLaunchLabel: t(`${copy}.themeLaunchLabel`),
     imageNotice: t(`${copy}.imageNotice`),
   }
+})
+
+const heroTitle = computed(() => {
+  if (locale.value === 'ja' && tram.value?.id === 'jr-east-satono') {
+    return t('trams.jr-east-satono.detailHeading')
+  }
+  return conanDetails.value?.heading ?? tram.value?.name ?? ''
 })
 
 const conanBookingUrls: Record<string, string> = {
