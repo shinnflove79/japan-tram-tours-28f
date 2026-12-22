@@ -31,8 +31,8 @@
 
 1. `prebuild` 运行 [generate-seo.mjs](../scripts/generate-seo.mjs)，从列车 ID、文章 slug 和基础页面生成 `public/sitemap.xml` 与 `public/robots.txt`。
 2. `build` 并行执行类型检查和 Vite 打包，静态资源进入 `dist/`。
-3. `postbuild` 运行 [prerender-pages.mjs](../scripts/prerender-pages.mjs)，以 Vite SSR 预渲染正文与内链，生成三语 metadata。每语 9 个固定页面、44 个铁路或交通指南详情、6 个旅行指南文章、3 个旅游攻略文章，共 186 页。正式 Sitemap 180 条，`/gallery` 与 `/image-credits` 三语共 6 页 noindex。固定预览有 HTTP 和 HTML 双重 noindex，并保持 GA4 隔离；正式域按用户同意加载统计。首页 `/` 对应 `dist/index.html`，`/zh-tw/tram/enoden` 对应 `dist/zh-tw/tram/enoden.html`。
-4. [Pages Function](../functions/%5B%5Bpath%5D%5D.js) 处理可识别的旧入口，将其余请求交给 Pages 静态路由。Pages 匹配无扩展名的路径与相应 `.html`，未匹配目标返回构建生成的顶层 `404.html`。该错误页独立于 186 个规范页面。生产后台配置及发布方式见 [RELEASE.md](RELEASE.md)。
+3. `postbuild` 运行 [prerender-pages.mjs](../scripts/prerender-pages.mjs)，以 Vite SSR 预渲染正文与内链，生成三语 metadata。每语 9 个固定页面、45 个铁路或交通指南详情、6 个旅行指南文章、3 个旅游攻略文章，共 189 页。正式 Sitemap 183 条，`/gallery` 与 `/image-credits` 三语共 6 页 noindex。固定预览有 HTTP 和 HTML 双重 noindex，并保持 GA4 隔离；正式域按用户同意加载统计。首页 `/` 对应 `dist/index.html`，`/zh-tw/tram/enoden` 对应 `dist/zh-tw/tram/enoden.html`。
+4. [Pages Function](../functions/%5B%5Bpath%5D%5D.js) 处理可识别的旧入口，将其余请求交给 Pages 静态路由。Pages 匹配无扩展名的路径与相应 `.html`，未匹配目标返回构建生成的顶层 `404.html`。该错误页独立于 189 个规范页面。生产后台配置及发布方式见 [RELEASE.md](RELEASE.md)。
 
 新增内容时，保持稳定 ID/slug，核对三语内容映射、图片路径及生成结果。公开 URL 的新增与变更按 [SEO.md](SEO.md) 和阶段范围审批。
 

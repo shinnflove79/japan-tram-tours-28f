@@ -2,25 +2,26 @@
 
 > 首段记录当前生产与回滚基线。下方历史阶段按当时口径保留。
 
-## 当前生产与新观光列车收录结项
+## 当前生产与 SATONO 收录结项
 
 | 记录 | Git SHA | Cloudflare 生产部署 | 完成时间（JST） |
 | --- | --- | --- | --- |
-| 当前生产 · 新观光列车收录 D 阶段 | `b1714dc80c2c754fe66419a4ddac72535e57e103` | [2fd4693b-d1bd-493f-bb03-a131791a7437](https://2fd4693b.japan-tram-tours-28f.pages.dev/) | 2026-12-22 10:43:21 |
-| 稳定回滚目标 · Hero 摘要语义断行 | `a606ac1ce2e4e8e54b96c65198f8f6ca08e6422f` | [80013aaf-48e7-4ab1-b21f-26b81d2b02ae](https://80013aaf.japan-tram-tours-28f.pages.dev/) | 2026-12-22 09:34:06 |
+| 当前生产 · SATONO 正式发布 | `1e5bc96978660098782b99bcddced7a320e5f5cb` | [cb636933-7aaf-4a36-8878-756a1dd8674b](https://cb636933.japan-tram-tours-28f.pages.dev/) | 2026-12-22 14:57:12 |
+| 稳定回滚目标 · 新观光列车收录 D 阶段 | `b1714dc80c2c754fe66419a4ddac72535e57e103` | [2fd4693b-d1bd-493f-bb03-a131791a7437](https://2fd4693b.japan-tram-tours-28f.pages.dev/) | 2026-12-22 10:43:21 |
+| Hero 摘要语义断行 · 历史版本 | `a606ac1ce2e4e8e54b96c65198f8f6ca08e6422f` | [80013aaf-48e7-4ab1-b21f-26b81d2b02ae](https://80013aaf.japan-tram-tours-28f.pages.dev/) | 2026-12-22 09:34:06 |
 | Phase 10-G 主发布 · 历史版本 | `2533f16ddb86fa4413c23a593bfd6e082690ad8e` | [669ce5d6-66bf-4e0e-b9c5-d2a57686df16](https://669ce5d6.japan-tram-tours-28f.pages.dev/) | 2026-12-21 14:53:49 |
 | Phase 10-F-R1 · 10-G 启动时的历史基线 | `32ddffcf67f1ecef3b5ea6d3212bc504a57478ee` | [2ab9c65a-d439-4067-8a31-c1b00322ce0b](https://2ab9c65a.japan-tram-tours-28f.pages.dev/) | 2026-12-19 20:31:04 |
+
+- SATONO 三语详情正式上线。一个稳定铁路 ID 承载会津、仙山线和宫城冬季路线，三语目录支持路线别名。日语主标题为 SATONO，副标题保留「SATONO（さとの）」。
+- 正式域核验 45 组铁路、189 页 HTTP 200、183 条 Sitemap、6 个既有 noindex。三语详情、目录和首页、图片许可、官方入口、GA4 同意及撤回通过。固定预览保持双重 noindex 与统计隔离。
+- 沿用收录候选 240 项单测及标题修正 17 项定向回归，正式模式构建通过。发布记录、原件、CC0 证据、图片及运营复核节点归档于 `D:/Backups/JapanLuxTrain-SATONO-Production-20261222-JST/`。后续复核见 [ROADMAP.md](ROADMAP.md)。
+
+## 新观光列车首批收录（历史）
 
 - 赤い星、Luna Azul、青い星九个三语详情已发布，沿用特色铁路目录、预约筛选及图片署名。首页 7／3／3、Hero 和导航通过生产复验。
 - A 阶段完成官方事实及可收录性调查，B 阶段完成三语文案及景观图片候选，C 阶段完成实现、许可审核及固定预览。C-R1 恢复 Luna Azul 地区标题和筛选标签「東北地方／東北／Tohoku」，新增渲染回归。D 阶段完成生产发布及验收。 [最终固定预览](https://89c5dc22.japan-tram-tours-28f.pages.dev/)
 - 正式域 186 页均为 HTTP 200，铁路 44 组、Sitemap 180 条，6 个既有 noindex。237 项单测、类型检查和双模式构建沿用获批候选证据。正式域 canonical、hreflang、robots 和 GA4 同意、拒绝、撤回及 SPA 导航通过。合成统计请求已拦截，固定预览保持双重 noindex 与统计隔离。
 - 三套沿线参考景观的原件、文件级许可、裁切及 SHA-256 和各阶段证据归档于 `D:/Backups/JapanLuxTrain-New-Trains-PhaseD-20261222-JST/`。纯文档结项提交使用 [CF-Pages-Skip]，生产 SHA 以本表为准。复核窗口见 [ROADMAP.md](ROADMAP.md)。
-
-## 2026-12-22 · SATONO 三语候选
-
-- SATONO（さとの）调查获批后进入三语实施。使用一个稳定详情 ID，区分会津、仙山线与宫城冬季三条线路。归入东北地区、观光列车及必须预约。
-- 候选预期 45 组铁路、189 页、183 条 Sitemap URL、6 个既有正式 noindex 页面。图片采用 MaedaAkihiko 的 2025 年 CC0 实车照片，留存原件、许可证及裁切证据。正式生产以上表为准，待非生产预览审核和独立发布授权。
-- 复核官方后续季节运行日、具体区间总票价及 JR EAST PASS 乘坐 Green Car 的 SATONO 专项补费。禁止将已过期时刻列为可预约。
 
 ## Phase 10-G 结项（历史）
 
