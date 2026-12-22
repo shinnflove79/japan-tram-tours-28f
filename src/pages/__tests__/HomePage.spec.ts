@@ -187,11 +187,14 @@ it.each([['en', ''], ['ja', '/ja'], ['zh-TW', '/zh-tw']] as const)(
       await wrapper.get('option[value=Tohoku]').setValue()
       await wrapper.get('option[value=required]').setValue()
       await wrapper.get('option[value=sightseeing_train]').setValue()
-      for (const keyword of ['SaToNo', 'あいづSATONO', 'いろどりSATONO', 'だてSATONO']) {
+      for (const keyword of ['SaToNo', 'SATONO（さとの）', 'あいづSATONO', 'いろどりSATONO', 'だてSATONO']) {
         await query.setValue(keyword)
         const links = wrapper.get('#rail-directory').findAllComponents(RouterLinkStub)
         expect(links.map((link: { props: (key: 'to') => string | { path?: string } }) => routePath(link.props('to'))))
           .toEqual([prefix + '/tram/jr-east-satono'])
+        const title = wrapper.get('#rail-directory .content-card-title')
+        expect(title.text()).toBe({ en: 'SATONO Sightseeing Train', ja: 'SATONO', 'zh-TW': 'SATONO 觀光列車' }[locale])
+        expect(title.element.nextElementSibling?.textContent?.trim()).toBe('SATONO（さとの）')
       }
     } finally {
       wrapper.unmount()

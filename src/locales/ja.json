@@ -196,8 +196,8 @@
   },
   "trams": {
     "jr-east-satono": {
-      "name": "SATONO（さとの）",
-      "detailHeading": "SATONO",
+      "name": "SATONO",
+      "nameJa": "SATONO（さとの）",
       "location": "南東北・福島県／山形県／宮城県",
       "description": "JR東日本の全車指定席の観光列車。会津・仙山線・宮城の3ルートから、旅行日と目的地に合う便を確認できます。",
       "aliases": [

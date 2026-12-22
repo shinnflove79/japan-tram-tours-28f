@@ -92,7 +92,7 @@ export function getRailContentWithTranslations(id: string, locale: string): Tram
   return {
     id: basicTram.id,
     name: tramData.name,
-    nameJa: jaTramData?.name ?? tramData.name,
+    nameJa: jaTramData && 'nameJa' in jaTramData ? jaTramData.nameJa : jaTramData?.name ?? tramData.name,
     aliases: 'aliases' in tramData ? tramData.aliases : undefined,
     location: tramData.location,
     description: tramData.description,
