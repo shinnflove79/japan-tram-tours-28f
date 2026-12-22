@@ -1,14 +1,22 @@
 # 项目进度与优化前基准
 
-> 首段记录当前生产和 Phase 10-G 结项。下方的早期候选、指标及待办按当时口径保留，供历史追溯。
+> 首段记录当前生产与回滚基线。下方历史阶段按当时口径保留。
 
-## 当前生产与 Phase 10-G 结项
+## 当前生产与新观光列车收录结项
 
 | 记录 | Git SHA | Cloudflare 生产部署 | 完成时间（JST） |
 | --- | --- | --- | --- |
-| 当前生产 · Hero 摘要语义断行 | `a606ac1ce2e4e8e54b96c65198f8f6ca08e6422f` | [80013aaf-48e7-4ab1-b21f-26b81d2b02ae](https://80013aaf.japan-tram-tours-28f.pages.dev/) | 2026-12-22 09:34:06 |
-| Phase 10-G 主发布 · 当前稳定回滚目标 | `2533f16ddb86fa4413c23a593bfd6e082690ad8e` | [669ce5d6-66bf-4e0e-b9c5-d2a57686df16](https://669ce5d6.japan-tram-tours-28f.pages.dev/) | 2026-12-21 14:53:49 |
+| 当前生产 · 新观光列车收录 D 阶段 | `b1714dc80c2c754fe66419a4ddac72535e57e103` | [2fd4693b-d1bd-493f-bb03-a131791a7437](https://2fd4693b.japan-tram-tours-28f.pages.dev/) | 2026-12-22 10:43:21 |
+| 稳定回滚目标 · Hero 摘要语义断行 | `a606ac1ce2e4e8e54b96c65198f8f6ca08e6422f` | [80013aaf-48e7-4ab1-b21f-26b81d2b02ae](https://80013aaf.japan-tram-tours-28f.pages.dev/) | 2026-12-22 09:34:06 |
+| Phase 10-G 主发布 · 历史版本 | `2533f16ddb86fa4413c23a593bfd6e082690ad8e` | [669ce5d6-66bf-4e0e-b9c5-d2a57686df16](https://669ce5d6.japan-tram-tours-28f.pages.dev/) | 2026-12-21 14:53:49 |
 | Phase 10-F-R1 · 10-G 启动时的历史基线 | `32ddffcf67f1ecef3b5ea6d3212bc504a57478ee` | [2ab9c65a-d439-4067-8a31-c1b00322ce0b](https://2ab9c65a.japan-tram-tours-28f.pages.dev/) | 2026-12-19 20:31:04 |
+
+- 赤い星、Luna Azul、青い星九个三语详情已发布，沿用特色铁路目录、预约筛选及图片署名。首页 7／3／3、Hero 和导航通过生产复验。
+- A 阶段完成官方事实及可收录性调查，B 阶段完成三语文案及景观图片候选，C 阶段完成实现、许可审核及固定预览。C-R1 恢复 Luna Azul 地区标题和筛选标签「東北地方／東北／Tohoku」，新增渲染回归。D 阶段完成生产发布及验收。 [最终固定预览](https://89c5dc22.japan-tram-tours-28f.pages.dev/)
+- 正式域 186 页均为 HTTP 200，铁路 44 组、Sitemap 180 条，6 个既有 noindex。237 项单测、类型检查和双模式构建沿用获批候选证据。正式域 canonical、hreflang、robots 和 GA4 同意、拒绝、撤回及 SPA 导航通过。合成统计请求已拦截，固定预览保持双重 noindex 与统计隔离。
+- 三套沿线参考景观的原件、文件级许可、裁切及 SHA-256 和各阶段证据归档于 `D:/Backups/JapanLuxTrain-New-Trains-PhaseD-20261222-JST/`。纯文档结项提交使用 [CF-Pages-Skip]，生产 SHA 以本表为准。复核窗口见 [ROADMAP.md](ROADMAP.md)。
+
+## Phase 10-G 结项（历史）
 
 **Phase 10-G 全部产品任务及生产验收已完成，无剩余阻断性开发任务。** 正式验收基线为 177 页、171 条 Sitemap、6 个既有 noindex 页面。摘要修正已正式上线，未触发回滚。
 
@@ -25,12 +33,6 @@
 - 只见线第三只见川桥梁方案为备用，候选 SHA `0d8db20b5f4f2399f5ea57871c9776f5c9f0e54f`。原片为 MaedaAkihiko 于 2018 年拍摄，衍生图按 CC BY-SA 4.0 管理。[备用固定预览](https://b7d6aad2.japan-tram-tours-28f.pages.dev/)
 - 约 1050 px 日文导航品牌名称换行反馈保留为观察项。历史非阻断性能观察包括：R1 桌面约 226 KB 初始图片增量及移动端页面高度增长、10-G 中间候选的 768 px 和部分 390 px 图片传输变化、R1 Hero 预览实验室 1440 px LCP 增加 84 ms 与 320 px 英文最高 CLS 0.095。各数值保留原验收批次和口径。
 - 主发布和摘要修正证据分别归档于 `D:/Backups/JapanLuxTrain-Phase10G-Production-20261221-JST/`、`D:/Backups/JapanLuxTrain-Hero-Subtitle-Semantic-Production-20261222-JST/`。后续优先级及 2026-12-26 两站 SEO 统一评估见 [ROADMAP.md](ROADMAP.md)。
-
-## 2026-12-22 · 新观光列车收录 C 阶段候选
-
-- 赤い星、Luna Azul、青い星完成三语详情、目录、预约分类和沿线实景授权接入。候选保持首页 7／3／3 布局。
-- 本地双模式构建为 44 组铁路、186 个页面、180 条 Sitemap URL，正式模式保留 6 个既有 noindex 页面。234 项单测、类型检查及靶向 Chromium 验收通过。
-- 仅进入非生产固定预览及人工验收，生产服务仍以文首记录为准。九个新页面待独立正式发布授权。图片权利记录及日期复核清单归档于备份目录。
 
 ### Phase 10-F-R1 与 Phase 10-G 启动记录（历史）
 
