@@ -14,6 +14,12 @@
 | Phase 10-G 主发布 · 历史版本 | `2533f16ddb86fa4413c23a593bfd6e082690ad8e` | [669ce5d6-66bf-4e0e-b9c5-d2a57686df16](https://669ce5d6.japan-tram-tours-28f.pages.dev/) | 2026-12-21 14:53:49 |
 | Phase 10-F-R1 · 10-G 启动时的历史基线 | `32ddffcf67f1ecef3b5ea6d3212bc504a57478ee` | [2ab9c65a-d439-4067-8a31-c1b00322ce0b](https://2ab9c65a.japan-tram-tours-28f.pages.dev/) | 2026-12-19 20:31:04 |
 
+## Phase 12-B-H1-B 首页精选与日本文化（本地候选）
+
+- 基于远端 main `d31c7b3174c667f8568826d3ddcf4932d839ed67`，保留原七款精选及排序，第 8、9 位加入 SATONO 和函馆市电。旅行指南与 FAQ 之间复用现有文化卡片，仅展示日本铁路文化并链接同语栏目。
+- 21 项定向单测、类型检查、双模式构建及三语四档 Chromium 验收通过。保留 45 组铁路、198 页、192 条 Sitemap、6 个既有正式 noindex，198 页 SEO 元数据与生产归档一致。Banner 三入口、攻略及指南各三篇、独立目录及 FAQ 保持原行为。
+- 非生产预览与验收证据归档于 `D:/Backups/JapanLuxTrain-Phase12-B-H1-B-20261223-JST/`。正式生产仍为 Phase 12-B-R1，等待人工审核。
+
 ## SATONO 日语标题一致性修复（历史）
 
 - SATONO 日语标题一致性修复正式上线。日语目录卡片、详情 Hero 和正文标题读取同组数据，主标题为「SATONO」，副标题为「SATONO（さとの）」。原 SATONO Hero 专用分支已移除，既有搜索匹配和英繁显示保持原样。

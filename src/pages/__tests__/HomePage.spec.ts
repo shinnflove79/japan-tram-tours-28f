@@ -3,6 +3,7 @@ import { createI18n } from 'vue-i18n'
 import { describe, expect, it } from 'vitest'
 import HomePage from '@/pages/HomePage.vue'
 import RailGuideCard from '@/components/RailGuideCard.vue'
+import CultureFeatureCard from '@/components/CultureFeatureCard.vue'
 import RailwayDirectoryPage from '@/pages/RailwayDirectoryPage.vue'
 import { getGuideCover } from '@/data/guideCovers'
 import { getRailPhoto } from '@/data/railPhotos'
@@ -18,6 +19,8 @@ const expected = [
   'hakone-tozan',
   'izukyu-resort21',
   'enoden',
+  'jr-east-satono',
+  'hakodate-tram',
 ]
 
 const routePath = (to: string | { path?: string }) => typeof to === 'string' ? to : to.path ?? ''
@@ -27,7 +30,7 @@ describe('homepage curated railway list', () => {
     ['en', ''],
     ['ja', '/ja'],
     ['zh-TW', '/zh-tw'],
-  ] as const)('renders seven ordered, licensed, localized cards in %s', (locale, prefix) => {
+  ] as const)('renders nine ordered railway cards and the published culture theme in %s', (locale, prefix) => {
     const wrapper = mount(HomePage, {
       global: {
         plugins: [createI18n({ legacy: false, locale, messages: { en, ja, 'zh-TW': zhTW } })],
@@ -43,7 +46,7 @@ describe('homepage curated railway list', () => {
       }
       const featured = wrapper.get('#featured-itineraries')
       expect([...wrapper.element.children].filter(el => el.tagName === 'SECTION').map(el => el.id))
-        .toEqual(['', 'featured-routes', 'featured-itineraries', 'featured-guides', 'faq'])
+        .toEqual(['', 'featured-routes', 'featured-itineraries', 'featured-guides', 'featured-culture', 'faq'])
       expect(featured.findAll('[data-itinerary-card]').map(card => routePath(card.getComponent(RouterLinkStub).props('to'))))
         .toEqual(['hakone-tozan-one-day', 'enoden-one-day', 'sagano-romantic-train-one-day'].map(slug => prefix + '/insights/' + slug))
       const guides = wrapper.get('#featured-guides')
@@ -60,6 +63,20 @@ describe('homepage curated railway list', () => {
       }
       expect(etiquette.text()).toContain('Wikimedia Commons')
       expect(etiquette.classes()).not.toContain('self-start')
+      const culture = wrapper.get('#featured-culture')
+      expect(culture.get('h2').text()).toBe({
+        en: 'Explore Japanese Culture', ja: '日本文化を知る', 'zh-TW': '探索日本文化',
+      }[locale])
+      expect(culture.findAllComponents(CultureFeatureCard)).toHaveLength(1)
+      expect(culture.getComponent(CultureFeatureCard).props('horizontal')).toBe(true)
+      expect(culture.findAllComponents(RouterLinkStub).map((link: { props: (key: 'to') => string | { path?: string } }) => routePath(link.props('to'))))
+        .toEqual(['/culture/railway', '/culture'].map(path => prefix + path))
+      const culturePhoto = getGuideCover('history-of-japan-streetcars', locale)!
+      expect(culture.get('img').attributes()).toMatchObject({
+        src: culturePhoto.variants.card.src, alt: culturePhoto.alt, loading: 'lazy',
+      })
+      expect(culture.get('[rel~="license"]').attributes('href')).toBe(culturePhoto.licenseUrl)
+      expect(culture.text()).toContain(culturePhoto.caption)
       const faq = wrapper.get('#faq')
       expect(faq.findAll('details details')).toHaveLength(5)
       expect(wrapper.find('#featured-routes #faq').exists()).toBe(false)
@@ -68,8 +85,11 @@ describe('homepage curated railway list', () => {
       expect(wrapper.get('#route-explorer').getComponent(RouterLinkStub).props('to')).toEqual({ path: prefix + '/railways' })
       expect(wrapper.find('input[type="search"]').exists()).toBe(false)
       expect(wrapper.find('#rail-directory #featured-routes').exists()).toBe(false)
+      expect(wrapper.get('#featured-routes .featured-section-summary').text()).toContain({
+        en: 'Nine picks', ja: '九つの鉄道', 'zh-TW': '九條路線',
+      }[locale])
       const cards = wrapper.get('#featured-routes').findAll('article')
-      expect(cards.map(card => card.findAllComponents(RouterLinkStub).length)).toEqual([1, 1, 1, 2, 2, 1, 2])
+      expect(cards.map(card => card.findAllComponents(RouterLinkStub).length)).toEqual([1, 1, 1, 2, 2, 1, 2, 1, 1])
       expect(cards.map(card => routePath(card.getComponent(RouterLinkStub).props('to'))))
         .toEqual(expected.map(id => prefix + '/tram/' + id))
 

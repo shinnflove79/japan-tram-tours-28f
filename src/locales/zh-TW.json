@@ -51,8 +51,13 @@
     "heroTitle": "探索日本最具魅力的觀光電車與特色列車",
     "heroSubtitle": "體驗日本最具標誌性的電車線路的魅力和優雅。從山區鐵路到歷史悠久的街頭電車，每次旅程都訴說著一個故事。",
     "heroButton": "立即探索",
+    "culture": {
+      "title": "探索日本文化",
+      "exploreTheme": "探索鐵道文化",
+      "viewAll": "前往日本文化專區"
+    },
     "featuredTitle": "編輯精選鐵道之旅",
-    "featuredDescription": "從豪華列車、觀光列車到地方路面電車，依沿途風景、轉乘便利性及乘車特色選出七條路線。",
+    "featuredDescription": "從豪華列車、觀光列車到地方路面電車，依沿途風景、轉乘便利性及乘車特色選出九條路線。",
     "galleryTitle": "相冊亮點",
     "galleryDescription": "從日本標誌性電車線路拍攝的美麗時刻",
     "galleryButton": "查看完整相冊",

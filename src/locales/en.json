@@ -51,8 +51,13 @@
     "heroTitle": "Discover Japan's most captivating sightseeing trams and distinctive trains",
     "heroSubtitle": "Experience the charm and elegance of Japan's most iconic tram lines. From mountain railways to historic streetcars, each journey tells a story.",
     "heroButton": "Explore Now",
+    "culture": {
+      "title": "Explore Japanese Culture",
+      "exploreTheme": "Explore Railway Culture",
+      "viewAll": "See Japanese Culture"
+    },
     "featuredTitle": "Featured Rail Trips",
-    "featuredDescription": "Seven picks, from luxury and sightseeing trains to local streetcars, chosen for their scenery, connections or distinctive railway experiences.",
+    "featuredDescription": "Nine picks, from luxury and sightseeing trains to local streetcars, chosen for their scenery, connections or distinctive railway experiences.",
     "galleryTitle": "Gallery Highlights",
     "galleryDescription": "Beautiful moments captured from Japan's iconic tram lines",
     "galleryButton": "View Full Gallery",

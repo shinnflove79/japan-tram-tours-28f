@@ -99,6 +99,27 @@
       </div>
     </section>
 
+    <section id="featured-culture" aria-labelledby="featured-culture-title" class="featured-section">
+      <div class="mx-auto max-w-7xl">
+        <header class="featured-section-heading">
+          <h2 id="featured-culture-title" class="featured-section-title">{{ t('home.culture.title') }}</h2>
+        </header>
+        <div class="grid gap-5" :class="featuredCultureThemes.length === 1 ? 'max-w-[832px]' : 'md:grid-cols-2'">
+          <CultureFeatureCard
+            v-for="theme in featuredCultureThemes"
+            :key="theme.path"
+            :entry="theme"
+            :language="language"
+            :action="t('home.culture.exploreTheme')"
+            :horizontal="featuredCultureThemes.length === 1"
+          />
+        </div>
+        <router-link :to="buildLocalizedRoute(cultureHome.path, locale)" class="featured-section-link mt-5">
+          {{ t('home.culture.viewAll') }} <span aria-hidden="true">→</span>
+        </router-link>
+      </div>
+    </section>
+
     <section id="faq" tabindex="-1" :aria-label="t('home.seo.faqTitle')" class="scroll-mt-4 px-4 pb-6 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-7xl">
         <details class="mt-4 rounded-lg border border-gray-200 px-4 py-3 text-primary">
@@ -137,7 +158,9 @@ import HeroSection from '@/components/HeroSection.vue'
 import TramCard from '@/components/TramCard.vue'
 import RailItineraryCard from '@/components/RailItineraryCard.vue'
 import RailGuideCard from '@/components/RailGuideCard.vue'
+import CultureFeatureCard from '@/components/CultureFeatureCard.vue'
 import { coreSections } from '@/data/coreNavigation'
+import { cultureHome, railwayCulture, type CultureRoute } from '@/data/cultureRoutes.mjs'
 import { getFeaturedGuides, type InsightsLocale } from '@/data/insights'
 import { featuredRailTrips } from '@/data/railTripRoute.mjs'
 import ImageCredit from '@/components/ImageCredit.vue'
@@ -180,11 +203,14 @@ const featuredGuides = computed(() => getFeaturedGuides(locale.value as Insights
 const featuredIds = [
   'twilight-express-mizukaze', 'izukyu-saphir-odoriko', 'west-express-ginga',
   'sagano-romantic-train', 'hakone-tozan', 'izukyu-resort21', 'enoden',
+  'jr-east-satono', 'hakodate-tram',
 ]
 const featuredTrams = computed(() => featuredIds.flatMap(id => {
   const tram = getTramWithTranslations(id, locale.value)
   return tram ? [tram] : []
 }))
+
+const featuredCultureThemes: readonly CultureRoute[] = [railwayCulture]
 
 const faqItems = computed(() => [
   { question: t('home.seo.faqQ1'), answer: t('home.seo.faqA1') },
