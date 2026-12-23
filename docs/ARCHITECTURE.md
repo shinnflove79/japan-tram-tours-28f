@@ -15,15 +15,17 @@
 
 ## 内容与多语言
 
-- 铁路与交通指南共用稳定 ID，现有 41 个目录条目由 [trams.ts](../src/data/trams.ts) 和三语内容数据提供地区、年份、图片、运营方及来源；类别、预约类型及预约网址可由映射补充。由 [tramHelper.ts](../src/utils/tramHelper.ts) 连接各语言消息，生成 [Tram](../src/types/tram.ts) 对象，包含名称、日文名、地点、描述、路线、营业时间、亮点、历史等展示字段。
+- 铁路与交通指南共用稳定 ID，现有 45 个目录条目由 [trams.ts](../src/data/trams.ts) 和三语内容数据提供地区、年份、图片、运营方及来源；类别、预约类型及预约网址可由映射补充。由 [tramHelper.ts](../src/utils/tramHelper.ts) 连接各语言消息，生成 [Tram](../src/types/tram.ts) 对象，包含名称、日文名、地点、描述、路线、营业时间、亮点、历史等展示字段。
 - [insights.ts](../src/data/insights.ts) 维护 6 篇文章，每篇有稳定 `slug`、`publishedAt` 和三语正文。旅行指南聚合页使用 `/insights`，精选来自同一份文章配置。
 - 旅游攻略聚合页使用 `/travel-guides`，[railTripRoute.mjs](../src/data/railTripRoute.mjs) 维护箱根、江之电、嵯峨野的稳定文章 URL、轻量三语摘要及铁路关联，完整正文按行程路由加载。三语共享路线、时间及费用事实；嵯峨野日期判断使用 `Asia/Tokyo`，计划开运和试算与实际运营分开。部分页面文案使用组件内三语字典。
+- 日本文化由 [cultureRoutes.mjs](../src/data/cultureRoutes.mjs) 统一维护已发布的逻辑路径、层级及三语元数据，供路由、Sitemap 和预渲染共用。首批为 `/culture`、`/culture/railway`、`/culture/railway/steam-railway-preservation`，正文在文化路由按需加载。专题使用 Article，首页和主题使用 CollectionPage，三者均使用 BreadcrumbList，并生成同语回链。
+- 文化正文、语义分组摘要和图片信息分别维护于 [cultureContent.ts](../src/data/cultureContent.ts)、[culturePresentation.ts](../src/data/culturePresentation.ts) 及 [culturePhotos.ts](../src/data/culturePhotos.ts)。事实记录来源及核查日期，历史运营和最新安排分别说明。图片复用响应式 WebP、Alt、图注、署名及许可链接，新衍生图记录作者、原件、裁切与转换说明。
 - 语言代码为 `en`、`zh-TW`、`ja`。英语无前缀，繁中 `/zh-tw`，日语 `/ja`；繁中 SEO 标签用 `zh-Hant`。`localStorage` 记录语言偏好，挂载后语言由 URL 同步。切换语言仍指向同一列车、文章或页面。完整 URL 约束见 [SEO.md](SEO.md)。
 
 ## 首页、目录与图片
 
-- 三语 `/railways` 汇集 41 个铁路或交通指南条目，搜索及筛选集中在目录。详情保留 `/tram/:id`；旧 `#route-explorer` 与 `#rail-directory` 在首页保留同语目录入口。
-- [coreNavigation.ts](../src/data/coreNavigation.ts) 保存三个板块的目录地址和精选锚点。首页按特色铁路、旅游攻略、旅行指南显示 7／3／3 项；Header、Footer 链接独立目录，Hero 链接首页精选。FAQ 保留独立锚点。
+- 三语 `/railways` 汇集 45 个铁路或交通指南条目，搜索及筛选集中在目录。详情保留 `/tram/:id`；旧 `#route-explorer` 与 `#rail-directory` 在首页保留同语目录入口。
+- [coreNavigation.ts](../src/data/coreNavigation.ts) 保存三个板块的目录地址和精选锚点。首页按特色铁路、旅游攻略、旅行指南显示 7／3／3 项；Header、Footer 增设日本文化入口，Header 自 1280px 起显示桌面导航。Hero 继续只链接已有三个首页精选区。FAQ 保留独立锚点。
 - 六篇旅行指南在目录及对应文章中复用封面，其中三张同时用于首页精选。统一使用响应式 WebP、16:9 卡片、明确尺寸与合理懒加载，三语共享资源并使用本地化 Alt、图注和署名。保津峡 Hero 使用独立桌面及移动 WebP，按断点预加载。许可及历史照片说明见 [图片规范](PHASE_7_IMAGE_PLAN.md)。
 - 普通外链复用 [ExternalLink.vue](../src/components/ExternalLink.vue)，保留原生链接、本地化提示、`noopener noreferrer` 与许可证 `license` 标记。内部及特殊链接沿用各自语义。
 
@@ -31,8 +33,8 @@
 
 1. `prebuild` 运行 [generate-seo.mjs](../scripts/generate-seo.mjs)，从列车 ID、文章 slug 和基础页面生成 `public/sitemap.xml` 与 `public/robots.txt`。
 2. `build` 并行执行类型检查和 Vite 打包，静态资源进入 `dist/`。
-3. `postbuild` 运行 [prerender-pages.mjs](../scripts/prerender-pages.mjs)，以 Vite SSR 预渲染正文与内链，生成三语 metadata。每语 9 个固定页面、45 个铁路或交通指南详情、6 个旅行指南文章、3 个旅游攻略文章，共 189 页。正式 Sitemap 183 条，`/gallery` 与 `/image-credits` 三语共 6 页 noindex。固定预览有 HTTP 和 HTML 双重 noindex，并保持 GA4 隔离；正式域按用户同意加载统计。首页 `/` 对应 `dist/index.html`，`/zh-tw/tram/enoden` 对应 `dist/zh-tw/tram/enoden.html`。
-4. [Pages Function](../functions/%5B%5Bpath%5D%5D.js) 处理可识别的旧入口，将其余请求交给 Pages 静态路由。Pages 匹配无扩展名的路径与相应 `.html`，未匹配目标返回构建生成的顶层 `404.html`。该错误页独立于 189 个规范页面。生产后台配置及发布方式见 [RELEASE.md](RELEASE.md)。
+3. `postbuild` 运行 [prerender-pages.mjs](../scripts/prerender-pages.mjs)，以 Vite SSR 预渲染正文与内链，生成三语 metadata。每语 9 个既有固定页面、45 个铁路或交通指南详情、6 个旅行指南文章、3 个旅游攻略文章及 3 个文化页面，共 198 页。正式 Sitemap 192 条，`/gallery` 与 `/image-credits` 三语共 6 页 noindex。固定预览有 HTTP 和 HTML 双重 noindex，并保持 GA4 隔离；正式域按用户同意加载统计。首页 `/` 对应 `dist/index.html`，`/zh-tw/tram/enoden` 对应 `dist/zh-tw/tram/enoden.html`。
+4. [Pages Function](../functions/%5B%5Bpath%5D%5D.js) 处理可识别的旧入口，将其余请求交给 Pages 静态路由。Pages 匹配无扩展名的路径与相应 `.html`，未匹配目标返回构建生成的顶层 `404.html`。该错误页独立于 198 个规范页面。生产后台配置及发布方式见 [RELEASE.md](RELEASE.md)。
 
 新增内容时，保持稳定 ID/slug，核对三语内容映射、图片路径及生成结果。公开 URL 的新增与变更按 [SEO.md](SEO.md) 和阶段范围审批。
 

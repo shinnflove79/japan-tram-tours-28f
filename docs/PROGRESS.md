@@ -2,33 +2,38 @@
 
 > 首段记录当前生产与回滚基线。下方历史阶段按当时口径保留。
 
-## 当前生产与 SATONO 收录结项
+## 当前生产与稳定回滚
 
 | 记录 | Git SHA | Cloudflare 生产部署 | 完成时间（JST） |
 | --- | --- | --- | --- |
-| 当前生产 · SATONO 日语标题一致性 | `ac44876a79012855588edd2e2581c84d2d9fe59e` | [782801b9-b1b2-45bc-9fff-69a8a69fd275](https://782801b9.japan-tram-tours-28f.pages.dev/) | 2026-12-22 15:17:30 |
-| 稳定回滚目标 · SATONO 首发版本 | `1e5bc96978660098782b99bcddced7a320e5f5cb` | [cb636933-7aaf-4a36-8878-756a1dd8674b](https://cb636933.japan-tram-tours-28f.pages.dev/) | 2026-12-22 14:57:12 |
+| 当前生产 · Phase 12-B-R1 日本文化首批 | `47766c82e6260ea9e15288000402614101723745` | [2e994dbf-6a30-4be8-9b44-9344eaac575b](https://2e994dbf.japan-tram-tours-28f.pages.dev/) | 2026-12-23 09:29:31 |
+| 稳定回滚目标 · SATONO 日语标题一致性 | `ac44876a79012855588edd2e2581c84d2d9fe59e` | [782801b9-b1b2-45bc-9fff-69a8a69fd275](https://782801b9.japan-tram-tours-28f.pages.dev/) | 2026-12-22 15:17:30 |
+| SATONO 首发 · 历史版本 | `1e5bc96978660098782b99bcddced7a320e5f5cb` | [cb636933-7aaf-4a36-8878-756a1dd8674b](https://cb636933.japan-tram-tours-28f.pages.dev/) | 2026-12-22 14:57:12 |
 | 新观光列车收录 D 阶段 · 历史版本 | `b1714dc80c2c754fe66419a4ddac72535e57e103` | [2fd4693b-d1bd-493f-bb03-a131791a7437](https://2fd4693b.japan-tram-tours-28f.pages.dev/) | 2026-12-22 10:43:21 |
 | Hero 摘要语义断行 · 历史版本 | `a606ac1ce2e4e8e54b96c65198f8f6ca08e6422f` | [80013aaf-48e7-4ab1-b21f-26b81d2b02ae](https://80013aaf.japan-tram-tours-28f.pages.dev/) | 2026-12-22 09:34:06 |
 | Phase 10-G 主发布 · 历史版本 | `2533f16ddb86fa4413c23a593bfd6e082690ad8e` | [669ce5d6-66bf-4e0e-b9c5-d2a57686df16](https://669ce5d6.japan-tram-tours-28f.pages.dev/) | 2026-12-21 14:53:49 |
 | Phase 10-F-R1 · 10-G 启动时的历史基线 | `32ddffcf67f1ecef3b5ea6d3212bc504a57478ee` | [2ab9c65a-d439-4067-8a31-c1b00322ce0b](https://2ab9c65a.japan-tram-tours-28f.pages.dev/) | 2026-12-19 20:31:04 |
 
+## SATONO 日语标题一致性修复（历史）
+
 - SATONO 日语标题一致性修复正式上线。日语目录卡片、详情 Hero 和正文标题读取同组数据，主标题为「SATONO」，副标题为「SATONO（さとの）」。原 SATONO Hero 专用分支已移除，既有搜索匹配和英繁显示保持原样。
 - 未改变图片、正文、SEO 或目录基线。生产验收通过 45 组铁路、189 页 HTTP 200、183 条 Sitemap、6 个既有 noindex。GA4 同意、拒绝、撤回和 SPA 去重通过，固定预览保持双重 noindex 与统计隔离。归档位于 `D:/Backups/JapanLuxTrain-SATONO-Title-Consistency-Production-20261222-JST/`。
 
-## Phase 12-B 日本文化首批 · 本地候选已验收
+## Phase 12-B 日本文化首批（本地候选历史）
 
 - 由远端 main `b880c870bae8d8762363d0d5a7f6cb2ed4053b49` 建立独立候选。三语新增日本文化首页、铁路文化主题与蒸汽机车专题。首批只发布铁路文化。首页 Hero 保留三个入口。
 - 蒸汽机车专题区分早期铁路、静态保存、馆内试乘与线路观光运转。山口县公告的 2026 会计年度末班日期仅作历史记录，未来行程以官方公告为准。复用津和野站 2017 年合规实景及响应式衍生图。专题与 SL 山口号、既有铁路简史互链。
 - 本地正式模式为 45 组铁路、198 页、192 条 Sitemap、6 个既有 noindex 页面。既有 189 页 SEO 元数据一致，预览构建 198 页 HTML noindex。242 项单测、类型检查及双模式构建通过。Chromium 本地核验三语 24 组导航断点、63 组新页布局、同语回链和预置统计同意时的隔离。
-- 固定非生产预览及其版本记录独立归档于 `D:/Backups/JapanLuxTrain-Phase12-B-20261223-JST/`。生产仍使用上表的 SATONO 日语标题一致性版本，下一阶段等待独立审核及授权。
+- 固定非生产预览及其版本记录独立归档于 `D:/Backups/JapanLuxTrain-Phase12-B-20261223-JST/`。该候选当时未上线，后续进入 R1 修订。
 
 
-### Phase 12-B-R1 文化页面优化候选
+### Phase 12-B-R1 正式发布与结项
 
 - 延续 Phase 12-B 候选 `849a91adafba9ad0910341b363840e094fb7e29c`。文化首页分开主题、精选文章与铁路旅行入口。铁路文化主题复用京都市电保存车照片和既有铁路、攻略、指南卡片。蒸汽机车专题采用 2011 年 D51 型 1 号机静态保存实拍，并补充国铁定期蒸汽客运、保存与行程规划。
 - 文化页 Hero 使用语义分组。三语五档 Chromium 版面、图片、导航断点与六条回链已通过本地复验。既有 189 页主体标记及 Phase 12-B 的 198 页 SEO 元数据一致。正式模式保留 45 组铁路、198 页、192 条 Sitemap 和 6 个既有 noindex。244 项单测、类型检查与双模式构建通过。
-- R1 固定非生产预览、图片授权及截图归档于 `D:/Backups/JapanLuxTrain-Phase12-B-R1-20261223-JST/`，等待人工审核。正式生产基线仍为上表的 SATONO 日语标题一致性版本。
+- 人工视觉放行后于 2026-12-23 09:29:31 JST 快进发布上表唯一候选。正式域 198 页均直接返回 HTTP 200 和获批入口资源，45 组铁路、192 条 Sitemap 及 6 个既有 noindex 页面保持。9 个文化页 SEO、canonical、hreflang 和结构化数据通过。既有 189 页 SEO 元数据与前一生产基线一致。
+- Chromium 复核三语 Header、Footer、1279／1280px、三语切换、面包屑和六处同语回链。D51 和京都市电图片、作者、许可及来源链接通过。首页保留三个快捷入口和 7／3／3 精选。正式域 GA4 同意、拒绝、撤回及 SPA 导航去重通过，合成统计请求已拦截。固定预览继续双重 noindex，预置同意仍隔离统计。
+- 发布初期曾抽到一条前版页面，复查规范 URL 及 198 页全部已响应新版资源。稳定回滚部署保留，未触发回滚。预览证据见 `D:/Backups/JapanLuxTrain-Phase12-B-R1-20261223-JST/`，生产证据见 `D:/Backups/JapanLuxTrain-Phase12-B-R1-Production-20261223-JST/`。后续事项单独见 [ROADMAP.md](ROADMAP.md)。 [获批固定预览](https://3fcffa1f.japan-tram-tours-28f.pages.dev/)
 
 ### SATONO 首发验收（历史）
 
