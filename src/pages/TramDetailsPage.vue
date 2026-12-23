@@ -38,6 +38,10 @@
             <span class="font-body font-semibold">{{ bookingTypeLabel }}</span>
           </div>
           <p v-if="conanDetails || tram.tripGuide" class="mt-4 font-body text-gray-600">{{ conanDetails?.intro ?? tram.tripGuide?.intro }}</p>
+          <router-link v-if="tram.id === 'sl-yamaguchi'" :to="buildLocalizedRoute(steamHeritage.path, locale)"
+            data-steam-heritage-link class="mt-3 inline-block rounded-sm font-semibold text-primary underline underline-offset-4 focus-visible:outline">
+            {{ t('nav.steamHeritage') }}
+          </router-link>
           <div v-if="bookingUrl" class="mt-4">
             <ExternalLink :href="bookingUrl" class="text-sm text-primary underline">
               {{ tram.tripGuide?.bookingLabel ?? t('tramDetails.bookingLink') }}
@@ -203,6 +207,7 @@ import TramCard from '@/components/TramCard.vue'
 import HeroSection from '@/components/HeroSection.vue'
 import TransportGuideDetails from '@/components/TransportGuideDetails.vue'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
+import { steamHeritage } from '@/data/cultureRoutes.mjs'
 import { getRailPhoto } from '@/data/railPhotos'
 import { getRailTripForRail } from '@/data/railTripRoute.mjs'
 import RailItinerarySummary from '@/components/RailItinerarySummary.vue'

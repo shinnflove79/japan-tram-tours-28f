@@ -38,6 +38,10 @@
           <section>
             <h2 class="mb-3 font-heading text-2xl font-bold text-primary">{{ article.content.sec3Title }}</h2>
             <p class="font-body leading-8 text-gray-700">{{ article.content.sec3Body }}</p>
+            <router-link v-if="slug === 'history-of-japan-streetcars'" :to="buildLocalizedRoute(steamHeritage.path, locale)"
+              data-steam-heritage-link class="mt-3 inline-block rounded-sm font-semibold text-primary underline underline-offset-4 focus-visible:outline">
+              {{ t('nav.steamHeritage') }}
+            </router-link>
           </section>
         </article>
       </template>
@@ -64,12 +68,13 @@ import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import GuideCoverImage from '@/components/GuideCoverImage.vue'
 import ImageCredit from '@/components/ImageCredit.vue'
+import { steamHeritage } from '@/data/cultureRoutes.mjs'
 import { getGuideCover } from '@/data/guideCovers'
 import { getInsightBySlug, type InsightsLocale } from '@/data/insights'
 import { buildLocalizedRoute } from '@/utils/localeRouting'
 
 const route = useRoute()
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 
 const pageText = computed(() => {
   if (locale.value === 'ja') {

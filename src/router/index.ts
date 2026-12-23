@@ -7,6 +7,7 @@ import {
 } from 'vue-router'
 import HomePage from '@/pages/HomePage.vue'
 import i18n from '@/i18n'
+import { cultureRoutes } from '@/data/cultureRoutes.mjs'
 import { getInsightBySlug } from '@/data/insights'
 import { hakoneTripRoute, enodenTripRoute, saganoTripRoute } from '@/data/railTripRoute.mjs'
 import { getPageMetadata } from '@/seo/pageMetadata.mjs'
@@ -87,6 +88,12 @@ const routeDefinitions: RouteDefinition[] = [
     name: 'InsightDetail',
     component: () => import('@/pages/InsightDetailPage.vue'),
   },
+  ...cultureRoutes.map((routeEntry) => ({
+    path: routeEntry.path,
+    name: routeEntry.name,
+    component: () => import('@/pages/CulturePage.vue'),
+    props: { routeEntry },
+  })),
   {
     path: '/disclaimer',
     name: 'Disclaimer',

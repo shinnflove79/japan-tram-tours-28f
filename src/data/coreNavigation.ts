@@ -7,5 +7,6 @@ export const coreSections = [
 export const siteNavigation = [
   { path: '/', label: 'nav.home' },
   ...coreSections,
+  { path: '/culture', label: 'nav.culture' },
   { path: '/about', label: 'nav.about' },
 ] as const

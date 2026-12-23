@@ -190,6 +190,87 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://japanluxtrain.com/culture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/culture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/culture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/culture/railway</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture/railway" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/culture/railway</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture/railway" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/culture/railway</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture/railway" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture/railway" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/culture/railway/steam-railway-preservation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture/railway/steam-railway-preservation" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/ja/culture/railway/steam-railway-preservation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture/railway/steam-railway-preservation" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://japanluxtrain.com/zh-tw/culture/railway/steam-railway-preservation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://japanluxtrain.com/zh-tw/culture/railway/steam-railway-preservation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://japanluxtrain.com/culture/railway/steam-railway-preservation" />
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://japanluxtrain.com/insights/best-luxury-trains-in-japan</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://japanluxtrain.com/insights/best-luxury-trains-in-japan" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://japanluxtrain.com/ja/insights/best-luxury-trains-in-japan" />

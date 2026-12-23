@@ -1,3 +1,4 @@
+import { cultureRoutes, cultureTrail, getCultureRoute, steamHeritage } from '../data/cultureRoutes.mjs'
 import { getRailTripRoute } from '../data/railTripRoute.mjs'
 import railPhotos from '../data/railPhotos.json' with { type: 'json' }
 import shareImages from '../data/shareImages.json' with { type: 'json' }
@@ -10,7 +11,7 @@ export const SITE_NAME = 'Japan Lux Train'
 export const SUPPORTED_LOCALES = ['en', 'ja', 'zh-TW']
 
 export const SITE_URL = 'https://japanluxtrain.com'
-export const STATIC_PAGE_PATHS = ['/', '/railways', '/about', '/gallery', '/insights', '/travel-guides', '/disclaimer', '/privacy', '/image-credits']
+export const STATIC_PAGE_PATHS = ['/', '/railways', '/about', '/gallery', '/insights', '/travel-guides', '/disclaimer', '/privacy', '/image-credits', ...cultureRoutes.map(({ path }) => path)]
 export const HOME_HERO_IMAGE = '/images/hero-home.jpg'
 export const HOME_HERO_MOBILE_IMAGE = '/images/hero-home-1280.webp'
 export const HOME_HERO_MOBILE_MEDIA = '(width < 640px)'
@@ -133,6 +134,7 @@ export const shareImageAttributes = (page) => [
 
 export const getPageMetadata = (path, locale, content) => {
   const railTripRoute = getRailTripRoute(path)
+  const culture = getCultureRoute(path)
   let copy
   if (path === '/railways') {
     const { nav, railwayDirectory } = messages[locale]
@@ -152,6 +154,9 @@ export const getPageMetadata = (path, locale, content) => {
   } else if (railTripRoute) {
     const trip = railTripRoute.copy[locale]
     copy = { title: trip.title + ' | ' + SITE_NAME, description: trip.excerpt }
+  } else if (culture) {
+    const entry = culture.copy[locale]
+    copy = { title: entry.title + ' | ' + SITE_NAME, description: entry.description }
   } else if (content) {
     const railCopy = path.startsWith('/tram/') ? messages[locale].trams[path.slice('/tram/'.length)]?.seo : undefined
     copy = { ...content, description: railCopy?.description ?? content.description, title: `${railCopy?.title ?? content.title} | ${SITE_NAME}` }
@@ -185,7 +190,26 @@ export const getPageMetadata = (path, locale, content) => {
       }).replace(/</g, '\\u003c')
     : undefined
 
-  const shareImage = getRailShareImage(railTripRoute ? '/tram/' + railTripRoute.railId : path, locale)
+  const sharePath = culture === steamHeritage ? '/tram/sl-yamaguchi'
+    : railTripRoute ? '/tram/' + railTripRoute.railId : path
+  const shareImage = getRailShareImage(sharePath, locale)
+  if (culture) {
+    const breadcrumb = [{ path: '/', title: messages[locale].nav.home }, ...cultureTrail(culture, locale)]
+    const entry = culture.copy[locale]
+    structuredData = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        culture.kind === 'article'
+          ? { '@type': 'Article', headline: entry.title, description: entry.description, mainEntityOfPage: canonical,
+              inLanguage: language, image: shareImage && absoluteUrl(shareImage.path),
+              publisher: { '@type': 'Organization', name: SITE_NAME } }
+          : { '@type': 'CollectionPage', name: entry.title, description: entry.description, url: canonical, inLanguage: language },
+        { '@type': 'BreadcrumbList', itemListElement: breadcrumb.map(({ path: destination, title }, i) => ({
+          '@type': 'ListItem', position: i + 1, name: title, item: absoluteUrl(buildLocalizedPath(destination, locale)),
+        })) },
+      ],
+    }).replace(/</g, '\\u003c')
+  }
   if (railTripRoute || path === '/travel-guides') {
     const breadcrumb = [
       [messages[locale].nav.home, '/'],
