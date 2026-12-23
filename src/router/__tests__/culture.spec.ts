@@ -42,9 +42,10 @@ it('uses the published culture entries for localized routes, SEO and breadcrumb 
         ])
       }
       expect(router.currentRoute.value.meta.pageName).toBe(buyingEkiben.name)
-      expect(document.head.querySelector('meta[property="og:image"]')).toBeNull()
-      expect(document.head.querySelector('meta[name="twitter:image"]')).toBeNull()
-      expect(document.head.querySelector('meta[name="twitter:card"]')?.getAttribute('content')).toBe('summary')
+      const articleShare = document.head.querySelector('meta[property="og:image"]')?.getAttribute('content')
+      expect(articleShare).toBe(site + '/images/share/culture-ekiben-tokaido-shinkansen-' + (prefix.slice(1) || 'en') + '-v1.jpg')
+      expect(document.head.querySelector('meta[name="twitter:image"]')?.getAttribute('content')).toBe(articleShare)
+      expect(document.head.querySelector('meta[name="twitter:card"]')?.getAttribute('content')).toBe('summary_large_image')
       await router.push(prefix + steamHeritage.path)
       expect(document.head.querySelector('meta[property="og:image"]')).not.toBeNull()
       expect(document.title).toBe(title + ' | Japan Lux Train')

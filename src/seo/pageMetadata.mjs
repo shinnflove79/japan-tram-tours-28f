@@ -2,6 +2,7 @@ import { cultureRoutes, cultureTrail, getCultureRoute, steamHeritage } from '../
 import { getRailTripRoute } from '../data/railTripRoute.mjs'
 import railPhotos from '../data/railPhotos.json' with { type: 'json' }
 import shareImages from '../data/shareImages.json' with { type: 'json' }
+import ekibenPhotos from '../data/ekibenPhotos.json' with { type: 'json' }
 import imageCreditsCopy from '../data/imageCreditsCopy.json' with { type: 'json' }
 import enMessages from '../locales/en.json' with { type: 'json' }
 import jaMessages from '../locales/ja.json' with { type: 'json' }
@@ -192,7 +193,11 @@ export const getPageMetadata = (path, locale, content) => {
 
   const sharePath = culture === steamHeritage ? '/tram/sl-yamaguchi'
     : railTripRoute ? '/tram/' + railTripRoute.railId : path
-  const shareImage = getRailShareImage(sharePath, locale)
+  const ekibenPhoto = Object.prototype.hasOwnProperty.call(ekibenPhotos, path) ? ekibenPhotos[path] : undefined
+  const shareImage = ekibenPhoto ? {
+    path: `/images/share/${ekibenPhoto.id}-${locale.toLowerCase()}-v1.jpg`,
+    alt: `${ekibenPhoto.copy[locale].caption} · ${ekibenPhoto.author} · ${ekibenPhoto.licenseName}`,
+  } : getRailShareImage(sharePath, locale)
   if (culture) {
     const breadcrumb = [{ path: '/', title: messages[locale].nav.home }, ...cultureTrail(culture, locale)]
     const entry = culture.copy[locale]
@@ -235,7 +240,7 @@ export const getPageMetadata = (path, locale, content) => {
     description: copy.description,
     twitterTitle: copy.twitterTitle,
     twitterDescription: copy.twitterDescription,
-    image: culture?.textOnlyShare ? undefined : absoluteUrl(shareImage?.path || copy.image || DEFAULT_IMAGE),
+    image: absoluteUrl(shareImage?.path || copy.image || DEFAULT_IMAGE),
     shareImage,
     language,
     structuredData,

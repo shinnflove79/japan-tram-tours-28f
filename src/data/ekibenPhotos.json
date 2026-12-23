@@ -1,0 +1,52 @@
+{
+  "/culture/ekiben": {
+    "entryId": "ekiben",
+    "title": "岩手短角和牛弁当（秋田駅）.jpg",
+    "captured": "2014-03-22",
+    "copy": {
+      "en": {
+        "alt": "An open bento with minced beef over rice, green soybeans and side dishes",
+        "caption": "Iwate Tankaku wagyu bento associated with Akita Station (2014 photograph)"
+      },
+      "ja": {
+        "alt": "牛そぼろご飯に枝豆を散らし、おかずを添えたふたを開けた弁当",
+        "caption": "秋田駅ゆかりの岩手短角和牛弁当（2014年撮影）"
+      },
+      "zh-TW": {
+        "alt": "打開的便當盒，盛有牛肉碎飯、毛豆與配菜",
+        "caption": "與秋田站相關的岩手短角和牛便當（2014 年攝）"
+      }
+    },
+    "id": "culture-ekiben-iwate-beef",
+    "source": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1194534753",
+    "author": "くろふね",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Jranar",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "/culture/ekiben/buying-and-eating-ekiben": {
+    "entryId": "buying-and-eating-ekiben",
+    "title": "東海道新幹線弁当（品川駅）.jpg",
+    "captured": "2017-12-02",
+    "copy": {
+      "en": {
+        "alt": "An open compartmented bento with rice, grilled fish and vegetables on a pale tray",
+        "caption": "Tokaido Shinkansen bento associated with Shinagawa Station (2017 photograph)"
+      },
+      "ja": {
+        "alt": "白っぽいトレーの上に置かれた、ご飯、焼き魚、野菜が入った弁当",
+        "caption": "品川駅ゆかりの東海道新幹線弁当（2017年撮影）"
+      },
+      "zh-TW": {
+        "alt": "淺色托盤上的開蓋分格便當，盛有米飯、烤魚與蔬菜",
+        "caption": "與品川站相關的東海道新幹線便當（2017 年攝）"
+      }
+    },
+    "id": "culture-ekiben-tokaido-shinkansen",
+    "source": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1181076282",
+    "author": "くろふね",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Jranar",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

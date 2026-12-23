@@ -15,7 +15,7 @@
           sizes="(min-width: 896px) 832px, (min-width: 640px) calc(100vw - 3rem), calc(100vw - 2rem)" />
         <figcaption class="content-card-credit">
           <p class="text-sm font-semibold">{{ photo.caption }}</p>
-          <ImageCredit :photo="photo" compact show-source-title />
+          <ImageCredit :photo="photo" :changes="getCulturePhotoChanges(routeEntry.path, language)" compact show-source-title />
         </figcaption>
       </figure>
 
@@ -86,7 +86,7 @@ import TramCard from '@/components/TramCard.vue'
 import TravelBreadcrumb from '@/components/TravelBreadcrumb.vue'
 import { cultureContent, cultureLinks } from '@/data/cultureContent'
 import { getCulturePresentation } from '@/data/culturePresentation'
-import { getCulturePhoto } from '@/data/culturePhotos'
+import { getCulturePhoto, getCulturePhotoChanges } from '@/data/culturePhotos'
 import { cultureHome, railwayCulture, cultureRoutes, cultureTrail, type CultureRoute } from '@/data/cultureRoutes.mjs'
 import { getInsightBySlug } from '@/data/insights'
 import { saganoTripRoute } from '@/data/railTripRoute.mjs'

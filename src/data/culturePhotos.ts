@@ -1,6 +1,7 @@
 import type { GuidePhoto } from './guideCovers'
 import { getGuideCover } from './guideCovers'
-import { railwayCulture, steamHeritage } from './cultureRoutes.mjs'
+import ekibenPhotos from './ekibenPhotos.json' with { type: 'json' }
+import { buyingEkiben, railwayCulture, steamHeritage } from './cultureRoutes.mjs'
 import type { SupportedLocale } from '@/utils/localeRouting'
 
 const steamCopy = {
@@ -40,7 +41,34 @@ const steamPhoto = {
   },
 } satisfies Omit<GuidePhoto, 'alt' | 'caption'>
 
-export function getCulturePhoto(path: string, language: SupportedLocale) {
+const ekibenChanges = {
+  en: 'Cropped, resized and converted to WebP. This photograph is licensed under CC BY-SA 4.0.',
+  ja: 'トリミング、縮小、WebP変換を行いました。この写真はCC BY-SA 4.0です。',
+  'zh-TW': '已裁切、縮放並轉為 WebP。此照片採 CC BY-SA 4.0 授權。',
+}
+
+export function getCulturePhotoChanges(path: string, language: SupportedLocale) {
+  if (Object.prototype.hasOwnProperty.call(ekibenPhotos, path)) return ekibenChanges[language]
+}
+
+export function getCulturePhoto(path: string, language: SupportedLocale, placement: 'page' | 'card' = 'page') {
+  const ekiben = ekibenPhotos[path as keyof typeof ekibenPhotos]
+  if (ekiben && (path !== buyingEkiben.path || placement === 'page')) {
+    const { id } = ekiben
+    return {
+      ...ekiben,
+      ...ekiben.copy[language],
+      revision: ekiben.source,
+      creditSourceName: 'Wikimedia Commons',
+      showTitleInCredit: true,
+      uncropped: false,
+      variants: {
+        card: { src: `/images/rail-media/${id}-card-v1.webp`, width: 640, height: 360 },
+        medium: { src: `/images/rail-media/${id}-medium-v1.webp`, width: 960, height: 540 },
+        detail: { src: `/images/rail-media/${id}-detail-v1.webp`, width: 1280, height: 720 },
+      },
+    } satisfies GuidePhoto
+  }
   if (path === steamHeritage.path) return { ...steamPhoto, ...steamCopy[language] }
   if (path === railwayCulture.path) return getGuideCover('history-of-japan-streetcars', language)
 }

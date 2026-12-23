@@ -39,7 +39,6 @@ export const ekibenCulture = {
   name: 'EkibenCulture',
   parent: cultureHome,
   kind: 'collection',
-  textOnlyShare: true,
   copy: {
     en: { title: 'Japan’s Ekiben Culture', description: 'Discover how Japanese station lunches tell the story of regional food and railway travel.' },
     ja: { title: '日本の駅弁文化', description: '地域の食材や郷土料理から、鉄道の旅とともに育ってきた駅弁文化を紹介します。' },
@@ -52,7 +51,6 @@ export const buyingEkiben = {
   name: 'BuyingAndEatingEkiben',
   parent: ekibenCulture,
   kind: 'article',
-  textOnlyShare: true,
   copy: {
     en: { title: 'How to Buy and Enjoy Ekiben in Japan', description: 'Find station lunch shops, order a meal separately from a seat, and check food labels and dining etiquette before travelling.' },
     ja: { title: '駅弁の買い方と車内での楽しみ方', description: '改札内外の売り場、観光列車での食事予約と受け取り、食品表示や車内でのマナーを紹介します。' },

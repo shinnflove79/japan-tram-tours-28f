@@ -5,7 +5,6 @@ export type CultureRoute = {
   name: string
   parent: CultureRoute | null
   kind: 'collection' | 'article'
-  textOnlyShare?: boolean
   copy: Record<SupportedLocale, { title: string; description: string }>
 }
 
