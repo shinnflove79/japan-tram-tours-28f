@@ -31,7 +31,8 @@
   </template>
   <section v-else-if="!imageUrl" class="bg-primary-dark px-4 py-10 text-white sm:px-6 sm:py-16">
     <div class="mx-auto max-w-4xl">
-      <h1 class="font-heading text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">{{ title }}</h1>
+      <h1 class="font-heading text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl"
+        :class="balanceTitle && '[text-wrap:balance]'">{{ title }}</h1>
       <p v-if="subtitle" class="mt-4 max-w-2xl text-lg leading-relaxed text-gray-200" data-text-hero-subtitle>
         <slot name="subtitle">{{ subtitle }}</slot>
       </p>
@@ -103,6 +104,7 @@ import type { RailPhoto } from '@/data/railPhotos'
 
 interface Props {
   title: string
+  balanceTitle?: boolean
   subtitle?: string
   imageUrl?: string
   mobileBackground?: { src: string; media: string }

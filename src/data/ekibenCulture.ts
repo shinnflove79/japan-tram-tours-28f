@@ -8,13 +8,14 @@ export const ekibenContent = {
         {
           "title": "A local meal for the journey",
           "paragraphs": [
-            "As Japan’s railway network grew, station lunches became a way to eat between stops. Pressed sushi and rice dishes with regional ingredients are examples of local foods adapted for travel."
+            "As Japan’s railway network grew, station lunches became a way to eat between stops. Pressed sushi and rice dishes with regional ingredients are examples of local foods adapted for travel.",
+            "For example, JNTO describes Kyoto-style lunches with inari sushi or rice seasoned with sansho. A station lunch can introduce the flavours of a region even if you only have time for a train ride."
           ]
         },
         {
           "title": "Read the wrapper",
           "paragraphs": [
-            "A place name may describe where a recipe or ingredient comes from. Tokyo Station brings together meals from different regions, so a box’s name and the station selling it can tell different parts of its story."
+            "Read the product name as a clue to its cuisine, the ingredient label for any origin information it actually gives, and the shop listing for the station where you can buy it. At Tokyo Station, Ekibenya Matsuri stocks lunches from across Japan. If you are changing trains there, you can browse a different region’s food without making a separate stop."
           ]
         },
         {
@@ -63,13 +64,14 @@ export const ekibenContent = {
         {
           "title": "旅の途中で出会う土地の味",
           "paragraphs": [
-            "鉄道網が広がると、駅で弁当を買い、移動の途中で食べる楽しみが生まれました。押しずしや地元の食材を使ったご飯など、持ち運びやすい形で土地の味に出会えます。"
+            "鉄道網が広がると、駅で弁当を買い、移動の途中で食べる楽しみが生まれました。押しずしや地元の食材を使ったご飯など、持ち運びやすい形で土地の味に出会えます。",
+            "日本政府観光局が紹介する京都らしい駅弁には、いなりずしや山椒を使ったご飯などがあります。短い鉄道旅でも、弁当を通じてその土地の味に触れられます。"
           ]
         },
         {
           "title": "包み紙から地域を知る",
           "paragraphs": [
-            "包み紙の地名は、販売場所ではなく食材や料理の由来を示すこともあります。製造者や原材料も見比べてみましょう。東京駅のようなターミナルでは、旅先とは別の地域の駅弁も選べます。"
+            "商品名は料理の由来を知る手がかりです。原材料の産地は表示されている範囲で、実際に買う駅は店舗案内で確かめましょう。東京駅の「駅弁屋 祭」では全国の駅弁を扱うので、乗り換えの合間にも、今回の目的地とは別の地域の味を探せます。"
           ]
         },
         {
@@ -118,13 +120,14 @@ export const ekibenContent = {
         {
           "title": "在旅途中認識地方滋味",
           "paragraphs": [
-            "隨著日本鐵路發展，在車站買好盒裝餐點、旅途中享用，逐漸成為旅行的一部分。鐵路便當（日文寫作「駅弁」）讓旅客以方便攜帶的方式品嚐押壽司、地方食材做成的米飯料理等餐點。"
+            "隨著日本鐵路發展，在車站買好盒裝餐點、旅途中享用，逐漸成為旅行的一部分。鐵路便當（日文寫作「駅弁」）讓旅客以方便攜帶的方式品嚐押壽司、地方食材做成的米飯料理等餐點。",
+            "例如日本觀光局介紹的京都風味便當，有豆皮壽司或用山椒調味的米飯。即使只安排一段短程火車旅行，也能從一份便當認識地方滋味。"
           ]
         },
         {
           "title": "從包裝看見料理的家鄉",
           "paragraphs": [
-            "包裝上的地名有時指料理或食材的來源，和實際販售的車站可以不同。挑選時不妨看看食材與製造者。像東京站這樣的轉運大站，也能找到來自其他地區的鐵路便當。"
+            "商品名稱可以提示料理的由來；食材產地要看包裝實際標示，購買車站則查店家資訊。東京站的「駅弁屋 祭」販售日本各地的鐵路便當。若在東京轉車，可以利用轉乘空檔挑選其他地區的風味，無須另安排行程前往當地。"
           ]
         },
         {
@@ -175,7 +178,8 @@ export const ekibenContent = {
         {
           "title": "Find the shop before boarding",
           "paragraphs": [
-            "On station maps, 改札内 means inside the ticket gates and 改札外 means outside. At Tokyo Station, Ekibenya Matsuri is on the first floor of Gransta Tokyo, in the central passage inside the JR gates. Check the opening hours, which gates your ticket lets you use and where you will transfer. If time is tight, buy a meal before reaching the station or wait until after the journey."
+            "On station maps, 改札内 means inside the ticket gates and 改札外 means outside. At Tokyo Station, Ekibenya Matsuri is on the first floor of Gransta Tokyo, in the central passage inside the JR gates. Check the opening hours, which gates your ticket lets you use and where you will transfer. If time is tight, buy a meal before reaching the station or wait until after the journey.",
+            "Example: if you are catching a Shinkansen from Tokyo, check the store and transfer route on the station map, leave time to buy the bento before entering the Shinkansen gates, then check the storage instructions and use-by time before paying."
           ]
         },
         {
@@ -251,7 +255,8 @@ export const ekibenContent = {
         {
           "title": "改札の内外と乗り換え経路を確認",
           "paragraphs": [
-            "東京駅の「駅弁屋 祭 グランスタ東京」は、JR改札内の1階中央通路エリアにあります。手持ちのきっぷで通れる改札と乗り換え経路、店の営業時間を調べておきましょう。時間が足りなければ、駅に着く前に食事を用意するか、買い物を後に回します。"
+            "東京駅の「駅弁屋 祭 グランスタ東京」は、JR改札内の1階中央通路エリアにあります。手持ちのきっぷで通れる改札と乗り換え経路、店の営業時間を調べておきましょう。時間が足りなければ、駅に着く前に食事を用意するか、買い物を後に回します。",
+            "たとえば東京駅で新幹線に乗るなら、駅の案内図で売り場と乗り換え経路を確認し、新幹線改札を通る前に買う時間をとります。会計前に保存方法と消費期限を確認しましょう。"
           ]
         },
         {
@@ -327,7 +332,8 @@ export const ekibenContent = {
         {
           "title": "上車前先找店，確認在驗票閘門內還是外",
           "paragraphs": [
-            "站內地圖的「改札内」指驗票閘門內，「改札外」則在閘門外。東京站的「駅弁屋 祭 グランスタ東京」位在 JR 閘門內的一樓中央通道。出發前查好店家營業時間、車票可通過的閘門及下一段轉乘路線。時間太緊時，可先在進站前準備餐點，或把購買安排到下一站。"
+            "站內地圖的「改札内」指驗票閘門內，「改札外」則在閘門外。東京站的「駅弁屋 祭 グランスタ東京」位在 JR 閘門內的一樓中央通道。出發前查好店家營業時間、車票可通過的閘門及下一段轉乘路線。時間太緊時，可先在進站前準備餐點，或把購買安排到下一站。",
+            "例如從東京站搭新幹線，可先看站內地圖找店與轉乘路線，預留通過新幹線閘門前的購買時間，付款前確認保存方式與食用期限。"
           ]
         },
         {

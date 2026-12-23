@@ -43,17 +43,17 @@ export const cultureContent: Record<string, Record<'en' | 'ja' | 'zh-TW', Cultur
   ...ekibenContent,
   [cultureHome.path]: {
     en: {
-      sections: [{ title: 'Start with the railways', paragraphs: ['Start with the railway. A streetcar stop can show how a neighbourhood gets around, while a preserved locomotive can explain how people once travelled. The first theme follows those clues through Japan’s railway culture.'] }],
+      sections: [{ title: 'Start with the railways', paragraphs: ['A streetcar stop shows how a city gets around, and a preserved locomotive offers a glimpse of earlier journeys. Look inside a station lunchbox and you’ll find another part of the story: the regional foods people carry with them on Japan’s railways.'] }],
       relatedTitle: 'Explore Japan by rail',
       related: [['history', 'Read a short history of streetcars and sightseeing trains'], ['railways', 'Find a railway to explore'], ['trips', 'Plan a rail itinerary']],
     },
     ja: {
-      sections: [{ title: '鉄道から見えてくる日本', paragraphs: ['街角の停留場からは、その土地の日常の移動が見えてきます。保存された機関車からは、かつての旅の姿が伝わってきます。まずは鉄道文化を手がかりに、日本の暮らしや歴史に触れてみましょう。'] }],
+      sections: [{ title: '鉄道から見えてくる日本', paragraphs: ['街角の停留場には日々の暮らしが、保存された機関車にはかつての旅の姿が見えてきます。駅弁を開けば、土地ならではの食材や料理にも出会えます。鉄道と駅弁の二つの文化から、日本の旅をたどってみましょう。'] }],
       relatedTitle: '鉄道に乗って、日本を知る',
       related: [['history', '路面電車と観光列車の歴史を読む'], ['railways', '乗ってみたい鉄道を探す'], ['trips', '鉄道旅のモデルコースを見る']],
     },
     'zh-TW': {
-      sections: [{ title: '從鐵道讀懂日本', paragraphs: ['街角的電車站，讓人看見居民如何移動；保存下來的機車，則留著過去的旅行方式。第一個主題從日本鐵道文化出發，透過這些旅途中看得到的細節，理解地方生活與歷史。'] }],
+      sections: [{ title: '從鐵道讀懂日本', paragraphs: ['街角的電車站讓人看見居民如何移動，保存下來的機車則留著過去的旅行方式。打開一份鐵路便當，也能從地方食材與料理認識一個地區。從鐵道與便當兩個主題，看看日本的旅行如何連結日常生活、歷史與飲食。'] }],
       relatedTitle: '搭乘鐵道，探索日本',
       related: [['history', '閱讀路面電車與觀光列車的簡史'], ['railways', '探索值得搭乘的特色鐵道'], ['trips', '查看鐵道旅遊攻略']],
     },

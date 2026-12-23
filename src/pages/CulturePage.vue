@@ -1,6 +1,6 @@
 <template>
   <main class="bg-background">
-    <HeroSection :title="copy.title" :subtitle="heroText">
+    <HeroSection :title="copy.title" :subtitle="heroText" :balance-title="routeEntry.path === buyingEkiben.path">
       <template #subtitle>
         <template v-for="(phrase, index) in labels.subtitle" :key="phrase">
           {{ index && language === 'en' ? ' ' : '' }}<span data-culture-phrase class="inline-block max-w-full whitespace-nowrap">{{ phrase }}</span>
@@ -39,7 +39,8 @@
         <h2 id="culture-featured-title" class="mb-4 font-heading text-2xl font-bold text-primary">{{ labels.featured }}</h2>
         <div class="grid gap-4" :class="{ 'md:grid-cols-2': featured.length > 1 }">
           <CultureFeatureCard v-for="entry in featured" :key="entry.path" :entry="entry"
-            :language="language" :action="labels.read" :horizontal="featured.length === 1" />
+            :language="language" :action="labels.read" :horizontal="featured.length === 1"
+            :class="isHome && 'md:row-span-2 md:grid md:grid-rows-subgrid md:[&>.content-card-body]:self-start'" />
         </div>
       </section>
 
@@ -87,7 +88,7 @@ import TravelBreadcrumb from '@/components/TravelBreadcrumb.vue'
 import { cultureContent, cultureLinks } from '@/data/cultureContent'
 import { getCulturePresentation } from '@/data/culturePresentation'
 import { getCulturePhoto, getCulturePhotoChanges } from '@/data/culturePhotos'
-import { cultureHome, railwayCulture, cultureRoutes, cultureTrail, type CultureRoute } from '@/data/cultureRoutes.mjs'
+import { buyingEkiben, cultureHome, railwayCulture, cultureRoutes, cultureTrail, type CultureRoute } from '@/data/cultureRoutes.mjs'
 import { getInsightBySlug } from '@/data/insights'
 import { saganoTripRoute } from '@/data/railTripRoute.mjs'
 import { getTramWithTranslations } from '@/utils/tramHelper'

@@ -28,5 +28,5 @@ import type { CultureRoute } from '@/data/cultureRoutes.mjs'
 import { buildLocalizedRoute, type SupportedLocale } from '@/utils/localeRouting'
 
 const props = defineProps<{ entry: CultureRoute; language: SupportedLocale; action: string; horizontal: boolean }>()
-const photo = computed(() => getCulturePhoto(props.entry.path, props.language, 'card'))
+const photo = computed(() => getCulturePhoto(props.entry.path, props.language))
 </script>

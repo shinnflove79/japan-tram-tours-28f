@@ -1,7 +1,7 @@
 import type { GuidePhoto } from './guideCovers'
 import { getGuideCover } from './guideCovers'
 import ekibenPhotos from './ekibenPhotos.json' with { type: 'json' }
-import { buyingEkiben, railwayCulture, steamHeritage } from './cultureRoutes.mjs'
+import { railwayCulture, steamHeritage } from './cultureRoutes.mjs'
 import type { SupportedLocale } from '@/utils/localeRouting'
 
 const steamCopy = {
@@ -51,9 +51,9 @@ export function getCulturePhotoChanges(path: string, language: SupportedLocale) 
   if (Object.prototype.hasOwnProperty.call(ekibenPhotos, path)) return ekibenChanges[language]
 }
 
-export function getCulturePhoto(path: string, language: SupportedLocale, placement: 'page' | 'card' = 'page') {
+export function getCulturePhoto(path: string, language: SupportedLocale) {
   const ekiben = ekibenPhotos[path as keyof typeof ekibenPhotos]
-  if (ekiben && (path !== buyingEkiben.path || placement === 'page')) {
+  if (ekiben) {
     const { id } = ekiben
     return {
       ...ekiben,
