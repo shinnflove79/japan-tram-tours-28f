@@ -6,19 +6,23 @@
 
 | 记录 | Git SHA | Cloudflare 生产部署 | 完成时间（JST） |
 | --- | --- | --- | --- |
-| 当前生产 · Phase 12-B-R1 日本文化首批 | `47766c82e6260ea9e15288000402614101723745` | [2e994dbf-6a30-4be8-9b44-9344eaac575b](https://2e994dbf.japan-tram-tours-28f.pages.dev/) | 2026-12-23 09:29:31 |
-| 稳定回滚目标 · SATONO 日语标题一致性 | `ac44876a79012855588edd2e2581c84d2d9fe59e` | [782801b9-b1b2-45bc-9fff-69a8a69fd275](https://782801b9.japan-tram-tours-28f.pages.dev/) | 2026-12-22 15:17:30 |
+| 当前生产 · Phase 12-B-H1-B 首页精选与日本文化 | `b312f7e228e0b58bfdc1ee341a4ac32ab35c5bd9` | [f346f2a5-3675-47c0-8a2b-3d7d096f4ef3](https://f346f2a5.japan-tram-tours-28f.pages.dev/) | 2026-12-23 13:49:18 |
+| 稳定回滚目标 · Phase 12-B-R1 日本文化首批 | `47766c82e6260ea9e15288000402614101723745` | [2e994dbf-6a30-4be8-9b44-9344eaac575b](https://2e994dbf.japan-tram-tours-28f.pages.dev/) | 2026-12-23 09:29:31 |
+| SATONO 日语标题一致性 · 历史版本 | `ac44876a79012855588edd2e2581c84d2d9fe59e` | [782801b9-b1b2-45bc-9fff-69a8a69fd275](https://782801b9.japan-tram-tours-28f.pages.dev/) | 2026-12-22 15:17:30 |
 | SATONO 首发 · 历史版本 | `1e5bc96978660098782b99bcddced7a320e5f5cb` | [cb636933-7aaf-4a36-8878-756a1dd8674b](https://cb636933.japan-tram-tours-28f.pages.dev/) | 2026-12-22 14:57:12 |
 | 新观光列车收录 D 阶段 · 历史版本 | `b1714dc80c2c754fe66419a4ddac72535e57e103` | [2fd4693b-d1bd-493f-bb03-a131791a7437](https://2fd4693b.japan-tram-tours-28f.pages.dev/) | 2026-12-22 10:43:21 |
 | Hero 摘要语义断行 · 历史版本 | `a606ac1ce2e4e8e54b96c65198f8f6ca08e6422f` | [80013aaf-48e7-4ab1-b21f-26b81d2b02ae](https://80013aaf.japan-tram-tours-28f.pages.dev/) | 2026-12-22 09:34:06 |
 | Phase 10-G 主发布 · 历史版本 | `2533f16ddb86fa4413c23a593bfd6e082690ad8e` | [669ce5d6-66bf-4e0e-b9c5-d2a57686df16](https://669ce5d6.japan-tram-tours-28f.pages.dev/) | 2026-12-21 14:53:49 |
 | Phase 10-F-R1 · 10-G 启动时的历史基线 | `32ddffcf67f1ecef3b5ea6d3212bc504a57478ee` | [2ab9c65a-d439-4067-8a31-c1b00322ce0b](https://2ab9c65a.japan-tram-tours-28f.pages.dev/) | 2026-12-19 20:31:04 |
 
-## Phase 12-B-H1-B 首页精选与日本文化（本地候选）
+## Phase 12-B-H1-B 首页精选与日本文化（已正式结项）
 
 - 基于远端 main `d31c7b3174c667f8568826d3ddcf4932d839ed67`，保留原七款精选及排序，第 8、9 位加入 SATONO 和函馆市电。旅行指南与 FAQ 之间复用现有文化卡片，仅展示日本铁路文化并链接同语栏目。
 - 21 项定向单测、类型检查、双模式构建及三语四档 Chromium 验收通过。保留 45 组铁路、198 页、192 条 Sitemap、6 个既有正式 noindex，198 页 SEO 元数据与生产归档一致。Banner 三入口、攻略及指南各三篇、独立目录及 FAQ 保持原行为。
-- 非生产预览与验收证据归档于 `D:/Backups/JapanLuxTrain-Phase12-B-H1-B-20261223-JST/`。正式生产仍为 Phase 12-B-R1，等待人工审核。
+- 非生产预览与验收证据归档于 `D:/Backups/JapanLuxTrain-Phase12-B-H1-B-20261223-JST/`，获批固定预览部署为 `e05b156f-df9c-4e20-9945-759ab50498c0`。
+- 正式域 198 页直接返回 HTTP 200，45 组铁路、192 条 Sitemap、6 个既有 noindex。全站 SEO 元数据及结构化数据与上一稳定版本一致。
+- 正式域三语首页通过 320、390、768、1440px Chromium 检查，验证 9 款铁路、3 篇攻略、3 篇指南及 1 个文化主题的展示，目录折叠与 SPA 状态、搜索、FAQ 和同语文化链接正常。生产 GA4 同意、拒绝、撤回及导航去重通过，测试统计请求已拦截。固定预览保持双重 noindex 与统计隔离。
+- 日本文化区右侧留白及跨区块重复图片留待后续文化内容扩充及图片资源优化。生产证据归档于 `D:/Backups/JapanLuxTrain-Phase12-B-H1-B-Production-20261223-JST/`。
 
 ## SATONO 日语标题一致性修复（历史）
 
