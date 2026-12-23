@@ -56,7 +56,7 @@ describe('Phase 7-C rail sharing metadata', () => {
       expect(page?.image).toBe(origin + '/images/share/' + photo + '-' + locale.toLowerCase() + '-v1.jpg')
       expect(page?.shareImage?.alt).toContain(author)
       expect(page?.shareImage?.alt).toContain(license)
-      expect(readFileSync(join('public', new URL(page!.image).pathname)).subarray(0, 2).toString('hex')).toBe('ffd8')
+      expect(readFileSync(join('public', new URL(page!.image!).pathname)).subarray(0, 2).toString('hex')).toBe('ffd8')
     }
   })
 

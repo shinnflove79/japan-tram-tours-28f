@@ -15,7 +15,7 @@ export interface PageMetadata {
   twitterDescription?: string
   title: string
   description: string
-  image: string
+  image?: string
   shareImage?: { path: string; alt: string }
   language: string
   structuredData?: string

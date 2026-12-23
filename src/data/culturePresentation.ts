@@ -1,4 +1,4 @@
-import { cultureHome, railwayCulture, steamHeritage } from './cultureRoutes.mjs'
+import { cultureHome, railwayCulture, steamHeritage, ekibenCulture, buyingEkiben } from './cultureRoutes.mjs'
 import type { SupportedLocale } from '@/utils/localeRouting'
 
 const controls = {
@@ -17,6 +17,16 @@ const subtitles: Record<string, Record<SupportedLocale, string[]>> = {
     en: ['Follow city trams,', 'sightseeing trains', 'and preserved railways', 'into Japan’s local history', 'and everyday life.'],
     ja: ['路面電車や観光列車、', '保存車両を手がかりに、', '地域の歴史と暮らしを', 'たどってみましょう。'],
     'zh-TW': ['從路面電車與觀光列車，', '到保存下來的鐵道車輛，', '認識日本的地方歷史與日常生活。'],
+  },
+  [ekibenCulture.path]: {
+    en: ['Discover regional flavours', 'through Japan’s station lunches.'],
+    ja: ['駅弁を通して、', '土地の味と鉄道の旅を楽しむ。'],
+    'zh-TW': ['從車站買一份便當，', '在鐵道旅途中認識地方滋味。'],
+  },
+  [buyingEkiben.path]: {
+    en: ['Find the shop,', 'check your order', 'and enjoy your meal.'],
+    ja: ['売り場の探し方から、', '予約、受け取り、', '車内でのマナーまで。'],
+    'zh-TW': ['從找店、預訂到領餐，', '出發前先了解用餐方式。'],
   },
   [steamHeritage.path]: {
     en: ['Trace Japan’s steam history', 'and explore what survives', 'in museums and on the rails.'],

@@ -116,14 +116,14 @@ const buildHeadMarkup = (metadata) => {
     `<meta property="og:title" content="${escapeHtml(title)}" />`,
     `<meta property="og:description" content="${escapeHtml(description)}" />`,
     `<meta property="og:url" content="${canonical}" />`,
-    `<meta property="og:image" content="${escapeHtml(image)}" />`,
+    ...(image ? [`<meta property="og:image" content="${escapeHtml(image)}" />`] : []),
     ...shareImageAttributes(metadata)
       .filter(([, , value]) => value !== undefined)
       .map(([key, name, value]) => `<meta ${key}="${name}" content="${escapeHtml(value)}" />`),
-    '<meta name="twitter:card" content="summary_large_image" />',
+    `<meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}" />`,
     `<meta name="twitter:title" content="${escapeHtml(metadata.twitterTitle ?? title)}" />`,
     `<meta name="twitter:description" content="${escapeHtml(metadata.twitterDescription ?? description)}" />`,
-    `<meta name="twitter:image" content="${escapeHtml(image)}" />`,
+    ...(image ? [`<meta name="twitter:image" content="${escapeHtml(image)}" />`] : []),
     ...(structuredData
       ? [`<script id="transport-guide-jsonld" type="application/ld+json">${structuredData}</script>`]
       : []),

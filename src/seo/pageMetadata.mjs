@@ -235,7 +235,7 @@ export const getPageMetadata = (path, locale, content) => {
     description: copy.description,
     twitterTitle: copy.twitterTitle,
     twitterDescription: copy.twitterDescription,
-    image: absoluteUrl(shareImage?.path || copy.image || DEFAULT_IMAGE),
+    image: culture?.textOnlyShare ? undefined : absoluteUrl(shareImage?.path || copy.image || DEFAULT_IMAGE),
     shareImage,
     language,
     structuredData,

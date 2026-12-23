@@ -1,4 +1,5 @@
-import { cultureHome, railwayCulture, steamHeritage } from './cultureRoutes.mjs'
+import { cultureHome, railwayCulture, steamHeritage, ekibenCulture } from './cultureRoutes.mjs'
+import { ekibenContent } from './ekibenCulture'
 
 const history = 'https://www.ejrcf.or.jp/english/cultures.html'
 const roundhouse = 'https://www.westjr.co.jp/company/info/issue/bsignal/16_vol_166/bunkazai/'
@@ -23,13 +24,15 @@ const destinations = {
   enoden: '/insights/enoden-one-day',
   sagano: '/insights/sagano-romantic-train-one-day',
   yamaguchi: '/tram/sl-yamaguchi',
+  satono: '/tram/jr-east-satono',
+  ekiben: ekibenCulture.path,
 }
 
 type Destination = keyof typeof destinations
 type Related = [Destination, string][]
 type Section = { title: string; paragraphs: string[] }
 type Source = [url: string, label: string]
-type CultureCopy = {
+export type CultureCopy = {
   sections: Section[]
   relatedTitle: string
   related: Related
@@ -37,6 +40,7 @@ type CultureCopy = {
 }
 
 export const cultureContent: Record<string, Record<'en' | 'ja' | 'zh-TW', CultureCopy>> = {
+  ...ekibenContent,
   [cultureHome.path]: {
     en: {
       sections: [{ title: 'Start with the railways', paragraphs: ['Start with the railway. A streetcar stop can show how a neighbourhood gets around, while a preserved locomotive can explain how people once travelled. The first theme follows those clues through Japan’s railway culture.'] }],

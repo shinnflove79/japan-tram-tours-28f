@@ -1,5 +1,5 @@
 <template>
-  <article class="content-card" :class="{ 'md:grid md:grid-cols-2': horizontal }" data-culture-feature>
+  <article class="content-card" :class="{ 'md:grid md:grid-cols-2': horizontal && photo, 'self-start': !photo }" data-culture-feature>
     <figure v-if="photo">
       <GuideCoverImage :photo="photo"
         :sizes="horizontal ? '(min-width: 896px) 416px, (min-width: 768px) 45vw, calc(100vw - 2rem)' : '(min-width: 768px) 416px, calc(100vw - 2rem)'" />

@@ -2,7 +2,7 @@ import { expect, it, vi } from 'vitest'
 import type { JSDOM } from 'jsdom'
 import router from '@/router'
 import { coreSections, siteNavigation } from '@/data/coreNavigation'
-import { cultureRoutes } from '@/data/cultureRoutes.mjs'
+import { cultureRoutes, cultureTrail, steamHeritage, buyingEkiben } from '@/data/cultureRoutes.mjs'
 import { STATIC_PAGE_PATHS } from '@/seo/pageMetadata.mjs'
 
 declare const jsdom: JSDOM
@@ -27,7 +27,8 @@ it('uses the published culture entries for localized routes, SEO and breadcrumb 
       ['/ja', 'ja', '日本の蒸気機関車と鉄道遺産'],
       ['/zh-tw', 'zh-Hant', '日本蒸汽機車與鐵道遺產'],
     ]) {
-      for (const [index, { path, name }] of cultureRoutes.entries()) {
+      for (const entry of cultureRoutes) {
+        const { path, name } = entry
         await router.push(prefix + path)
         expect(router.currentRoute.value.meta.pageName).toBe(name)
         expect(document.documentElement.lang).toBe(language)
@@ -35,11 +36,17 @@ it('uses the published culture entries for localized routes, SEO and breadcrumb 
         expect(document.head.querySelector('meta[name="robots"]')?.getAttribute('content')).toBe('index, follow')
         expect(document.head.querySelectorAll('link[hreflang]')).toHaveLength(4)
         const graph = JSON.parse(document.head.querySelector('#transport-guide-jsonld')!.textContent!)['@graph']
-        expect(graph[0]['@type']).toBe(index === 2 ? 'Article' : 'CollectionPage')
+        expect(graph[0]['@type']).toBe(entry.kind === 'article' ? 'Article' : 'CollectionPage')
         expect(graph[1].itemListElement.map(({ item }: { item: string }) => item)).toEqual([
-          site + (prefix || '/'), ...cultureRoutes.slice(0, index + 1).map(({ path }) => site + prefix + path),
+          site + (prefix || '/'), ...cultureTrail(entry, (prefix === '/zh-tw' ? 'zh-TW' : language) as 'en' | 'ja' | 'zh-TW').map(({ path }) => site + prefix + path),
         ])
       }
+      expect(router.currentRoute.value.meta.pageName).toBe(buyingEkiben.name)
+      expect(document.head.querySelector('meta[property="og:image"]')).toBeNull()
+      expect(document.head.querySelector('meta[name="twitter:image"]')).toBeNull()
+      expect(document.head.querySelector('meta[name="twitter:card"]')?.getAttribute('content')).toBe('summary')
+      await router.push(prefix + steamHeritage.path)
+      expect(document.head.querySelector('meta[property="og:image"]')).not.toBeNull()
       expect(document.title).toBe(title + ' | Japan Lux Train')
       await router.push(prefix + '/culture/onsen')
       expect(document.head.querySelector('link[rel="canonical"]')).toBeNull()
