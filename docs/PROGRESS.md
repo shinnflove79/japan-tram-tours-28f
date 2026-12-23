@@ -6,8 +6,9 @@
 
 | 记录 | Git SHA | Cloudflare 生产部署 | 完成时间（JST） |
 | --- | --- | --- | --- |
-| 当前生产 · Phase 12-B-H1-B 首页精选与日本文化 | `b312f7e228e0b58bfdc1ee341a4ac32ab35c5bd9` | [f346f2a5-3675-47c0-8a2b-3d7d096f4ef3](https://f346f2a5.japan-tram-tours-28f.pages.dev/) | 2026-12-23 13:49:18 |
-| 稳定回滚目标 · Phase 12-B-R1 日本文化首批 | `47766c82e6260ea9e15288000402614101723745` | [2e994dbf-6a30-4be8-9b44-9344eaac575b](https://2e994dbf.japan-tram-tours-28f.pages.dev/) | 2026-12-23 09:29:31 |
+| 当前生产 · Phase 12-C-R2 铁路便当文化 | `77730b7419c9074379b4b18ba62b45560f9931c0` | [5dcfaf31-04c5-4e6a-893b-f2862b5ca87f](https://5dcfaf31.japan-tram-tours-28f.pages.dev/) | 2026-12-23 14:44:54 |
+| 稳定回滚目标 · Phase 12-B-H1-B 首页精选与日本文化 | `b312f7e228e0b58bfdc1ee341a4ac32ab35c5bd9` | [f346f2a5-3675-47c0-8a2b-3d7d096f4ef3](https://f346f2a5.japan-tram-tours-28f.pages.dev/) | 2026-12-23 13:49:18 |
+| Phase 12-B-R1 日本文化首批 · 历史版本 | `47766c82e6260ea9e15288000402614101723745` | [2e994dbf-6a30-4be8-9b44-9344eaac575b](https://2e994dbf.japan-tram-tours-28f.pages.dev/) | 2026-12-23 09:29:31 |
 | SATONO 日语标题一致性 · 历史版本 | `ac44876a79012855588edd2e2581c84d2d9fe59e` | [782801b9-b1b2-45bc-9fff-69a8a69fd275](https://782801b9.japan-tram-tours-28f.pages.dev/) | 2026-12-22 15:17:30 |
 | SATONO 首发 · 历史版本 | `1e5bc96978660098782b99bcddced7a320e5f5cb` | [cb636933-7aaf-4a36-8878-756a1dd8674b](https://cb636933.japan-tram-tours-28f.pages.dev/) | 2026-12-22 14:57:12 |
 | 新观光列车收录 D 阶段 · 历史版本 | `b1714dc80c2c754fe66419a4ddac72535e57e103` | [2fd4693b-d1bd-493f-bb03-a131791a7437](https://2fd4693b.japan-tram-tours-28f.pages.dev/) | 2026-12-22 10:43:21 |
@@ -24,10 +25,11 @@
 - 正式域三语首页通过 320、390、768、1440px Chromium 检查，验证 9 款铁路、3 篇攻略、3 篇指南及 1 个文化主题的展示，目录折叠与 SPA 状态、搜索、FAQ 和同语文化链接正常。生产 GA4 同意、拒绝、撤回及导航去重通过，测试统计请求已拦截。固定预览保持双重 noindex 与统计隔离。
 - 日本文化区右侧留白及跨区块重复图片留待后续文化内容扩充及图片资源优化。生产证据归档于 `D:/Backups/JapanLuxTrain-Phase12-B-H1-B-Production-20261223-JST/`。
 
-## Phase 12-C 铁路便当文化（预览候选）
+## Phase 12-C 铁路便当文化（含 R1、R2，已正式结项）
 
-- 新增铁路便当主题及购买与用餐专题，三语共六页。文化首页增加主题入口。东京站购买和 SATONO 领餐采用官方资料。Phase 12-C-R1 候选接入岩手短角和牛便当及品川站关联东海道新干线便当照片，均为 くろふね 的 CC BY-SA 4.0 原作。文化首页只在铁路便当主题卡使用新增照片，两页均有独立的三语署名分享图。固定预览及正式发布仍分开验收。
-- 正式候选目标为 45 组铁路、204 页、198 条 Sitemap、6 个既有 noindex。正式首页继续保持 9／3／3／1。
+- 新增铁路便当主题及购买与用餐专题，三语共六页。文化首页增加主题入口。东京站购买和 SATONO 领餐采用官方资料。Phase 12-C-R1 接入 くろふね 拍摄的两张 CC BY-SA 4.0 照片及三语署名分享图。Phase 12-C-R2 将品川站关联照片复用于两处专题卡，统一精选文章卡布局，更新三语栏目介绍、专题 Hero 断行及便当正文。获批固定预览为 `5a90b271-be86-452c-bd3e-9ff4e62eba84`。
+- 正式验收为 45 组铁路、204 页 HTTP 200、198 条 Sitemap、6 个既有 noindex，既有 198 页 SEO 元数据及结构化数据保持一致。三语首页 9／3／3／1 和三个 Hero 入口保持原样。三语文化页面、图片、署名、分享图、面包屑、语言切换及 GA4 同意、拒绝、撤回和 SPA 去重通过。固定预览保持双重 noindex 和 GA4 隔离。
+- 生产验收及截图归档于 `D:/Backups/JapanLuxTrain-Phase12-C-R2-Production-20261223-JST/`。Phase 12-C、12-C-R1 和 12-C-R2 关闭。温泉文化继续等待独立授权。
 
 ## SATONO 日语标题一致性修复（历史）
 
